@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Đánh giá Khách sạn ABC</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style type="text/tailwindcss">
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+      .material-symbols-outlined.fill {
+        font-variation-settings: "FILL" 1;
+      }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+              "content-light": "#ffffff",
+              "content-dark": "#1a2a31",
+              "text-light": "#0d181b",
+              "text-dark": "#e0e8ea",
+              "text-muted-light": "#4c869a",
+              "text-muted-dark": "#94a3b8",
+              "border-light": "#cfe1e7",
+              "border-dark": "#334155",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "0.75rem",
+              xl: "1rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="font-display bg-background-light dark:bg-background-dark">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden"
+    >
+      <!-- Top App Bar -->
+      <header
+        class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-4 pb-2 justify-between border-b border-border-light dark:border-border-dark"
+      >
+        <button
+          class="text-text-light dark:text-text-dark flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
+        >
+          <span class="material-symbols-outlined text-2xl">arrow_back</span>
+        </button>
+        <h1
+          class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+        >
+          Đánh giá Khách sạn ABC
+        </h1>
+        <div class="w-10 h-10 shrink-0"></div>
+        <!-- Spacer -->
+      </header>
+      <main class="flex flex-col gap-4 p-4 pb-8">
+        <!-- Rating Summary Card -->
+        <section
+          class="bg-content-light dark:bg-content-dark rounded-xl shadow-sm"
+        >
+          <div class="flex flex-wrap gap-x-8 gap-y-6 p-4 md:p-6">
+            <div
+              class="flex flex-col gap-2 items-center mx-auto sm:items-start sm:mx-0"
+            >
+              <p
+                class="text-text-light dark:text-text-dark text-5xl font-black leading-tight tracking-[-0.033em]"
+              >
+                4.5
+              </p>
+              <div class="flex gap-1">
+                <span class="material-symbols-outlined fill text-[#ffc107]"
+                  >star</span
+                >
+                <span class="material-symbols-outlined fill text-[#ffc107]"
+                  >star</span
+                >
+                <span class="material-symbols-outlined fill text-[#ffc107]"
+                  >star</span
+                >
+                <span class="material-symbols-outlined fill text-[#ffc107]"
+                  >star</span
+                >
+                <span class="material-symbols-outlined fill text-[#ffc107]"
+                  >star_half</span
+                >
+              </div>
+              <p
+                class="text-text-muted-light dark:text-text-muted-dark text-base font-normal leading-normal"
+              >
+                1,234 đánh giá
+              </p>
+            </div>
+            <div
+              class="grid min-w-[200px] max-w-[400px] flex-1 grid-cols-[20px_1fr_40px] items-center gap-x-3 gap-y-3"
+            >
+              <p
+                class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+              >
+                5
+              </p>
+              <div
+                class="flex h-2 flex-1 overflow-hidden rounded-full bg-border-light dark:bg-border-dark"
+              >
+                <div class="rounded-full bg-primary" style="width: 70%"></div>
+              </div>
+              <p
+                class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal text-right"
+              >
+                70%
+              </p>
+              <p
+                class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+              >
+                4
+              </p>
+              <div
+                class="flex h-2 flex-1 overflow-hidden rounded-full bg-border-light dark:bg-border-dark"
+              >
+                <div class="rounded-full bg-primary" style="width: 15%"></div>
+              </div>
+              <p
+                class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal text-right"
+              >
+                15%
+              </p>
+              <p
+                class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+              >
+                3
+              </p>
+              <div
+                class="flex h-2 flex-1 overflow-hidden rounded-full bg-border-light dark:bg-border-dark"
+              >
+                <div class="rounded-full bg-primary" style="width: 8%"></div>
+              </div>
+              <p
+                class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal text-right"
+              >
+                8%
+              </p>
+              <p
+                class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+              >
+                2
+              </p>
+              <div
+                class="flex h-2 flex-1 overflow-hidden rounded-full bg-border-light dark:bg-border-dark"
+              >
+                <div class="rounded-full bg-primary" style="width: 4%"></div>
+              </div>
+              <p
+                class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal text-right"
+              >
+                4%
+              </p>
+              <p
+                class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+              >
+                1
+              </p>
+              <div
+                class="flex h-2 flex-1 overflow-hidden rounded-full bg-border-light dark:bg-border-dark"
+              >
+                <div class="rounded-full bg-primary" style="width: 3%"></div>
+              </div>
+              <p
+                class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal text-right"
+              >
+                3%
+              </p>
+            </div>
+          </div>
+        </section>
+        <!-- Write a Review Card -->
+        <section
+          class="flex flex-col gap-4 bg-content-light dark:bg-content-dark rounded-xl shadow-sm p-4 md:p-6"
+        >
+          <h2
+            class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em]"
+          >
+            Viết đánh giá của bạn
+          </h2>
+          <!-- Interactive Star Rating -->
+          <div class="flex flex-col items-center gap-3 py-2">
+            <p
+              class="text-text-light dark:text-text-dark text-base font-medium leading-normal"
+            >
+              Bạn đánh giá địa điểm này thế nào?
+            </p>
+            <div class="flex gap-2">
+              <button
+                class="text-[#ffc107] transition-transform duration-200 hover:scale-110 active:scale-95"
+              >
+                <span class="material-symbols-outlined fill text-4xl"
+                  >star</span
+                >
+              </button>
+              <button
+                class="text-[#ffc107] transition-transform duration-200 hover:scale-110 active:scale-95"
+              >
+                <span class="material-symbols-outlined fill text-4xl"
+                  >star</span
+                >
+              </button>
+              <button
+                class="text-[#ffc107] transition-transform duration-200 hover:scale-110 active:scale-95"
+              >
+                <span class="material-symbols-outlined fill text-4xl"
+                  >star</span
+                >
+              </button>
+              <button
+                class="text-[#ffc107] transition-transform duration-200 hover:scale-110 active:scale-95"
+              >
+                <span class="material-symbols-outlined fill text-4xl"
+                  >star</span
+                >
+              </button>
+              <button
+                class="text-border-light dark:text-border-dark transition-transform duration-200 hover:scale-110 active:scale-95"
+              >
+                <span class="material-symbols-outlined text-4xl">star</span>
+              </button>
+            </div>
+          </div>
+          <!-- Text Input Field -->
+          <div class="flex w-full flex-wrap items-end">
+            <label class="flex flex-col min-w-40 flex-1">
+              <textarea
+                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark focus:border-primary/50 min-h-36 placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark p-[15px] text-base font-normal leading-normal"
+                placeholder="Chia sẻ trải nghiệm của bạn về địa điểm này..."
+              ></textarea>
+            </label>
+          </div>
+          <!-- Photo Upload Section -->
+          <div class="flex flex-col gap-4">
+            <p
+              class="text-text-light dark:text-text-dark text-base font-medium leading-normal"
+            >
+              Thêm ảnh
+            </p>
+            <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-3">
+              <div
+                class="relative aspect-square rounded-lg overflow-hidden group"
+              >
+                <img
+                  alt="Hotel room with a large bed and city view"
+                  class="h-full w-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuByd59PdjFkxr6UcqlgnG0kEM89osniO2VV9TENugfZDOSkyDRdafrabdNjZFNal2xWrMEDIZn51WK0v_tLcXXeQCurjsMFH7juYgVbHJ6s3C7abWXDrl0lhJKCaZR8b9FANPHGU8zg6zlIUlfESJGlfkBo1FPieV0m-3MhfYNm6fNR3R671WUpLsbvwQrVQvlwdKf21d1eMal0IMvJIkE8CQQibXpT120G-zOOJExQtRMXs-9SWs84yn8ei7uScN6eE4iuGNsgvUDc"
+                />
+                <button
+                  class="absolute top-1 right-1 flex h-6 w-6 items-center justify-center rounded-full bg-black/50 text-white opacity-0 group-hover:opacity-100 transition-opacity"
+                >
+                  <span class="material-symbols-outlined text-base">close</span>
+                </button>
+              </div>
+              <div
+                class="relative aspect-square rounded-lg overflow-hidden group"
+              >
+                <img
+                  alt="Luxury hotel swimming pool with lounge chairs"
+                  class="h-full w-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQGgk4Ic_HgB0h34H9TaJjYK0sn7L3R_WQCEyFDhVTm6A-6VrRozrn5-5yTOrfDSfYJ4nvsoa3JMKT2CcGcG2XE5GXzC0WNdxI-XnQ4WorZSOuXStkQeZi3S0fWsFFaYqukjupScmiROqnElmB_VnYZWbp9dcoHQOFE_LdbMLnn906oCedmu58XEhPtHPvI5CI0sGiU8PwLvzoZn6UxklDsRXhOAPml5JmXSizzLTmuMttvJ2nxHoawLNCfNnTBwzwue1PYtPfdS6v"
+                />
+                <button
+                  class="absolute top-1 right-1 flex h-6 w-6 items-center justify-center rounded-full bg-black/50 text-white opacity-0 group-hover:opacity-100 transition-opacity"
+                >
+                  <span class="material-symbols-outlined text-base">close</span>
+                </button>
+              </div>
+              <button
+                class="flex aspect-square items-center justify-center rounded-lg border-2 border-dashed border-border-light dark:border-border-dark text-text-muted-light dark:text-text-muted-dark hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
+              >
+                <span class="material-symbols-outlined text-4xl"
+                  >add_a_photo</span
+                >
+              </button>
+            </div>
+          </div>
+          <!-- Submit Button -->
+          <button
+            class="w-full rounded-lg bg-primary py-3 px-6 text-base font-bold text-white transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]"
+          >
+            Gửi đánh giá
+          </button>
+        </section>
+        <!-- Community Reviews List -->
+        <section class="flex flex-col gap-4">
+          <div class="flex items-center justify-between">
+            <h2
+              class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em]"
+            >
+              Đánh giá từ cộng đồng
+            </h2>
+            <button
+              class="flex items-center gap-1 text-text-muted-light dark:text-text-muted-dark font-medium text-sm hover:text-primary dark:hover:text-primary"
+            >
+              <span>Mới nhất</span>
+              <span class="material-symbols-outlined text-lg">expand_more</span>
+            </button>
+          </div>
+          <!-- Review Card 1 -->
+          <div
+            class="flex flex-col gap-3 p-4 bg-content-light dark:bg-content-dark rounded-xl shadow-sm"
+          >
+            <div class="flex items-center gap-3">
+              <img
+                alt="Avatar of user An Nguyen"
+                class="h-10 w-10 rounded-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRdKV8Dsp9lHJHAMG6G2_LP14i7uk4flrkPAq_Q5oCL8yK-JWVUaJNMNFMOvP1260G8hPfDCaYDN_k0_7gCQFzfboGTtD6jiEDagZeGtLez1MZ5-jVZfcfgkWGgTniz5z6GqfDSehNrWBF5iTZPK2O50e6DG-QcACvxsjVlTMZLCzuPZ9zZCg7JbUOC-y1NKQUk9a0PS3JUa007WfxNAQW0E4_jJn_WEFIApUD0xobKwxT207KtJ2i7T7Rek0evYtGlwbvqJja1YhG"
+              />
+              <div class="flex-1">
+                <p class="font-bold text-text-light dark:text-text-dark">
+                  An Nguyen
+                </p>
+                <p
+                  class="text-xs text-text-muted-light dark:text-text-muted-dark"
+                >
+                  2 ngày trước
+                </p>
+              </div>
+              <div
+                class="flex items-center gap-1 text-sm font-bold text-[#ffc107]"
+              >
+                <span>5.0</span>
+                <span class="material-symbols-outlined fill text-base"
+                  >star</span
+                >
+              </div>
+            </div>
+            <p class="text-text-light dark:text-text-dark">
+              Khách sạn tuyệt vời, vị trí trung tâm và nhân viên rất thân thiện.
+              Phòng ốc sạch sẽ, view đẹp nhìn ra thành phố. Chắc chắn sẽ quay
+              lại đây lần nữa!
+            </p>
+          </div>
+          <!-- Review Card 2 -->
+          <div
+            class="flex flex-col gap-3 p-4 bg-content-light dark:bg-content-dark rounded-xl shadow-sm"
+          >
+            <div class="flex items-center gap-3">
+              <img
+                alt="Avatar of user Binh Le"
+                class="h-10 w-10 rounded-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYCunE2__16d13n9hET7dQpNehK_nWhV433qZr1vjKNv5_7tNIQwJTIbsEgiCZ2BMYYnukx1OF2cqnXz-oVS02AAWAhu8Fh2RMAnYI2UanNobgwFZPm6JrtLprndh6fyFzaivNKNuaG7NDNAXk6WYMMmc9xBnV8u0GgqRvph93_MxuCpxl5DwOAn2dKDoYavLsOBh5IhsEWL6OTsAss8XY9sEjiOhTnOqm9MXciE_Msjgfq0QEYee7AQV98sD9PeYjGa5dtbnqZR3U"
+              />
+              <div class="flex-1">
+                <p class="font-bold text-text-light dark:text-text-dark">
+                  Binh Le
+                </p>
+                <p
+                  class="text-xs text-text-muted-light dark:text-text-muted-dark"
+                >
+                  1 tuần trước
+                </p>
+              </div>
+              <div
+                class="flex items-center gap-1 text-sm font-bold text-[#ffc107]"
+              >
+                <span>4.0</span>
+                <span class="material-symbols-outlined fill text-base"
+                  >star</span
+                >
+              </div>
+            </div>
+            <p class="text-text-light dark:text-text-dark">
+              Dịch vụ tốt, hồ bơi đẹp. Tuy nhiên bữa sáng không đa dạng lắm.
+              Nhìn chung là một trải nghiệm ổn trong tầm giá.
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

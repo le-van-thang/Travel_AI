@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Bình luận - Trợ lý du lịch thông minh</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+              "navy-blue": "#0A2463",
+              teal: "#3D99A8",
+              "light-gray": "#F5F5F5",
+              "dark-gray": "#6c757d",
+            },
+            fontFamily: {
+              display: ["Space Grotesk"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden"
+    >
+      <!-- Main Content Container -->
+      <div class="flex-1 flex flex-col pb-24">
+        <!-- Padding bottom to avoid overlap with fixed input -->
+        <!-- Top App Bar -->
+        <div
+          class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-white/10"
+        >
+          <button
+            class="flex size-12 shrink-0 items-center justify-start text-dark-gray dark:text-white"
+          >
+            <span class="material-symbols-outlined text-2xl">close</span>
+          </button>
+          <div class="flex flex-col items-center flex-1">
+            <h2
+              class="text-navy-blue dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]"
+            >
+              Thảo luận
+            </h2>
+            <p class="text-dark-gray text-sm">25 bình luận</p>
+          </div>
+          <div class="w-12"></div>
+        </div>
+        <!-- Comment List -->
+        <div class="flex-1 overflow-y-auto">
+          <!-- Single Comment 1 -->
+          <div class="flex w-full flex-row items-start justify-start gap-3 p-4">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0"
+              data-alt="User avatar for Minh Anh"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD_XognTQQFdMK7ve9N4QLiN3_I9na4gcnayAo4qqCELd_hOVIOiYs0YkDgFBPndxU6M7ZXA7PwzmHrCz-YyhCEukND9dwoh-o_jBWSeky6zBl5Bi7KDW6IxS3tFv9xfUGqGSaQAHg5ClivFRUMReO3FNxLzMeSyoCzvjQJa14GgDDAh5MTKOcCwr6Ux9Z80VBwitrV8XZNabBXpV1nIXIA4-GQTUc3v6eGYkYhuXZPIH5tWk0lEbXxau38HgElVyTLf8eJmOF6MLSq');
+              "
+            ></div>
+            <div class="flex h-full flex-1 flex-col items-start justify-start">
+              <div
+                class="flex w-full flex-row items-center justify-start gap-x-3"
+              >
+                <p
+                  class="text-navy-blue dark:text-white text-sm font-bold leading-normal tracking-[0.015em]"
+                >
+                  Minh Anh
+                </p>
+                <p class="text-dark-gray text-sm font-normal leading-normal">
+                  5 phút trước
+                </p>
+              </div>
+              <p
+                class="text-gray-800 dark:text-gray-200 text-sm font-normal leading-normal mt-1"
+              >
+                Chuyến đi tuyệt vời quá! Cảm ơn bạn đã chia sẻ những khoảnh khắc
+                này.
+              </p>
+              <div
+                class="flex w-full flex-row items-center justify-start gap-6 pt-2"
+              >
+                <div class="flex items-center gap-1.5 cursor-pointer">
+                  <span class="material-symbols-outlined text-teal text-base"
+                    >thumb_up</span
+                  >
+                  <p class="text-dark-gray text-sm font-normal leading-normal">
+                    12
+                  </p>
+                </div>
+                <button class="text-teal text-sm font-bold">Trả lời</button>
+              </div>
+            </div>
+          </div>
+          <!-- Replied Comment -->
+          <div
+            class="flex w-full flex-row items-start justify-start gap-3 p-4 pl-16"
+          >
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0"
+              data-alt="User avatar for Quốc Huy"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAtMs4mHAG83qyZeo2u0x0MGBbDySpzGkiTzWGpA1qV6RFBdeOmM12aOdJptyBLzCgEXLAZNF_ipxvU5uuxsusXOqnx6abTf21Vw6VoeTfSJQmXoOizF4kOR_uKc_qZmm3i1esd7HknE7aOV7sbSE-HIh3AG5zhQDw1yYByAX-KxdR9De2ls1cVhnBEHsJsKOwvY6L6vpce_8KVfB7N6b0vPzyDOqRJoRA7_WDLsvblsQP3WaOSZUCpV0GYRbaiD1bTG1f6xx7sSYl9');
+              "
+            ></div>
+            <div class="flex h-full flex-1 flex-col items-start justify-start">
+              <div
+                class="flex w-full flex-row items-center justify-start gap-x-3"
+              >
+                <p
+                  class="text-navy-blue dark:text-white text-sm font-bold leading-normal tracking-[0.015em]"
+                >
+                  Quốc Huy
+                </p>
+                <p class="text-dark-gray text-sm font-normal leading-normal">
+                  2 phút trước
+                </p>
+              </div>
+              <p
+                class="text-gray-800 dark:text-gray-200 text-sm font-normal leading-normal mt-1"
+              >
+                Mình cũng muốn đến đây một lần. Bạn có gợi ý gì không?
+              </p>
+              <div
+                class="flex w-full flex-row items-center justify-start gap-6 pt-2"
+              >
+                <div class="flex items-center gap-1.5 cursor-pointer">
+                  <span class="material-symbols-outlined text-teal text-base"
+                    >thumb_up</span
+                  >
+                  <p class="text-dark-gray text-sm font-normal leading-normal">
+                    3
+                  </p>
+                </div>
+                <button class="text-teal text-sm font-bold">Trả lời</button>
+              </div>
+            </div>
+          </div>
+          <!-- Single Comment 2 -->
+          <div class="flex w-full flex-row items-start justify-start gap-3 p-4">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0"
+              data-alt="User avatar for Lan Phương"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA2F-WoCmtFd53LsTmRmaNHJ26ua2Ea8CSE-75ZHgrD5E9YmMsyKbNYqizDt2LGE_Fh6RbtIbluMxt6--YRyKfIeFZLJIGodiV3H43vqzBcpft9JQ0O-Od7LfGCenMxMmMw68AjaRqXswZfBvIP4z2rLLwlXwIXs4fiNbA1MEkcgVYEso2fO3YM-u2OnUEaW24C8L7akfGncS5x53v-yVW6xOGT_ZdLw1VWEQuCz2YK619wTke_dDzy_6p7z4MabE1zlW1yFOgd-3AM');
+              "
+            ></div>
+            <div class="flex h-full flex-1 flex-col items-start justify-start">
+              <div
+                class="flex w-full flex-row items-center justify-start gap-x-3"
+              >
+                <p
+                  class="text-navy-blue dark:text-white text-sm font-bold leading-normal tracking-[0.015em]"
+                >
+                  Lan Phương
+                </p>
+                <p class="text-dark-gray text-sm font-normal leading-normal">
+                  Hôm qua lúc 14:30
+                </p>
+              </div>
+              <p
+                class="text-gray-800 dark:text-gray-200 text-sm font-normal leading-normal mt-1"
+              >
+                Ảnh chụp đẹp thật sự! Bạn dùng máy ảnh gì vậy?
+              </p>
+              <div
+                class="flex w-full flex-row items-center justify-start gap-6 pt-2"
+              >
+                <div class="flex items-center gap-1.5 cursor-pointer">
+                  <span class="material-symbols-outlined text-teal text-base"
+                    >thumb_up</span
+                  >
+                  <p class="text-dark-gray text-sm font-normal leading-normal">
+                    8
+                  </p>
+                </div>
+                <button class="text-teal text-sm font-bold">Trả lời</button>
+              </div>
+            </div>
+          </div>
+          <!-- Empty State (Example commented out, use when no comments) -->
+          <!-- 
+       <div class="flex flex-col px-4 py-16">
+        <div class="flex flex-col items-center gap-4 text-center">
+            <span class="material-symbols-outlined text-teal text-6xl">forum</span>
+            <div class="flex max-w-[480px] flex-col items-center gap-1">
+                <p class="text-navy-blue dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Chưa có bình luận nào</p>
+                <p class="text-dark-gray text-sm font-normal leading-normal">Hãy là người đầu tiên để lại bình luận cho bài viết này!</p>
+            </div>
+        </div>
+       </div> 
+       -->
+        </div>
+      </div>
+      <!-- Comment Input Area -->
+      <div
+        class="fixed bottom-0 left-0 right-0 bg-light-gray dark:bg-background-dark p-3 border-t border-gray-200 dark:border-white/10"
+      >
+        <div class="flex items-center gap-3">
+          <div
+            class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-9 shrink-0"
+            data-alt="Current user's avatar"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBjcf_C_pJyV5teye5mG5lT2TB3v3-iJ2Gr406azDSwcgPCdvLaRZRbn4LVQf9QyuvlEThCFlpe5p1c-UGQY7qEKP-EnJ85aO6AYdJ36M5jWX6hfok77nfwmGC9Arty-G82ynzXrlpyziVvFRMfQJ2T4CQlVZ3xnyqXvW32kQpCbpBMG2Dj7Q-kfYq9lpsfKAjuuov0kNlYLjIS8LOMhbsRNMLKxCb0C-8sTVMPBCEbn0lKFko2d-xS_t2SqL-rxjdyS1l015wQSlvH');
+            "
+          ></div>
+          <input
+            class="flex-1 bg-white dark:bg-gray-800/50 border border-gray-300 dark:border-gray-700 rounded-full h-10 px-4 text-sm text-gray-800 dark:text-gray-200 placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-teal"
+            placeholder="Viết bình luận của bạn..."
+            type="text"
+          />
+          <button
+            class="flex items-center justify-center size-10 shrink-0 rounded-full bg-teal text-white"
+          >
+            <span class="material-symbols-outlined text-xl">send</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

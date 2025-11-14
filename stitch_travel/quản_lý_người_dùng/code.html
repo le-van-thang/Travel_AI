@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Quản lý Người dùng</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark"
+    >
+      <!-- Top App Bar -->
+      <header
+        class="sticky top-0 z-10 flex items-center justify-between border-b border-white/10 bg-background-light/[.85] px-4 py-3 backdrop-blur-sm dark:bg-background-dark/[.85]"
+      >
+        <div class="flex h-12 w-12 shrink-0 items-center justify-start">
+          <span
+            class="material-symbols-outlined text-zinc-800 dark:text-white text-2xl"
+            >menu</span
+          >
+        </div>
+        <h1
+          class="flex-1 text-center text-lg font-bold tracking-tight text-zinc-900 dark:text-white"
+        >
+          Quản lý Người dùng
+        </h1>
+        <div class="flex h-12 w-12 items-center justify-end">
+          <button
+            class="flex cursor-pointer items-center justify-center rounded-full bg-transparent p-2 text-zinc-800 transition-colors hover:bg-black/5 dark:text-white dark:hover:bg-white/10"
+          >
+            <span class="material-symbols-outlined text-2xl">add</span>
+          </button>
+        </div>
+      </header>
+      <main class="flex-1 px-4 py-3">
+        <!-- Search Bar -->
+        <div class="py-3">
+          <label class="flex h-12 w-full min-w-40 flex-col">
+            <div class="flex h-full w-full flex-1 items-stretch rounded-lg">
+              <div
+                class="flex items-center justify-center rounded-l-lg border-r-0 border-zinc-200 bg-white pl-4 text-zinc-500 dark:border-white/20 dark:bg-[#233f48] dark:text-[#92bbc9]"
+              >
+                <span class="material-symbols-outlined">search</span>
+              </div>
+              <input
+                class="form-input h-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg border-l-0 border-zinc-200 bg-white px-4 text-base font-normal leading-normal text-zinc-900 placeholder:text-zinc-500 focus:outline-0 focus:ring-0 dark:border-white/20 dark:bg-[#233f48] dark:text-white dark:placeholder:text-[#92bbc9]"
+                placeholder="Tìm kiếm theo tên, email..."
+                value=""
+              />
+            </div>
+          </label>
+        </div>
+        <!-- Segmented Buttons -->
+        <div class="py-3">
+          <div
+            class="flex h-10 flex-1 items-center justify-center rounded-lg bg-zinc-200 p-1 dark:bg-[#233f48]"
+          >
+            <label
+              class="flex h-full grow cursor-pointer items-center justify-center overflow-hidden rounded-lg px-2 text-zinc-600 has-[:checked]:bg-white has-[:checked]:text-zinc-900 has-[:checked]:shadow-sm dark:text-[#92bbc9] dark:has-[:checked]:bg-background-dark dark:has-[:checked]:text-white"
+            >
+              <span class="truncate text-sm font-medium leading-normal"
+                >Lọc</span
+              >
+              <input
+                class="invisible w-0"
+                name="filter-sort-group"
+                type="radio"
+                value="Lọc"
+              />
+            </label>
+            <label
+              class="flex h-full grow cursor-pointer items-center justify-center overflow-hidden rounded-lg px-2 text-zinc-600 has-[:checked]:bg-white has-[:checked]:text-zinc-900 has-[:checked]:shadow-sm dark:text-[#92bbc9] dark:has-[:checked]:bg-background-dark dark:has-[:checked]:text-white"
+            >
+              <span class="truncate text-sm font-medium leading-normal"
+                >Sắp xếp</span
+              >
+              <input
+                checked=""
+                class="invisible w-0"
+                name="filter-sort-group"
+                type="radio"
+                value="Sắp xếp"
+              />
+            </label>
+          </div>
+        </div>
+        <!-- User List -->
+        <div class="space-y-2 py-3">
+          <!-- User Item 1 -->
+          <div
+            class="flex min-h-[72px] items-center gap-4 rounded-lg bg-white p-3 shadow-sm dark:bg-[#233f48]/50"
+          >
+            <div class="flex flex-1 items-center gap-4">
+              <div
+                class="h-14 w-14 flex-shrink-0 rounded-full bg-cover bg-center bg-no-repeat"
+                data-alt="Avatar for Nguyễn Văn A"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAKYk-dPmNXZsLdke6l6SEiHDDyKu9ZucWiMOIWoP6oCuyph5-3m9epkeWEZ1qdfkQ3Q3hh3gjKJJk-vqWWxicGRvK9shivCCSw3Rfb8N_x7lN11STF1nUE3P4T2Ham6VB88i2EBm11v8cjq9Z1ToN4tPInyqH4oP33aOrFcuH7KLvDbivPv7MqAfQnGxgEYOvE5vjzaNjOPuGsAYuFMd6bUY6UHstUlUIQLYtNpkRdrNRmyq0cPBBRabLhkIZztDFxQKNrG8l5nxY7');
+                "
+              ></div>
+              <div class="flex flex-col justify-center overflow-hidden">
+                <p
+                  class="truncate text-base font-medium leading-normal text-zinc-900 dark:text-white"
+                >
+                  Nguyễn Văn A
+                </p>
+                <p
+                  class="truncate text-sm font-normal leading-normal text-zinc-500 dark:text-[#92bbc9]"
+                >
+                  nguyenvana@email.com
+                </p>
+              </div>
+            </div>
+            <div class="flex shrink-0 items-center gap-2">
+              <div
+                class="shrink-0 rounded-full bg-amber-400/20 px-3 py-1 text-center text-xs font-semibold text-amber-600 dark:bg-amber-400/20 dark:text-amber-300"
+              >
+                Admin
+              </div>
+              <button
+                class="flex h-9 w-9 items-center justify-center rounded-full text-zinc-600 transition-colors hover:bg-black/5 dark:text-zinc-300 dark:hover:bg-white/10"
+              >
+                <span class="material-symbols-outlined text-xl">more_vert</span>
+              </button>
+            </div>
+          </div>
+          <!-- User Item 2 -->
+          <div
+            class="flex min-h-[72px] items-center gap-4 rounded-lg bg-white p-3 shadow-sm dark:bg-[#233f48]/50"
+          >
+            <div class="flex flex-1 items-center gap-4">
+              <div
+                class="h-14 w-14 flex-shrink-0 rounded-full bg-cover bg-center bg-no-repeat"
+                data-alt="Avatar for Trần Thị B"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB6KopYU7Qv0jUS0ns8F5jfoh-KDO_JNdKk9szTAksOQKIfvlXj6Z3UTLnDiZe-ElqX6ObsoMUe1ABbvvU6VppZ466qilrgN093z3FymMQWZnXvaWk6e-Zp8ECb2h_RJncIN6KG879e0hCarfHEhgyirswKBFrZTxYrqSSxb_RaNglDzax9p7b305A1fPcplvKR3caghTs7zTaMN2mh-DPLxgZJLo9P4zX_qlEUDcHnfUuR8dFMbI2Hgk3pQTk08LAqNB_lWJkwTkqv');
+                "
+              ></div>
+              <div class="flex flex-col justify-center overflow-hidden">
+                <p
+                  class="truncate text-base font-medium leading-normal text-zinc-900 dark:text-white"
+                >
+                  Trần Thị B
+                </p>
+                <p
+                  class="truncate text-sm font-normal leading-normal text-zinc-500 dark:text-[#92bbc9]"
+                >
+                  tranthib@email.com
+                </p>
+              </div>
+            </div>
+            <div class="flex shrink-0 items-center gap-2">
+              <div
+                class="shrink-0 rounded-full bg-sky-400/20 px-3 py-1 text-center text-xs font-semibold text-sky-600 dark:bg-sky-400/20 dark:text-sky-300"
+              >
+                User
+              </div>
+              <button
+                class="flex h-9 w-9 items-center justify-center rounded-full text-zinc-600 transition-colors hover:bg-black/5 dark:text-zinc-300 dark:hover:bg-white/10"
+              >
+                <span class="material-symbols-outlined text-xl">more_vert</span>
+              </button>
+            </div>
+          </div>
+          <!-- User Item 3 -->
+          <div
+            class="flex min-h-[72px] items-center gap-4 rounded-lg bg-white p-3 shadow-sm dark:bg-[#233f48]/50"
+          >
+            <div class="flex flex-1 items-center gap-4">
+              <div
+                class="h-14 w-14 flex-shrink-0 rounded-full bg-cover bg-center bg-no-repeat"
+                data-alt="Avatar for Lê Hoàng C"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAmc_Ct8uEyrc-IqVsOYKFoJ5xBFQ2yh1zvNAw1YwefJ5iXJNh6VdLnugycs-e77rnOoKoY-d3VDIZ2Y4jtv3SAXfa3nZZY7RnSRUAs1CLK8xnjMRCaS2JDzIyNvSkZjXyPpz0mD8ulaCi2BGG1-37NhxhfDpMlR6n-H-QOy6TgSaAIHYxadogPquZy3MThWPNDqcWZjCjSbgyljpT_k7f3Z23VtPWDXLp7UGqqtz_jTFY099Zlgm7r_gTUtusLuiOc_G2SlpTL1U0Z');
+                "
+              ></div>
+              <div class="flex flex-col justify-center overflow-hidden">
+                <p
+                  class="truncate text-base font-medium leading-normal text-zinc-900 dark:text-white"
+                >
+                  Lê Hoàng C
+                </p>
+                <p
+                  class="truncate text-sm font-normal leading-normal text-zinc-500 dark:text-[#92bbc9]"
+                >
+                  lehoangc@email.com
+                </p>
+              </div>
+            </div>
+            <div class="flex shrink-0 items-center gap-2">
+              <div
+                class="shrink-0 rounded-full bg-sky-400/20 px-3 py-1 text-center text-xs font-semibold text-sky-600 dark:bg-sky-400/20 dark:text-sky-300"
+              >
+                User
+              </div>
+              <button
+                class="flex h-9 w-9 items-center justify-center rounded-full text-zinc-600 transition-colors hover:bg-black/5 dark:text-zinc-300 dark:hover:bg-white/10"
+              >
+                <span class="material-symbols-outlined text-xl">more_vert</span>
+              </button>
+            </div>
+          </div>
+          <!-- User Item 4 -->
+          <div
+            class="flex min-h-[72px] items-center gap-4 rounded-lg bg-white p-3 shadow-sm dark:bg-[#233f48]/50"
+          >
+            <div class="flex flex-1 items-center gap-4">
+              <div
+                class="h-14 w-14 flex-shrink-0 rounded-full bg-cover bg-center bg-no-repeat"
+                data-alt="Avatar for Phạm Thị D"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCNtaq8ew3hbkLEQHoO2MCyZK9o0IowJbc38KCY7Gyi4qX6kAJKPTyshLhcgIjuaYc79enL1CW6BRn9F92Dgo9bIJUs8j_sP-UUSfw6OVQu02lgoSTGZ5Oj3egvqns0GjPuf1bQh5PTqEwoVJ2pTIApyfuZQbZwJllLApvnkgn_wu6ZPMEuOoPHrWzr0oj3HSYHPtQhKjX_bgR07oy4maU3imZV4yOEZADQ21yep0dYJyLhiThW-DfYO_dZAN1Ak7jDXOcIVam3g93L');
+                "
+              ></div>
+              <div class="flex flex-col justify-center overflow-hidden">
+                <p
+                  class="truncate text-base font-medium leading-normal text-zinc-900 dark:text-white"
+                >
+                  Phạm Thị D
+                </p>
+                <p
+                  class="truncate text-sm font-normal leading-normal text-zinc-500 dark:text-[#92bbc9]"
+                >
+                  phamthid@email.com
+                </p>
+              </div>
+            </div>
+            <div class="flex shrink-0 items-center gap-2">
+              <div
+                class="shrink-0 rounded-full bg-zinc-400/20 px-3 py-1 text-center text-xs font-semibold text-zinc-600 dark:bg-zinc-400/20 dark:text-zinc-300"
+              >
+                Bị khóa
+              </div>
+              <button
+                class="flex h-9 w-9 items-center justify-center rounded-full text-zinc-600 transition-colors hover:bg-black/5 dark:text-zinc-300 dark:hover:bg-white/10"
+              >
+                <span class="material-symbols-outlined text-xl">more_vert</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+      <!-- Floating Action Button -->
+      <div class="fixed bottom-6 right-6 z-20">
+        <button
+          class="flex h-14 w-14 items-center justify-center rounded-full bg-primary shadow-lg transition-transform hover:scale-105 active:scale-95"
+        >
+          <span class="material-symbols-outlined text-3xl text-white">add</span>
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

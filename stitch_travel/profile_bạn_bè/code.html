@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Travel Profile</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "2rem",
+              xl: "3rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="font-display bg-background-light dark:bg-background-dark">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden"
+    >
+      <!-- Top App Bar -->
+      <div
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10"
+      >
+        <div
+          class="text-slate-900 dark:text-white flex size-12 shrink-0 items-center"
+        >
+          <span class="material-symbols-outlined text-2xl">arrow_back</span>
+        </div>
+        <h2
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+        >
+          Travel Profile
+        </h2>
+        <div class="flex w-12 items-center justify-end">
+          <button
+            class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-slate-900 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+          >
+            <span class="material-symbols-outlined text-2xl">more_vert</span>
+          </button>
+        </div>
+      </div>
+      <!-- Profile Header -->
+      <div class="flex p-4 @container">
+        <div
+          class="flex w-full flex-col gap-4 @[520px]:flex-row @[520px]:justify-between @[520px]:items-center"
+        >
+          <div class="flex gap-4">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-24 w-24"
+              data-alt="User avatar placeholder"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA7xFx2icDWQU_XaSNbwUnLpgb4aI_3cTmp_tacAKosR2vu5UjZ-Jvn1bLc4aIWqZOUo8U2LxlIrSIWzdpcpqHycrjdZ4JPD22-NoWCCxrDd-v6ECHClJuxY51jBLVraMQtQVwsUOppyaCLsGvZWVh64HQ_rGPu60Zyb2XEALtvsJw1vmJNImjc8QHZBH_YApljTQ9hMWXD5_WMTuSAt0Pvs8ozdT4Q_XAFG0llG4sGnE11mac-eY-Vfa9_sJk0cme_5-d0npKMO9GL');
+              "
+            ></div>
+            <div class="flex flex-col justify-center">
+              <p
+                class="text-slate-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]"
+              >
+                Alex Wanderer
+              </p>
+              <p
+                class="text-slate-500 dark:text-gray-400 text-base font-normal leading-normal"
+              >
+                Explorer of mountains and seas.
+              </p>
+            </div>
+          </div>
+          <button
+            class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-background-dark text-sm font-bold leading-normal tracking-[0.015em] w-full max-w-[480px] @[480px]:w-auto"
+          >
+            <span class="truncate">Follow</span>
+          </button>
+        </div>
+      </div>
+      <!-- Profile Stats -->
+      <div class="flex flex-wrap gap-3 px-4 py-3">
+        <div
+          class="flex min-w-[111px] flex-1 basis-[fit-content] flex-col gap-2 rounded-lg border border-slate-200 dark:border-slate-800 p-3 items-center text-center"
+        >
+          <p
+            class="text-slate-900 dark:text-white tracking-light text-2xl font-bold leading-tight"
+          >
+            28
+          </p>
+          <div class="flex items-center gap-2">
+            <p
+              class="text-slate-500 dark:text-gray-400 text-sm font-normal leading-normal"
+            >
+              Trips
+            </p>
+          </div>
+        </div>
+        <div
+          class="flex min-w-[111px] flex-1 basis-[fit-content] flex-col gap-2 rounded-lg border border-slate-200 dark:border-slate-800 p-3 items-center text-center"
+        >
+          <p
+            class="text-slate-900 dark:text-white tracking-light text-2xl font-bold leading-tight"
+          >
+            14.2K
+          </p>
+          <div class="flex items-center gap-2">
+            <p
+              class="text-slate-500 dark:text-gray-400 text-sm font-normal leading-normal"
+            >
+              Followers
+            </p>
+          </div>
+        </div>
+        <div
+          class="flex min-w-[111px] flex-1 basis-[fit-content] flex-col gap-2 rounded-lg border border-slate-200 dark:border-slate-800 p-3 items-center text-center"
+        >
+          <p
+            class="text-slate-900 dark:text-white tracking-light text-2xl font-bold leading-tight"
+          >
+            512
+          </p>
+          <div class="flex items-center gap-2">
+            <p
+              class="text-slate-500 dark:text-gray-400 text-sm font-normal leading-normal"
+            >
+              Following
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- Tabs -->
+      <div
+        class="pb-3 sticky top-[72px] bg-background-light dark:bg-background-dark z-10"
+      >
+        <div
+          class="flex border-b border-slate-200 dark:border-slate-800 px-4 justify-between"
+        >
+          <a
+            class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-slate-900 dark:text-white pb-[13px] pt-4 flex-1"
+            href="#"
+          >
+            <p
+              class="text-slate-900 dark:text-white text-sm font-bold leading-normal tracking-[0.015em]"
+            >
+              Trips
+            </p>
+          </a>
+          <a
+            class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-slate-500 dark:text-gray-400 pb-[13px] pt-4 flex-1"
+            href="#"
+          >
+            <p
+              class="text-slate-500 dark:text-gray-400 text-sm font-bold leading-normal tracking-[0.015em]"
+            >
+              Journal
+            </p>
+          </a>
+          <a
+            class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-slate-500 dark:text-gray-400 pb-[13px] pt-4 flex-1"
+            href="#"
+          >
+            <p
+              class="text-slate-500 dark:text-gray-400 text-sm font-bold leading-normal tracking-[0.015em]"
+            >
+              Reviews
+            </p>
+          </a>
+        </div>
+      </div>
+      <!-- Content Section (Cards) -->
+      <div class="flex flex-col gap-4 p-4">
+        <!-- Card 1 -->
+        <div class="@container">
+          <div
+            class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start shadow-sm bg-white dark:bg-slate-900/50"
+          >
+            <div
+              class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl @xl:rounded-l-xl @xl:rounded-r-none"
+              data-alt="Aerial view of a tropical island with turquoise water and white sand beaches."
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAsplHuan114Vq4EhxLjwzgA5ns9Rn6Z2YPvFuld8gUxwEZ09yRECk7gUWQoRy50KcGlhnMk52YPAqc2nYGXYPg-rTysweDKnHlY8M6b02IGu1IIAYsujUAzmBxZPfLcslMAEVTcBhpy6Q-x9yWatQ3sfrXNx_vd_rGf6-n_FdR2fn3Y_-Kt-oMKjaQpOduOQ0CrOYi9wTl4xaAx8kPyZSwrMRiUIZTaBtFMlCujhYEd615DeEPI6vM0XkAq4gng1XYS3jyZJJJ2fiF');
+              "
+            ></div>
+            <div
+              class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 py-4 @xl:px-4 px-4"
+            >
+              <p
+                class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]"
+              >
+                Island Hopping in Thailand
+              </p>
+              <div class="flex items-end gap-3 justify-between">
+                <div class="flex flex-col gap-1">
+                  <p
+                    class="text-slate-500 dark:text-gray-400 text-base font-normal leading-normal"
+                  >
+                    14 Days
+                  </p>
+                  <p
+                    class="text-slate-500 dark:text-gray-400 text-base font-normal leading-normal"
+                  >
+                    Adventures in Phuket, Krabi, and Phi Phi.
+                  </p>
+                </div>
+                <button
+                  class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 px-4 bg-primary/20 dark:bg-primary/30 text-primary text-sm font-medium leading-normal"
+                >
+                  <span class="truncate">View Trip</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="@container">
+          <div
+            class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start shadow-sm bg-white dark:bg-slate-900/50"
+          >
+            <div
+              class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl @xl:rounded-l-xl @xl:rounded-r-none"
+              data-alt="Ancient stone ruins of Machu Picchu in Peru under a blue sky."
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuChtdsZjeZ15tCOfe1HxiaeRCzuiAf4vl1TFgaUJZkygEsl36xxPgub_5aqzrbXGSFfNpFGTYIYl2pn5Bo-qIzqLnfXLN8VjgUUmQTpbx0BXLJB38xVHqHvzzTSAixVahaUHy94SK0YCmYeV3UFhzE_KmZv6AwF_2qyfhJQ3UNS-t1wrHdcr4gbEeG99IidZPCGaIeF8eP60ohB801dDhCm4Xl_EnEGAU1Jce4VdeTRgbqkMuioNbyUIhnn-3B0NaJwhAnUWBsvxnSz');
+              "
+            ></div>
+            <div
+              class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 py-4 @xl:px-4 px-4"
+            >
+              <p
+                class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]"
+              >
+                Trekking the Inca Trail
+              </p>
+              <div class="flex items-end gap-3 justify-between">
+                <div class="flex flex-col gap-1">
+                  <p
+                    class="text-slate-500 dark:text-gray-400 text-base font-normal leading-normal"
+                  >
+                    7 Days
+                  </p>
+                  <p
+                    class="text-slate-500 dark:text-gray-400 text-base font-normal leading-normal"
+                  >
+                    A journey to the lost city of Machu Picchu.
+                  </p>
+                </div>
+                <button
+                  class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 px-4 bg-primary/20 dark:bg-primary/30 text-primary text-sm font-medium leading-normal"
+                >
+                  <span class="truncate">View Trip</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="@container">
+          <div
+            class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start shadow-sm bg-white dark:bg-slate-900/50"
+          >
+            <div
+              class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl @xl:rounded-l-xl @xl:rounded-r-none"
+              data-alt="A classic red telephone booth on a street in London with Big Ben in the background."
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDiuaeiHYD-jgjqCpYW-KGQge3gBqaoDLZKXDraCyX1tLqyiklNSLH9D6mZN873jBnexG2JAhrz8Yaim8iI3Htq6aNJMz6kbNZTTzKrFhLmHYkTjI9jTsAbs4OJ-jCon_HcUn7CxjONQGcLlb5WLWOt7IYVzpppSSlbulX-yLEdRGka2yjEIfJK7wqeQpaVaidb2i8aMiEBNHkSKV8HCIIsFifJ-nUXaZdeyf7nHjA7CkCHSRgQZtAYaiRFPa8NLnK2czkJa1pSlOsg');
+              "
+            ></div>
+            <div
+              class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 py-4 @xl:px-4 px-4"
+            >
+              <p
+                class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]"
+              >
+                Exploring London's History
+              </p>
+              <div class="flex items-end gap-3 justify-between">
+                <div class="flex flex-col gap-1">
+                  <p
+                    class="text-slate-500 dark:text-gray-400 text-base font-normal leading-normal"
+                  >
+                    5 Days
+                  </p>
+                  <p
+                    class="text-slate-500 dark:text-gray-400 text-base font-normal leading-normal"
+                  >
+                    From the Tower to Buckingham Palace.
+                  </p>
+                </div>
+                <button
+                  class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 px-4 bg-primary/20 dark:bg-primary/30 text-primary text-sm font-medium leading-normal"
+                >
+                  <span class="truncate">View Trip</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

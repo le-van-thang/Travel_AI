@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Travel AI Assistant</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "1rem",
+              xl: "1.5rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      class="relative flex h-screen w-full flex-col bg-background-light dark:bg-background-dark font-display group/design-root overflow-hidden"
+    >
+      <!-- Top App Bar -->
+      <div
+        class="flex shrink-0 items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between border-b border-white/10"
+      >
+        <div class="flex size-12 shrink-0 items-center justify-start">
+          <span
+            class="material-symbols-outlined text-zinc-300 dark:text-white"
+            style="font-size: 24px"
+            >arrow_back</span
+          >
+        </div>
+        <h2
+          class="text-zinc-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+        >
+          Trợ lý Du lịch AI
+        </h2>
+        <div class="flex w-12 items-center justify-end">
+          <button
+            class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-zinc-300 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+          >
+            <span class="material-symbols-outlined" style="font-size: 24px"
+              >more_vert</span
+            >
+          </button>
+        </div>
+      </div>
+      <!-- Chat Window -->
+      <div class="flex-1 overflow-y-auto p-4 space-y-6">
+        <!-- AI Welcome Message -->
+        <div class="flex items-end gap-3">
+          <div
+            class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0"
+            data-alt="AI Assistant avatar with a simple, abstract logo"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJCJDkBZUB5piewQvi9KVT-8TQ10f98yfabpJqO34x1D6O7IAB4ygCnjXHmUHjPDDIlpr-xJAcUArH6WRxXvlWN0vIY9rSSItCh36tjBLXSWg904-SJt_PU0abLq4C6h3CnZU4bIZt0EoHf1kcBgOSI9LBhsbquPjXrjn-dXGq8FPV7N6Cl3V7NY1hWxET-L0l30rca-pu1ywYocbtcsiprpgtuJcZribsgyAYE0eFRk-mCf155rF98IZx-FKbszNG0iTtSlyN-cSt');
+            "
+          ></div>
+          <div class="flex flex-1 flex-col gap-1 items-start">
+            <p
+              class="text-zinc-500 dark:text-[#92bbc9] text-[13px] font-normal leading-normal max-w-[360px]"
+            >
+              Trợ lý AI
+            </p>
+            <p
+              class="text-base font-normal leading-normal flex max-w-[360px] rounded-xl px-4 py-3 bg-zinc-200 dark:bg-[#233f48] text-zinc-800 dark:text-white rounded-bl-none"
+            >
+              Xin chào! Tôi có thể giúp gì cho chuyến đi sắp tới của bạn?
+            </p>
+          </div>
+        </div>
+        <!-- User Message -->
+        <div class="flex items-end gap-3 justify-end">
+          <div class="flex flex-1 flex-col gap-1 items-end">
+            <p
+              class="text-zinc-500 dark:text-[#92bbc9] text-[13px] font-normal leading-normal max-w-[360px] text-right"
+            >
+              Bạn
+            </p>
+            <p
+              class="text-base font-normal leading-normal flex max-w-[360px] rounded-xl px-4 py-3 bg-primary text-background-dark rounded-br-none"
+            >
+              Thời tiết ở Đà Nẵng ngày mai thế nào?
+            </p>
+          </div>
+          <div
+            class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0"
+            data-alt="User avatar with a gradient background"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuABGjg90yyeJt_EU15Lkk86DcWe-X8uOsCTIC7k8pvlZIIk2YdoPsQ6pb-czlunVlhXLCzE79J6_U-WkU4G1czLB0LW7HfjyL0mn0jZOaeii3qxpGPC0g9hwden4E2G3grzukJ2bfU58NpueUPPxQjI5NdGdMtF_VdPiOIGXsDoe1-eEokuO-SfqwQpDMWMrtFIKfaj8ATLcUAaGmqQUE0JxuZDz3PZgVd7D_Vb2ZcOYYKUTa2N0hhS7PAg7FeR5jd0IzCP47zH9rMa');
+            "
+          ></div>
+        </div>
+        <!-- AI Response with Loading Indicator -->
+        <div class="flex items-end gap-3">
+          <div
+            class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0"
+            data-alt="AI Assistant avatar with a simple, abstract logo"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA-yWFazEDc3b7e1cUPBNbK7mIPl3guRNzR5cnEbdBt4GEXPpKFUA9fWfcLzubfjyMq9ZKWi5Zn2N1C7XnMsW8qumaiIWgeCb2H4H_4ahuybGSzdiiBZV1ExXdGg9zONYh3H7aAcjT1EtMPvGthwdY3oDFmFlP1TAxLxWMUFUp6RNAJLy49HnoHdxTDg6trj8D7Est__9kQvvS-3pBK2TXQpnKaDCHxzg-JAG4Cho-LLtUseVpuo6JwCymK6CovYt6vhrbO_PAAQoae');
+            "
+          ></div>
+          <div class="flex flex-1 flex-col gap-1 items-start">
+            <p
+              class="text-zinc-500 dark:text-[#92bbc9] text-[13px] font-normal leading-normal max-w-[360px]"
+            >
+              Trợ lý AI
+            </p>
+            <div
+              class="flex items-center gap-2 rounded-xl px-4 py-3 bg-zinc-200 dark:bg-[#233f48] rounded-bl-none"
+            >
+              <div
+                class="size-2 bg-primary/50 rounded-full animate-pulse"
+              ></div>
+              <div
+                class="size-2 bg-primary/50 rounded-full animate-pulse [animation-delay:0.2s]"
+              ></div>
+              <div
+                class="size-2 bg-primary/50 rounded-full animate-pulse [animation-delay:0.4s]"
+              ></div>
+            </div>
+          </div>
+        </div>
+        <!-- AI Response (example of a final response) -->
+        <div class="flex items-end gap-3">
+          <div
+            class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0"
+            data-alt="AI Assistant avatar with a simple, abstract logo"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCKbisTF3KpsQkry_bt0yl8qCJ9Y3vcj1L-hKq-yXh4GwqF6OL0vWCt8laZHx5ZviNdmZHR4QL4FPCUciHafSOZBmvIWd8TBzjK1EzAQFiJ1e9NgSn5uMcdczLf6WHyR4NZlHJfRg-6KTXV07geC0GQ4cZGM93P2AYalORh-xPup3ercpobrXAEFU9GqKVs63BEuSCCe4RPl8YqHX9DHRhcHOIhPJSeCBvprenFKswEuR2YwqyBk9F3JZJeTSA13wfnmLP9HSDotC5e');
+            "
+          ></div>
+          <div class="flex flex-1 flex-col gap-1 items-start">
+            <p
+              class="text-zinc-500 dark:text-[#92bbc9] text-[13px] font-normal leading-normal max-w-[360px]"
+            >
+              Trợ lý AI
+            </p>
+            <p
+              class="text-base font-normal leading-normal flex max-w-[360px] rounded-xl px-4 py-3 bg-zinc-200 dark:bg-[#233f48] text-zinc-800 dark:text-white rounded-bl-none"
+            >
+              Thời tiết ở Đà Nẵng ngày mai sẽ có nắng, nhiệt độ cao nhất là
+              32°C. Một ngày tuyệt vời để đi biển!
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- Quick Replies / Suggested Questions -->
+      <div class="flex shrink-0 flex-col gap-3 p-4 pt-0">
+        <div class="flex gap-3 overflow-x-auto pb-2">
+          <div
+            class="flex h-10 cursor-pointer shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary/20 px-4"
+          >
+            <p
+              class="text-primary text-sm font-medium leading-normal whitespace-nowrap"
+            >
+              Gợi ý điểm ăn uống
+            </p>
+          </div>
+          <div
+            class="flex h-10 cursor-pointer shrink-0 items-center justify-center gap-x-2 rounded-lg bg-zinc-200 dark:bg-[#233f48] px-4"
+          >
+            <p
+              class="text-zinc-800 dark:text-white text-sm font-medium leading-normal whitespace-nowrap"
+            >
+              Di chuyển từ sân bay?
+            </p>
+          </div>
+          <div
+            class="flex h-10 cursor-pointer shrink-0 items-center justify-center gap-x-2 rounded-lg bg-zinc-200 dark:bg-[#233f48] px-4"
+          >
+            <p
+              class="text-zinc-800 dark:text-white text-sm font-medium leading-normal whitespace-nowrap"
+            >
+              Lên kế hoạch cho ngày mai
+            </p>
+          </div>
+        </div>
+        <!-- Input Field -->
+        <div
+          class="flex items-center gap-3 rounded-xl bg-zinc-200 dark:bg-[#233f48] p-2"
+        >
+          <input
+            class="flex-1 bg-transparent px-2 text-zinc-800 dark:text-white placeholder:text-zinc-500 focus:outline-none"
+            placeholder="Hỏi tôi bất cứ điều gì về du lịch..."
+            type="text"
+          />
+          <button
+            class="flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-lg bg-primary text-background-dark"
+          >
+            <span class="material-symbols-outlined" style="font-size: 24px"
+              >send</span
+            >
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

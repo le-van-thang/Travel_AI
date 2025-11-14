@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Lịch trình của tôi - Personal Travel AI</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden"
+    >
+      <!-- Top App Bar -->
+      <div
+        class="sticky top-0 z-10 flex flex-col bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm"
+      >
+        <div class="flex items-center p-4">
+          <div
+            class="flex size-12 shrink-0 items-center justify-start text-primary"
+          >
+            <span class="material-symbols-outlined text-3xl">luggage</span>
+          </div>
+          <h1
+            class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white"
+          >
+            Lịch trình của tôi
+          </h1>
+          <div class="flex w-12 items-center justify-end">
+            <button
+              class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-background-dark text-base font-bold leading-normal tracking-[0.015em]"
+            >
+              <span class="material-symbols-outlined">add</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <main class="flex-1 px-4 pb-24">
+        <!-- Search and Filter Bar -->
+        <div class="py-3">
+          <label class="flex min-w-40 h-12 w-full flex-col">
+            <div class="flex h-full w-full flex-1 items-stretch rounded-lg">
+              <div
+                class="flex items-center justify-center rounded-l-lg border-r-0 border-none bg-gray-200 dark:bg-gray-800 pl-4 text-gray-500 dark:text-gray-400"
+              >
+                <span class="material-symbols-outlined">search</span>
+              </div>
+              <input
+                class="form-input flex h-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg border-l-0 border-none bg-gray-200 dark:bg-gray-800 px-4 text-base font-normal leading-normal text-gray-900 placeholder:text-gray-500 dark:text-white dark:placeholder:text-gray-400 focus:border-none focus:outline-0 focus:ring-0"
+                placeholder="Tìm kiếm chuyến đi..."
+                value=""
+              />
+            </div>
+          </label>
+        </div>
+        <!-- Chips for Filtering -->
+        <div class="flex gap-2 p-3 overflow-x-auto">
+          <button
+            class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-4 pr-4 text-background-dark"
+          >
+            <p class="text-sm font-medium leading-normal">Tất cả</p>
+          </button>
+          <button
+            class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-gray-800 pl-4 pr-4 text-gray-900 dark:text-white"
+          >
+            <p class="text-sm font-medium leading-normal">Sắp diễn ra</p>
+          </button>
+          <button
+            class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-gray-800 pl-4 pr-4 text-gray-900 dark:text-white"
+          >
+            <p class="text-sm font-medium leading-normal">Đã hoàn thành</p>
+          </button>
+          <button
+            class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-gray-800 pl-4 pr-4 text-gray-900 dark:text-white"
+          >
+            <p class="text-sm font-medium leading-normal">Bản nháp</p>
+          </button>
+        </div>
+        <!-- Trip Cards List -->
+        <div class="flex flex-col gap-4 py-4 @container">
+          <!-- Card 1: Upcoming Trip -->
+          <div
+            class="flex flex-col items-stretch justify-start overflow-hidden rounded-xl bg-white shadow-md dark:bg-gray-900"
+          >
+            <div
+              class="relative w-full bg-center bg-no-repeat aspect-[16/7] bg-cover"
+              data-alt="Vibrant aerial view of Da Nang's coastline with the Dragon Bridge"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAvBMPnHOGhWEOzxWkJ6W8AtCqCj4-o7ilW4JURVRTNK2sdbf2VvKhaQBAAN7HUyxNJwQypEW1V1JO_8XMpGoChxHD5dtUbBl0aagHZDZGQGiL-q8f9W1R385fSOLJPQcFx-huuxTF1sjDhgG4gyr70aNaFEeyZCW-lzWDshZLYRtTo25PTAHWsg-LEt3wFuCkw76apIHYnt9_iWIFdX56POeCXGQGVbsDCQkhSLp9PECnHhF82x8XdwFre2SFgnSGc5_lcbymMdrV1');
+              "
+            >
+              <div
+                class="absolute top-3 left-3 rounded-full bg-green-500/20 px-3 py-1 text-xs font-medium text-green-400 backdrop-blur-sm"
+              >
+                Sắp diễn ra
+              </div>
+            </div>
+            <div
+              class="flex w-full grow flex-col items-stretch justify-center gap-3 p-4"
+            >
+              <h2
+                class="text-lg font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white"
+              >
+                Khám phá Đà Nẵng - Hội An
+              </h2>
+              <div
+                class="flex flex-col gap-2 text-sm text-gray-600 dark:text-gray-400"
+              >
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-base"
+                    >calendar_month</span
+                  >
+                  <span>15/08 - 20/08/2024</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-base"
+                    >location_on</span
+                  >
+                  <span>Đà Nẵng, Việt Nam</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-end">
+                <button
+                  class="flex h-8 w-8 cursor-pointer items-center justify-center overflow-hidden rounded-full text-gray-600 hover:bg-gray-200 dark:text-gray-400 dark:hover:bg-gray-800"
+                >
+                  <span class="material-symbols-outlined text-xl"
+                    >more_vert</span
+                  >
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2: Completed Trip -->
+          <div
+            class="flex flex-col items-stretch justify-start overflow-hidden rounded-xl bg-white shadow-md dark:bg-gray-900"
+          >
+            <div
+              class="relative w-full bg-center bg-no-repeat aspect-[16/7] bg-cover"
+              data-alt="A serene view of Mount Fuji during autumn with red maple leaves"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA4zrs26zKxY_13Ddvm0siklMbBFCZo2NW2YZ0stXS84pbD_AwBUnvYfh7ZisMOEDF4aZDoTRhNVFOwvIQMxoe4HRMjsSgVmc5FlepRhdnVVMK9qS6kjd1QUtQcbBu4XDDi9yt2Lyms_bsDxSt5qOzxhXK5FBT4Jzt3NEjQUEXD6o3yGA8FPyzv6IG2nNKDvJ1V0GogIf0C220IoWdj52XWOgMbjZOBy41MUd8mabY33qsiYYPqbFSItSecuMs-BOb0PfguN5t2xlcF');
+              "
+            >
+              <div
+                class="absolute top-3 left-3 rounded-full bg-gray-500/20 px-3 py-1 text-xs font-medium text-gray-400 backdrop-blur-sm"
+              >
+                Đã hoàn thành
+              </div>
+            </div>
+            <div
+              class="flex w-full grow flex-col items-stretch justify-center gap-3 p-4"
+            >
+              <h2
+                class="text-lg font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white"
+              >
+                Chuyến đi Nhật Bản mùa thu
+              </h2>
+              <div
+                class="flex flex-col gap-2 text-sm text-gray-600 dark:text-gray-400"
+              >
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-base"
+                    >calendar_month</span
+                  >
+                  <span>01/10 - 10/10/2023</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-base"
+                    >location_on</span
+                  >
+                  <span>Tokyo, Nhật Bản</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-end">
+                <button
+                  class="flex h-8 w-8 cursor-pointer items-center justify-center overflow-hidden rounded-full text-gray-600 hover:bg-gray-200 dark:text-gray-400 dark:hover:bg-gray-800"
+                >
+                  <span class="material-symbols-outlined text-xl"
+                    >more_vert</span
+                  >
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3: Draft Trip -->
+          <div
+            class="flex flex-col items-stretch justify-start overflow-hidden rounded-xl bg-white shadow-md dark:bg-gray-900"
+          >
+            <div
+              class="relative w-full bg-center bg-no-repeat aspect-[16/7] bg-cover"
+              data-alt="A picturesque landscape of Ha Long Bay with limestone karsts and emerald water"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBSI2ArYApTEy4hwgJr42my6KbBDCBo3e4ORQbAn1NUldnVxT_LPylaZ05Kb5NZ6VhQ4VI7J-MKwKo_EloL1EGzxui4BQnd7SawCBQBpUB_Sw54kHfI_VrQHUQrLLNPFa9Y1eyTbCD5TO08iyzAKVmDJ_b8iPNwzCrCDYSA2MylpmpnBteurkT4jwb9AglEOxrbGfu5Mt7EUPmUxCIFxGjfZBD5ZkEr0DTjObFl22khrZ8V9LNy5zIBLZmYfCbL9H0BZv4gvXL6g3qR');
+              "
+            >
+              <div
+                class="absolute top-3 left-3 rounded-full bg-amber-500/20 px-3 py-1 text-xs font-medium text-amber-400 backdrop-blur-sm"
+              >
+                Bản nháp
+              </div>
+            </div>
+            <div
+              class="flex w-full grow flex-col items-stretch justify-center gap-3 p-4"
+            >
+              <h2
+                class="text-lg font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white"
+              >
+                Tuần trăng mật tại Hạ Long
+              </h2>
+              <div
+                class="flex flex-col gap-2 text-sm text-gray-600 dark:text-gray-400"
+              >
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-base"
+                    >calendar_month</span
+                  >
+                  <span>Chưa xác định</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-base"
+                    >location_on</span
+                  >
+                  <span>Hạ Long, Việt Nam</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-end">
+                <button
+                  class="flex h-8 w-8 cursor-pointer items-center justify-center overflow-hidden rounded-full text-gray-600 hover:bg-gray-200 dark:text-gray-400 dark:hover:bg-gray-800"
+                >
+                  <span class="material-symbols-outlined text-xl"
+                    >more_vert</span
+                  >
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Empty State (Uncomment to view) -->
+          <!-- 
+        <div class="flex flex-col items-center justify-center gap-4 rounded-xl border border-dashed border-gray-300 dark:border-gray-700 p-8 text-center mt-8">
+            <div class="flex h-20 w-20 items-center justify-center rounded-full bg-primary/20 text-primary">
+                <span class="material-symbols-outlined text-5xl">explore</span>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 dark:text-white">Chưa có kế hoạch nào</h3>
+            <p class="max-w-xs text-gray-600 dark:text-gray-400">Hãy bắt đầu tạo chuyến đi mơ ước của bạn cùng Trợ lý AI!</p>
+            <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary text-background-dark text-base font-medium leading-normal gap-2 mt-4">
+                <span class="material-symbols-outlined">add</span>
+                <span class="truncate">Tạo lịch trình mới</span>
+            </button>
+        </div>
+        --></div>
+      </main>
+      <!-- Floating Action Button -->
+      <button
+        class="fixed bottom-6 right-6 flex h-14 w-14 cursor-pointer items-center justify-center overflow-hidden rounded-2xl bg-primary text-background-dark shadow-lg"
+      >
+        <span class="material-symbols-outlined text-3xl">add</span>
+      </button>
+    </div>
+  </body>
+</html>

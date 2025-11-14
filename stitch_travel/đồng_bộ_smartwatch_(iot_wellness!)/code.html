@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Thiết Bị Sức Khỏe</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+        font-size: 24px; /* Default size */
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#136dec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101822",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "Noto Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden"
+    >
+      <!-- Top App Bar -->
+      <div
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10"
+      >
+        <div
+          class="flex size-12 shrink-0 items-center text-slate-800 dark:text-white"
+        >
+          <span class="material-symbols-outlined">arrow_back</span>
+        </div>
+        <h2
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+        >
+          Thiết Bị Sức Khỏe
+        </h2>
+        <div class="flex size-12 shrink-0 items-center"></div>
+      </div>
+      <!-- Connection Status Card -->
+      <div class="p-4">
+        <div
+          class="flex items-stretch justify-between gap-4 rounded-xl bg-primary/10 dark:bg-[#192433] p-4 shadow-[0_0_4px_rgba(0,0,0,0.1)]"
+        >
+          <div class="flex flex-col gap-1 flex-[2_2_0px]">
+            <p
+              class="text-slate-900 dark:text-white text-base font-bold leading-tight"
+            >
+              Đã kết nối với Apple Watch
+            </p>
+            <p
+              class="text-slate-500 dark:text-[#92a9c9] text-sm font-normal leading-normal"
+            >
+              Đồng bộ lần cuối: 2 phút trước
+            </p>
+          </div>
+          <div class="flex flex-1 items-center justify-center">
+            <div
+              class="flex size-16 items-center justify-center rounded-full bg-primary/20 dark:bg-primary/30 text-primary"
+            >
+              <span class="material-symbols-outlined" style="font-size: 36px"
+                >cloud_sync</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Instructional Text -->
+      <div class="px-4 pb-4">
+        <p
+          class="text-slate-500 dark:text-slate-400 text-center text-sm font-normal leading-relaxed"
+        >
+          Đồng bộ dữ liệu sức khỏe để nhận gợi ý hoạt động phù hợp và cảnh báo
+          an toàn trong chuyến đi của bạn.
+        </p>
+      </div>
+      <!-- My Devices Section -->
+      <div>
+        <h3
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4"
+        >
+          Thiết bị của tôi
+        </h3>
+        <div class="flex flex-col gap-2 px-4">
+          <!-- List Item 1 -->
+          <div
+            class="flex items-center gap-4 bg-slate-100 dark:bg-slate-800/50 p-3 rounded-lg min-h-[72px] justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-14"
+                data-alt="Apple Watch Series 8 on a dark background"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAfPcFoZUZokjfxRwi2LeTPYc0yfUKZRdmgk0qWBPw5VtfuJUxpuq4e4grAV6bq4OL2HKb4xy4LediyNVAYvuHYymN2LJyPC4AM6O06FUaIXfBu-pYEHL8OWuWh_lV9FWfuQulJ39fs48awZHI6DWpeybieRR04ec0E4p4v8a6NSr-01R-MpyL3XJcCS81WSXGO59MsL9lS-lioZYS2NhFiUVHPkkt8_r7CJjFfaa-USInBuRNKH1oiIsaihWiHqtvUZA8wpvh0tCE_');
+                "
+              ></div>
+              <div class="flex flex-col justify-center">
+                <p
+                  class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                >
+                  Apple Watch Series 8
+                </p>
+                <p
+                  class="text-slate-500 dark:text-[#92a9c9] text-sm font-normal leading-normal line-clamp-2"
+                >
+                  Pin: 85%
+                </p>
+              </div>
+            </div>
+            <div class="shrink-0">
+              <div
+                class="text-slate-400 dark:text-slate-500 flex size-7 items-center justify-center"
+              >
+                <span class="material-symbols-outlined">more_vert</span>
+              </div>
+            </div>
+          </div>
+          <!-- List Item 2 -->
+          <div
+            class="flex items-center gap-4 bg-slate-100 dark:bg-slate-800/50 p-3 rounded-lg min-h-[72px] justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-14"
+                data-alt="Garmin smartwatch showing a map"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA5fPD67Q2jFzwjLiJhAKxuhicf3hQA7KKOiqolJeT_ylRYraxr0q_DIMUbsZcGaEwLuumhu0yfo6hZjSKrmNgOsvgp6PAznTqal4PIg93QqF80BNBMi4WTNLAMUlr_2uj7FB8TckZSopBqmrRMoNsrNH2NIgmYUI_PIu8ppjZoOYjoDwdBSNDWfT7soWeaE3eFcggPGs3e6iGjN0uRhOtk13NWrE3J0IxKGRNZWJxXAQJb-q4MUbqDp8N6Zeuqo8vFCbaP3DDyC8OT');
+                "
+              ></div>
+              <div class="flex flex-col justify-center">
+                <p
+                  class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                >
+                  Garmin Fenix 7
+                </p>
+                <p
+                  class="text-slate-500 dark:text-[#92a9c9] text-sm font-normal leading-normal line-clamp-2"
+                >
+                  Pin: 63%
+                </p>
+              </div>
+            </div>
+            <div class="shrink-0">
+              <div
+                class="text-slate-400 dark:text-slate-500 flex size-7 items-center justify-center"
+              >
+                <span class="material-symbols-outlined">more_vert</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Add New Device Section -->
+      <div class="pt-6">
+        <h3
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4"
+        >
+          Thêm thiết bị mới
+        </h3>
+        <div class="flex flex-col gap-2 px-4">
+          <!-- Add Item 1 -->
+          <div
+            class="flex items-center gap-4 bg-slate-100 dark:bg-slate-800/50 p-3 rounded-lg min-h-[72px] justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="flex items-center justify-center bg-slate-200 dark:bg-slate-700/50 rounded-lg size-14"
+                data-alt="Apple Health logo"
+              >
+                <img
+                  alt="Apple Health logo"
+                  class="h-8 w-8 object-contain"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMX3S10fDu59vhuxqjnMikxX68H4TSqhYg5SgyT2IQrY1Z4eYkcuYvHhy-nrFvFihtd1s03-ARe0mXLuVynNRfLFeMM_VmDK43EG0_dX7cD5tGiGx1DDzFlaXHBdje1sJpgS-BTC3Um31WpAyE-9Ma8j6GzbPIVj0f-GfYEi3zElmifyOtgI9BJpd9WuD-MOe_Ksdje-BU7FBbYFGWsdtcGqiXkTQ-58p_40f2I880XDuNPJkvTKAdQE3sCnexvZGyBReVQrJpYSg1"
+                />
+              </div>
+              <div class="flex flex-col justify-center">
+                <p
+                  class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                >
+                  Apple Health
+                </p>
+              </div>
+            </div>
+            <div class="shrink-0">
+              <div class="text-primary flex size-7 items-center justify-center">
+                <span class="material-symbols-outlined">add_circle</span>
+              </div>
+            </div>
+          </div>
+          <!-- Add Item 2 -->
+          <div
+            class="flex items-center gap-4 bg-slate-100 dark:bg-slate-800/50 p-3 rounded-lg min-h-[72px] justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="flex items-center justify-center bg-slate-200 dark:bg-slate-700/50 rounded-lg size-14"
+                data-alt="Garmin Connect logo"
+              >
+                <img
+                  alt="Garmin Connect logo"
+                  class="h-8 w-8 object-contain"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrPLb7Wec6UinVGGjzaiByhqmbkr3jKPVKar54SGnSCPoZ3QGgP-DLhb1CAjk1Z_DFrcYdVcJgUy7pp2PtCMEhwbyGtcNk3ACMHd99i7VFqhvdCxm0xEFSKZ1-fVhcV_EzoRIpsiStzVf8967K1lR_spDJsuD9r-54cD6_4cCNKfk9_DamDH5pDeynPmiuL_mrVOqKjUGjWCdXTFlSRMZQx2LlUTdLluf10eM-O2C-G-JRZ0g1VF5So9K65xAnUDGaRJyWXbAvHojt"
+                />
+              </div>
+              <div class="flex flex-col justify-center">
+                <p
+                  class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                >
+                  Garmin Connect
+                </p>
+              </div>
+            </div>
+            <div class="shrink-0">
+              <div class="text-primary flex size-7 items-center justify-center">
+                <span class="material-symbols-outlined">add_circle</span>
+              </div>
+            </div>
+          </div>
+          <!-- Add Item 3 -->
+          <div
+            class="flex items-center gap-4 bg-slate-100 dark:bg-slate-800/50 p-3 rounded-lg min-h-[72px] justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="flex items-center justify-center bg-slate-200 dark:bg-slate-700/50 rounded-lg size-14"
+                data-alt="Fitbit logo"
+              >
+                <img
+                  alt="Fitbit logo"
+                  class="h-8 w-8 object-contain"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9ndBAQhJzLTz0kmLMFzg-rQ34wM4-YAEXGBsWn3obFGCU6U8Jsxw42M84qBAuuSfQMsafyV9AlolVM-okO24d4P9Pl6M35snOtda3YYoiXwhAwTeVujFM7MGs63-ZLH6HVVP8qNlsJV26HoQW7_vc7m2klKlFClqPHmaSnLtf4QFRNQwl-qmAFYjdfiTCArd52LJknb96WivsVREilXGvmLj363u7i4L5Yy4-xpmn1RMQR8yRORl9qbwIpviczpXVQmNMQ5ClMCoT"
+                />
+              </div>
+              <div class="flex flex-col justify-center">
+                <p
+                  class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                >
+                  Fitbit
+                </p>
+              </div>
+            </div>
+            <div class="shrink-0">
+              <div class="text-primary flex size-7 items-center justify-center">
+                <span class="material-symbols-outlined">add_circle</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- CTA Button -->
+      <div
+        class="p-4 mt-auto sticky bottom-0 bg-background-light dark:bg-background-dark py-4"
+      >
+        <button
+          class="flex w-full items-center justify-center gap-2 rounded-lg bg-primary px-5 py-3 text-base font-bold text-white shadow-sm hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 dark:focus:ring-offset-background-dark"
+        >
+          <span class="material-symbols-outlined">bluetooth_searching</span>
+          Quét tìm thiết bị
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

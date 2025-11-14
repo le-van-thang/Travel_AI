@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Personal Travel AI - Tạo tài khoản</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+      input::placeholder {
+        color: #ffffff59;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-dark font-display text-white">
+    <div class="flex min-h-screen flex-col items-center justify-center p-6">
+      <div class="w-full max-w-md">
+        <div class="mb-8 text-center">
+          <span class="material-symbols-outlined text-primary text-5xl"
+            >travel_explore</span
+          >
+          <h1 class="mt-2 text-3xl font-bold tracking-tight">Tạo tài khoản</h1>
+          <p class="mt-2 text-white/60">
+            Bắt đầu hành trình của bạn với chúng tôi.
+          </p>
+        </div>
+        <form action="#" class="space-y-4" method="POST">
+          <div>
+            <label class="sr-only" for="name">Tên người dùng</label>
+            <div class="relative">
+              <span
+                class="material-symbols-outlined pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-white/50"
+                >person</span
+              >
+              <input
+                class="w-full rounded-lg border border-white/20 bg-white/5 py-3 pl-11 pr-3 text-base placeholder-white/30 focus:border-primary focus:ring-primary"
+                id="name"
+                name="name"
+                placeholder="Tên người dùng"
+                required=""
+                type="text"
+              />
+            </div>
+          </div>
+          <div>
+            <label class="sr-only" for="email">Email</label>
+            <div class="relative">
+              <span
+                class="material-symbols-outlined pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-white/50"
+                >mail</span
+              >
+              <input
+                class="w-full rounded-lg border border-white/20 bg-white/5 py-3 pl-11 pr-3 text-base placeholder-white/30 focus:border-primary focus:ring-primary"
+                id="email"
+                name="email"
+                placeholder="Email"
+                required=""
+                type="email"
+              />
+            </div>
+          </div>
+          <div>
+            <label class="sr-only" for="password">Mật khẩu</label>
+            <div class="relative">
+              <span
+                class="material-symbols-outlined pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-white/50"
+                >lock</span
+              >
+              <input
+                class="w-full rounded-lg border border-white/20 bg-white/5 py-3 pl-11 pr-3 text-base placeholder-white/30 focus:border-primary focus:ring-primary"
+                id="password"
+                name="password"
+                placeholder="Mật khẩu"
+                required=""
+                type="password"
+              />
+            </div>
+          </div>
+          <div>
+            <label class="sr-only" for="confirm-password"
+              >Xác nhận mật khẩu</label
+            >
+            <div class="relative">
+              <span
+                class="material-symbols-outlined pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-white/50"
+                >password</span
+              >
+              <input
+                class="w-full rounded-lg border border-white/20 bg-white/5 py-3 pl-11 pr-3 text-base placeholder-white/30 focus:border-primary focus:ring-primary"
+                id="confirm-password"
+                name="confirm-password"
+                placeholder="Xác nhận mật khẩu"
+                required=""
+                type="password"
+              />
+            </div>
+          </div>
+          <button
+            class="flex w-full cursor-pointer items-center justify-center rounded-lg bg-primary px-5 py-3 text-base font-bold leading-normal tracking-[0.015em] text-background-dark transition-colors hover:bg-primary/90"
+            type="submit"
+          >
+            <span class="truncate">Tạo tài khoản</span>
+          </button>
+        </form>
+        <div class="mt-6 text-center">
+          <p class="text-sm text-white/60">
+            Đã có tài khoản?
+            <a class="font-medium text-primary hover:underline" href="#"
+              >Đăng nhập</a
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

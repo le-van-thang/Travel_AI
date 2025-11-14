@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Ưu đãi &amp; Khuyến mãi</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "2rem",
+              xl: "3rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="font-display bg-background-light dark:bg-background-dark">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden"
+    >
+      <!-- Top App Bar -->
+      <header
+        class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm"
+      >
+        <div class="flex items-center p-4 pb-2 justify-between">
+          <div
+            class="flex size-12 shrink-0 items-center justify-start text-zinc-900 dark:text-white"
+          >
+            <span class="material-symbols-outlined text-2xl">arrow_back</span>
+          </div>
+          <h1
+            class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+          >
+            Ưu đãi &amp; Khuyến mãi
+          </h1>
+          <div class="flex w-12 items-center justify-end">
+            <button
+              class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-zinc-900 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+            >
+              <span class="material-symbols-outlined text-2xl"
+                >bookmark_border</span
+              >
+            </button>
+          </div>
+        </div>
+        <!-- Search Bar -->
+        <div class="px-4 py-3">
+          <label class="flex flex-col min-w-40 h-12 w-full">
+            <div class="flex w-full flex-1 items-stretch rounded-full h-full">
+              <div
+                class="text-zinc-500 dark:text-zinc-400 flex border-none bg-zinc-200/50 dark:bg-white/5 items-center justify-center pl-4 rounded-l-full border-r-0"
+              >
+                <span class="material-symbols-outlined text-2xl">search</span>
+              </div>
+              <input
+                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-full text-zinc-900 dark:text-white focus:outline-0 focus:ring-0 border-none bg-zinc-200/50 dark:bg-white/5 focus:border-none h-full placeholder:text-zinc-500 dark:placeholder:text-zinc-400 px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal"
+                placeholder="Tìm kiếm ưu đãi, thương hiệu..."
+                value=""
+              />
+            </div>
+          </label>
+        </div>
+        <!-- Chips -->
+        <div
+          class="flex gap-3 p-3 overflow-x-auto whitespace-nowrap pb-4"
+          style="scrollbar-width: none; -ms-overflow-style: none"
+        >
+          <div
+            class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-4 pr-4"
+          >
+            <p class="text-background-dark text-sm font-bold leading-normal">
+              Gợi ý cho bạn
+            </p>
+          </div>
+          <div
+            class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200/50 dark:bg-white/5 pl-4 pr-4"
+          >
+            <p
+              class="text-zinc-900 dark:text-white text-sm font-medium leading-normal"
+            >
+              Khách sạn
+            </p>
+          </div>
+          <div
+            class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200/50 dark:bg-white/5 pl-4 pr-4"
+          >
+            <p
+              class="text-zinc-900 dark:text-white text-sm font-medium leading-normal"
+            >
+              Vé máy bay
+            </p>
+          </div>
+          <div
+            class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200/50 dark:bg-white/5 pl-4 pr-4"
+          >
+            <p
+              class="text-zinc-900 dark:text-white text-sm font-medium leading-normal"
+            >
+              Tour du lịch
+            </p>
+          </div>
+          <div
+            class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200/50 dark:bg-white/5 pl-4 pr-4"
+          >
+            <p
+              class="text-zinc-900 dark:text-white text-sm font-medium leading-normal"
+            >
+              Ăn uống
+            </p>
+          </div>
+        </div>
+      </header>
+      <!-- Main Content -->
+      <main class="flex-1 px-4 pb-4">
+        <div class="flex flex-col gap-4">
+          <!-- Card 1 -->
+          <div class="w-full @container">
+            <div
+              class="flex flex-col items-stretch justify-start rounded-lg bg-white dark:bg-zinc-900/50 shadow-sm"
+            >
+              <div
+                class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg"
+                data-alt="A promotional image for Vietnam Airlines showing an airplane wing over clouds."
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCxnDv88PEAjwI0aPqVXJbFCbM02weX0WGao21qA43Cy0mblWuX9KdFT8XyFilTcvrE_aPKTeR52npba7x3LYwS8VPs3azzRApFQ_YfOBCLsu_8-8dbmi2h3sKM8Ve4ARHZjv6c9lm3BF51OV5VgFnVdtnQu9OhYie-e_ZXfBwQyidqZRCOjwHR8iYSclg5cAIc4MSx-UbCI7-BZlClmxQHgd06NPgjAeJmuyqcmYUpbua6c8RCHJgY2FTrgyKPsAWeIKy70G-exmuJ');
+                "
+              ></div>
+              <div
+                class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4"
+              >
+                <p
+                  class="text-zinc-500 dark:text-zinc-400 text-sm font-normal leading-normal"
+                >
+                  Vietnam Airlines
+                </p>
+                <p
+                  class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]"
+                >
+                  Giảm 500k cho vé máy bay
+                </p>
+                <div class="flex items-end gap-3 justify-between mt-2">
+                  <div class="flex flex-col gap-1">
+                    <p
+                      class="text-zinc-600 dark:text-zinc-300 text-sm font-normal leading-normal"
+                    >
+                      Áp dụng cho đơn hàng từ 5 triệu.
+                    </p>
+                    <p
+                      class="text-zinc-600 dark:text-zinc-300 text-sm font-normal leading-normal"
+                    >
+                      Hạn sử dụng: 31/12/2024
+                    </p>
+                  </div>
+                  <button
+                    class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-9 px-4 bg-primary/20 text-primary text-sm font-bold leading-normal"
+                  >
+                    <span class="truncate">Lưu</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="w-full @container">
+            <div
+              class="flex flex-col items-stretch justify-start rounded-lg bg-white dark:bg-zinc-900/50 shadow-sm"
+            >
+              <div
+                class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg"
+                data-alt="A luxurious resort hotel pool with palm trees at sunset."
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD_HN9VUEXfVPtuTxhhhhqOseRrahWXzwaJvgD1OsekI7eWVfi0Ux80Ih-jawirV6CkL3xquF7XaYkFkXP5taqx8UT_Bx-AXH029_S23ZgDT_bZx-azPQAJTCWXopYFvIjjWBZlb7uW5uwQo2NbbWPNXnOiTHKf0mqpVN5PunAxzCceEhh7xINNlWD3SEPQ6frKKRIOXVB2-yxnshN1bwnw-6flXgsaJmfzZeRz6Va81TGTk8a2dzwYggf3lNyv_HBoFe9Rit2wxXqr');
+                "
+              ></div>
+              <div
+                class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4"
+              >
+                <p
+                  class="text-zinc-500 dark:text-zinc-400 text-sm font-normal leading-normal"
+                >
+                  Vinpearl
+                </p>
+                <p
+                  class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]"
+                >
+                  Giảm 20% khi đặt phòng
+                </p>
+                <div class="flex items-end gap-3 justify-between mt-2">
+                  <div class="flex flex-col gap-1">
+                    <p
+                      class="text-zinc-600 dark:text-zinc-300 text-sm font-normal leading-normal"
+                    >
+                      Áp dụng cho tất cả các loại phòng.
+                    </p>
+                    <p
+                      class="text-zinc-600 dark:text-zinc-300 text-sm font-normal leading-normal"
+                    >
+                      Hạn sử dụng: 30/11/2024
+                    </p>
+                  </div>
+                  <button
+                    class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-9 px-4 bg-primary text-background-dark text-sm font-bold leading-normal"
+                  >
+                    <span class="truncate">Sử dụng</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="w-full @container">
+            <div
+              class="flex flex-col items-stretch justify-start rounded-lg bg-white dark:bg-zinc-900/50 shadow-sm"
+            >
+              <div
+                class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg"
+                data-alt="A delicious looking bowl of Pho, a Vietnamese noodle soup."
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC_jNMmPRlP_ewspQYXUFAtciz6MuOfuSiJ6QrVRiDZe-eacMeZucwiGbzBdj5FSXwdJrJjJUCXTkcHrYN6JxYB-RMF1--R9rxxHLN3kjVsuSHvcHTjEljDEp2KV0ow5ToASRBLeI0fIIP7chn1s_PGhbbK1eofKLmHR7hVSMM9zB2DJKUlYD2tULHlwZRh5bfUF4lDDGzuahM-4YKcRKSQeLpOLjqyVPZbJDFRGi-fGcyPGkVy8ztKSTs3qq06nJIqfipYdteQaskA');
+                "
+              ></div>
+              <div
+                class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4"
+              >
+                <p
+                  class="text-zinc-500 dark:text-zinc-400 text-sm font-normal leading-normal"
+                >
+                  The Coffee House
+                </p>
+                <p
+                  class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]"
+                >
+                  Mua 1 tặng 1 cho Trà sữa
+                </p>
+                <div class="flex items-end gap-3 justify-between mt-2">
+                  <div class="flex flex-col gap-1">
+                    <p
+                      class="text-zinc-600 dark:text-zinc-300 text-sm font-normal leading-normal"
+                    >
+                      Áp dụng tại tất cả cửa hàng.
+                    </p>
+                    <p
+                      class="text-zinc-600 dark:text-zinc-300 text-sm font-normal leading-normal"
+                    >
+                      Hạn sử dụng: 15/10/2024
+                    </p>
+                  </div>
+                  <button
+                    class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-9 px-4 bg-primary text-background-dark text-sm font-bold leading-normal"
+                  >
+                    <span class="truncate">Sử dụng</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

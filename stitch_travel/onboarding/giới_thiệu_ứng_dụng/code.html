@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Trợ lý du lịch thông minh – Personal Travel AI</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden"
+    >
+      <div class="flex-grow flex flex-col">
+        <!-- Onboarding Screen 1 -->
+        <div class="flex flex-col flex-grow">
+          <div class="flex-grow flex flex-col justify-end">
+            <div class="@container">
+              <div class="@[480px]:px-4 @[480px]:py-3">
+                <div
+                  class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden min-h-80 @[480px]:rounded-lg"
+                  data-alt="Illustration of a person interacting with an AI chatbot on their phone, with a famous landmark in the background."
+                  style="
+                    background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDuvOee1zvPMDTjuBbVIqC2WRoowUOInVLcaABesbda-3nvSBqFfszRp_ETWLFEGhY8-UhTtCP5xxTIV_71Ey52pExeL1k9Xhf_JbGEWbpsOgnqnWKi30JNQq6-EXwJ-j96Yjl5xEvRhOEUBIXk3V9Okh1zLWFxYGUIzlS7hoBtiDxO9FBBkwY1PRewOWc8XMtVoYS9ftbEUPqde1YP-kM5JvDR75Wku16k4X2T38sRK4aUe_wCpXA31JPvD7HHJRCqO4TAHI_B7Cd9');
+                  "
+                ></div>
+              </div>
+            </div>
+          </div>
+          <div class="text-center px-4 pt-6 pb-3">
+            <h1
+              class="text-slate-900 dark:text-white tracking-light text-3xl font-bold leading-tight"
+            >
+              Trợ lý AI luôn bên bạn
+            </h1>
+            <p
+              class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal pt-2"
+            >
+              AI Chatbot của chúng tôi sẵn sàng trả lời mọi câu hỏi và hỗ trợ
+              bạn 24/7 trong suốt chuyến đi.
+            </p>
+          </div>
+        </div>
+        <!-- Onboarding Screen 2 (concept)
+            <div class="flex flex-col flex-grow">
+                <div class="flex-grow flex flex-col justify-end">
+                    <div class="@container">
+                        <div class="@[480px]:px-4 @[480px]:py-3">
+                            <div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden min-h-80 @[480px]:rounded-lg" data-alt="Mockup of a beautifully organized travel itinerary on a phone screen." style='background-image: url("https://images.unsplash.com/photo-1506784983877-45594efa4c85?q=80&w=2668&auto=format&fit=crop&crop=bottom");'></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center px-4 pt-6 pb-3">
+                    <h1 class="text-slate-900 dark:text-white tracking-light text-3xl font-bold leading-tight">Lên kế hoạch trong nháy mắt</h1>
+                    <p class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal pt-2">Tạo lịch trình thông minh, tối ưu và phù hợp với sở thích cá nhân của bạn một cách dễ dàng.</p>
+                </div>
+            </div>
+            -->
+        <!-- Onboarding Screen 3 (concept)
+            <div class="flex flex-col flex-grow">
+                <div class="flex-grow flex flex-col justify-end">
+                    <div class="@container">
+                        <div class="@[480px]:px-4 @[480px]:py-3">
+                            <div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden min-h-80 @[480px]:rounded-lg" data-alt="Stylized map with pins on interesting locations like restaurants and museums." style='background-image: url("https://images.unsplash.com/photo-1596495743285-a74591a38b1e?q=80&w=2564&auto=format&fit=crop&crop=bottom");'></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center px-4 pt-6 pb-3">
+                    <h1 class="text-slate-900 dark:text-white tracking-light text-3xl font-bold leading-tight">Khám phá thế giới theo cách riêng</h1>
+                    <p class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal pt-2">Nhận gợi ý địa điểm độc đáo dựa trên vị trí và sở thích của bạn, từ những viên ngọc ẩn đến các điểm nổi tiếng.</p>
+                </div>
+            </div>
+            -->
+      </div>
+      <div class="w-full px-4 pt-4 pb-8">
+        <div
+          class="flex w-full flex-row items-center justify-center gap-3 py-5"
+        >
+          <div class="h-2 w-2 rounded-full bg-primary"></div>
+          <div
+            class="h-2 w-2 rounded-full bg-slate-200 dark:bg-slate-700"
+          ></div>
+          <div
+            class="h-2 w-2 rounded-full bg-slate-200 dark:bg-slate-700"
+          ></div>
+        </div>
+        <div class="flex flex-col gap-3">
+          <div class="flex">
+            <button
+              class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 flex-1 bg-primary text-background-dark text-base font-bold leading-normal tracking-[0.015em] shadow-lg shadow-primary/20"
+            >
+              <span class="truncate">Tiếp tục</span>
+            </button>
+          </div>
+          <div class="flex">
+            <button
+              class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 flex-1 bg-transparent text-primary text-base font-bold leading-normal tracking-[0.015em]"
+            >
+              <span class="truncate">Bỏ qua</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

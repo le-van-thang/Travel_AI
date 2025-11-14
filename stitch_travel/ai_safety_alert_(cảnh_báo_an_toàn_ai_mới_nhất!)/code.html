@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Cảnh báo An toàn</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#136dec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101822",
+            },
+            fontFamily: {
+              display: ["Public Sans"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex h-auto min-h-screen w-full flex-col">
+      <!-- Top App Bar -->
+      <header
+        class="sticky top-0 z-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm"
+      >
+        <div class="flex items-center p-4">
+          <button
+            class="flex size-10 shrink-0 items-center justify-center text-gray-800 dark:text-white"
+          >
+            <span class="material-symbols-outlined text-2xl">arrow_back</span>
+          </button>
+          <h1
+            class="flex-1 text-center text-lg font-bold leading-tight tracking-tight text-gray-900 dark:text-white"
+          >
+            Cảnh báo An toàn: Quận 1, TP.HCM
+          </h1>
+          <button
+            class="flex size-10 shrink-0 items-center justify-center text-gray-800 dark:text-white"
+          >
+            <span class="material-symbols-outlined text-2xl"
+              >notifications</span
+            >
+          </button>
+        </div>
+      </header>
+      <!-- Main Content -->
+      <main class="flex-1 space-y-4 pb-28">
+        <!-- Search Bar -->
+        <div class="px-4">
+          <label class="flex h-12 w-full flex-col">
+            <div
+              class="flex h-full w-full flex-1 items-stretch rounded-xl bg-gray-100 dark:bg-[#233348]"
+            >
+              <div
+                class="flex items-center justify-center pl-4 text-gray-400 dark:text-[#92a9c9]"
+              >
+                <span class="material-symbols-outlined text-2xl">search</span>
+              </div>
+              <input
+                class="form-input h-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl border-none bg-transparent px-2 text-base font-normal leading-normal text-gray-900 placeholder:text-gray-400 dark:text-white dark:placeholder:text-[#92a9c9] focus:outline-0 focus:ring-0"
+                placeholder="Tìm kiếm địa điểm khác"
+                value=""
+              />
+            </div>
+          </label>
+        </div>
+        <!-- Interactive Map -->
+        <div class="px-4">
+          <div
+            class="relative w-full overflow-hidden rounded-xl bg-cover bg-center bg-no-repeat aspect-video"
+            data-location="Quận 1, TP.HCM"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBR...');
+            "
+          >
+            <img
+              class="absolute inset-0 h-full w-full object-cover"
+              data-alt="Bản đồ khu vực Quận 1, TP.HCM với các vùng màu đỏ, vàng, xanh lá cây chỉ mức độ an toàn."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuZvX4ksJYJmObIKyX-KFt0YMbDkX4XaRvDkna_xIyxaBdcSHvKcsTXx7ibph90W8YLph5RvQrE4z8EzjLDEvdfsRO-lWG_BY1pcqEcqkzO18fHZiS3o-D2IFA0ZHlaaZDVCi9GW-qKgbSKfWvob-lgWInTJAqWHMDIIsQmmzXdmx6Q7zaCFSZWRF8OcRl-K839NSPN1kuaRMvLmzUg25uUOTQlkI0xPE6Lg7AtckE9_9tIBEmRS5H-jaqrvIa7i3-AeyHBp1hmd21"
+            />
+            <div class="absolute inset-0 bg-black/10"></div>
+          </div>
+        </div>
+        <!-- Filter Chips -->
+        <div class="flex gap-3 overflow-x-auto px-4 pb-2">
+          <button
+            class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-4 pr-4"
+          >
+            <span class="material-symbols-outlined text-lg text-white"
+              >tune</span
+            >
+            <p class="text-sm font-medium leading-normal text-white">Tất cả</p>
+          </button>
+          <button
+            class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-100 pl-4 pr-4 dark:bg-[#233348]"
+          >
+            <span
+              class="material-symbols-outlined text-lg text-gray-600 dark:text-white"
+              >security</span
+            >
+            <p
+              class="text-sm font-medium leading-normal text-gray-700 dark:text-white"
+            >
+              Tội phạm
+            </p>
+          </button>
+          <button
+            class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-100 pl-4 pr-4 dark:bg-[#233348]"
+          >
+            <span
+              class="material-symbols-outlined text-lg text-gray-600 dark:text-white"
+              >thunderstorm</span
+            >
+            <p
+              class="text-sm font-medium leading-normal text-gray-700 dark:text-white"
+            >
+              Thiên tai
+            </p>
+          </button>
+          <button
+            class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-100 pl-4 pr-4 dark:bg-[#233348]"
+          >
+            <span
+              class="material-symbols-outlined text-lg text-gray-600 dark:text-white"
+              >health_and_safety</span
+            >
+            <p
+              class="text-sm font-medium leading-normal text-gray-700 dark:text-white"
+            >
+              Sức khỏe
+            </p>
+          </button>
+          <button
+            class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-100 pl-4 pr-4 dark:bg-[#233348]"
+          >
+            <span
+              class="material-symbols-outlined text-lg text-gray-600 dark:text-white"
+              >traffic</span
+            >
+            <p
+              class="text-sm font-medium leading-normal text-gray-700 dark:text-white"
+            >
+              Giao thông
+            </p>
+          </button>
+        </div>
+        <!-- Alert Accordions / Cards -->
+        <div class="flex flex-col gap-3 px-4">
+          <!-- High Alert -->
+          <details
+            class="group flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white dark:border-[#324867] dark:bg-[#111822]"
+            open=""
+          >
+            <summary
+              class="flex cursor-pointer list-none items-center justify-between gap-4 p-4"
+            >
+              <div class="flex items-center gap-3">
+                <span
+                  class="material-symbols-outlined text-2xl text-red-600 dark:text-red-500"
+                  >security</span
+                >
+                <div class="flex flex-col">
+                  <span
+                    class="mb-1 inline-block rounded-full bg-red-100 px-2 py-0.5 text-xs font-semibold text-red-700 dark:bg-red-900/40 dark:text-red-400"
+                    >CAO</span
+                  >
+                  <p
+                    class="text-base font-semibold text-gray-900 dark:text-white"
+                  >
+                    Tỷ lệ trộm cắp vặt cao
+                  </p>
+                </div>
+              </div>
+              <div
+                class="text-gray-500 transition-transform duration-300 group-open:rotate-180 dark:text-white"
+              >
+                <span class="material-symbols-outlined text-2xl"
+                  >expand_more</span
+                >
+              </div>
+            </summary>
+            <div
+              class="border-t border-gray-200 p-4 pt-3 dark:border-[#324867]"
+            >
+              <p
+                class="text-sm font-normal leading-relaxed text-gray-600 dark:text-[#92a9c9]"
+              >
+                Khu vực trung tâm có tỷ lệ móc túi và trộm cắp vặt cao, đặc biệt
+                vào buổi tối.
+              </p>
+              <p
+                class="mt-3 mb-2 text-sm font-medium text-gray-800 dark:text-gray-200"
+              >
+                Lời khuyên an toàn:
+              </p>
+              <ul
+                class="list-disc pl-5 space-y-1 text-sm text-gray-600 dark:text-[#92a9c9]"
+              >
+                <li>Không mang theo nhiều tiền mặt hoặc vật dụng đắt tiền.</li>
+                <li>Luôn để ý túi xách và đồ dùng cá nhân.</li>
+                <li>Tránh đi một mình ở những con hẻm vắng.</li>
+              </ul>
+            </div>
+          </details>
+          <!-- Medium Alert -->
+          <details
+            class="group flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white dark:border-[#324867] dark:bg-[#111822]"
+          >
+            <summary
+              class="flex cursor-pointer list-none items-center justify-between gap-4 p-4"
+            >
+              <div class="flex items-center gap-3">
+                <span
+                  class="material-symbols-outlined text-2xl text-amber-600 dark:text-amber-500"
+                  >thunderstorm</span
+                >
+                <div class="flex flex-col">
+                  <span
+                    class="mb-1 inline-block rounded-full bg-amber-100 px-2 py-0.5 text-xs font-semibold text-amber-700 dark:bg-amber-900/40 dark:text-amber-400"
+                    >TRUNG BÌNH</span
+                  >
+                  <p
+                    class="text-base font-semibold text-gray-900 dark:text-white"
+                  >
+                    Cảnh báo bão nhiệt đới
+                  </p>
+                </div>
+              </div>
+              <div
+                class="text-gray-500 transition-transform duration-300 group-open:rotate-180 dark:text-white"
+              >
+                <span class="material-symbols-outlined text-2xl"
+                  >expand_more</span
+                >
+              </div>
+            </summary>
+            <div
+              class="border-t border-gray-200 p-4 pt-3 dark:border-[#324867]"
+            >
+              <p
+                class="text-sm font-normal leading-relaxed text-gray-600 dark:text-[#92a9c9]"
+              >
+                Dự báo có bão nhiệt đới tiến vào khu vực trong 48 giờ tới, có
+                thể gây mưa lớn và gió giật mạnh.
+              </p>
+              <p
+                class="mt-3 mb-2 text-sm font-medium text-gray-800 dark:text-gray-200"
+              >
+                Lời khuyên an toàn:
+              </p>
+              <ul
+                class="list-disc pl-5 space-y-1 text-sm text-gray-600 dark:text-[#92a9c9]"
+              >
+                <li>Theo dõi cập nhật thời tiết thường xuyên.</li>
+                <li>Hạn chế ra ngoài nếu không cần thiết.</li>
+                <li>Chuẩn bị sẵn các vật dụng khẩn cấp.</li>
+              </ul>
+            </div>
+          </details>
+          <!-- Low Alert -->
+          <details
+            class="group flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white dark:border-[#324867] dark:bg-[#111822]"
+          >
+            <summary
+              class="flex cursor-pointer list-none items-center justify-between gap-4 p-4"
+            >
+              <div class="flex items-center gap-3">
+                <span
+                  class="material-symbols-outlined text-2xl text-green-600 dark:text-green-500"
+                  >health_and_safety</span
+                >
+                <div class="flex flex-col">
+                  <span
+                    class="mb-1 inline-block rounded-full bg-green-100 px-2 py-0.5 text-xs font-semibold text-green-700 dark:bg-green-900/40 dark:text-green-400"
+                    >THẤP</span
+                  >
+                  <p
+                    class="text-base font-semibold text-gray-900 dark:text-white"
+                  >
+                    Nguy cơ dịch sốt xuất huyết
+                  </p>
+                </div>
+              </div>
+              <div
+                class="text-gray-500 transition-transform duration-300 group-open:rotate-180 dark:text-white"
+              >
+                <span class="material-symbols-outlined text-2xl"
+                  >expand_more</span
+                >
+              </div>
+            </summary>
+            <div
+              class="border-t border-gray-200 p-4 pt-3 dark:border-[#324867]"
+            >
+              <p
+                class="text-sm font-normal leading-relaxed text-gray-600 dark:text-[#92a9c9]"
+              >
+                Ghi nhận một vài trường hợp sốt xuất huyết trong khu vực. Nguy
+                cơ lây nhiễm ở mức độ thấp.
+              </p>
+              <p
+                class="mt-3 mb-2 text-sm font-medium text-gray-800 dark:text-gray-200"
+              >
+                Lời khuyên an toàn:
+              </p>
+              <ul
+                class="list-disc pl-5 space-y-1 text-sm text-gray-600 dark:text-[#92a9c9]"
+              >
+                <li>
+                  Sử dụng thuốc chống muỗi, đặc biệt vào lúc bình minh và hoàng
+                  hôn.
+                </li>
+                <li>Mặc quần áo dài tay để che chắn.</li>
+                <li>Dọn dẹp nơi ở, tránh để nước đọng.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </main>
+      <!-- Emergency Contact Button (FAB) -->
+      <div class="fixed bottom-6 right-6 z-30">
+        <button
+          class="flex h-16 w-16 items-center justify-center rounded-full bg-red-600 text-white shadow-lg transition-transform hover:scale-105 active:scale-95"
+        >
+          <span class="material-symbols-outlined text-4xl">sos</span>
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

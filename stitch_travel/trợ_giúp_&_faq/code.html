@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Trợ giúp &amp; Câu hỏi thường gặp</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Space Grotesk", sans-serif;
+      }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk"],
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "2rem",
+              xl: "3rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex min-h-screen w-full flex-col">
+      <!-- Top App Bar -->
+      <div
+        class="sticky top-0 z-10 flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between"
+      >
+        <div
+          class="flex size-12 shrink-0 items-center text-black dark:text-white"
+        >
+          <span class="material-symbols-outlined text-2xl">arrow_back</span>
+        </div>
+        <h1
+          class="flex-1 text-lg font-bold leading-tight tracking-[-0.015em] text-zinc-900 dark:text-white"
+        >
+          Trợ giúp &amp; FAQ
+        </h1>
+        <div class="size-12 shrink-0"></div>
+        <!-- Spacer -->
+      </div>
+      <!-- Search Bar -->
+      <div class="px-4 py-3">
+        <label class="flex min-w-40 h-12 w-full flex-col">
+          <div class="flex h-full w-full flex-1 items-stretch rounded-full">
+            <div
+              class="flex items-center justify-center rounded-l-full border-r-0 border-none bg-zinc-200 dark:bg-zinc-800 pl-4 text-zinc-500 dark:text-zinc-400"
+            >
+              <span class="material-symbols-outlined text-2xl">search</span>
+            </div>
+            <input
+              class="form-input h-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-full border-l-0 border-none bg-zinc-200 dark:bg-zinc-800 px-4 pl-2 text-base font-normal leading-normal text-zinc-900 placeholder:text-zinc-500 dark:text-white dark:placeholder:text-zinc-400 focus:outline-0 focus:ring-0"
+              placeholder="Bạn cần hỗ trợ về vấn đề gì?"
+              value=""
+            />
+          </div>
+        </label>
+      </div>
+      <!-- Chips / Categories -->
+      <div class="flex gap-3 p-3 overflow-x-auto whitespace-nowrap">
+        <div
+          class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-primary pl-4 pr-4"
+        >
+          <p class="text-sm font-medium leading-normal text-white">Tổng quan</p>
+        </div>
+        <div
+          class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-zinc-800 pl-4 pr-4"
+        >
+          <p
+            class="text-sm font-medium leading-normal text-zinc-700 dark:text-zinc-300"
+          >
+            Sử dụng AI
+          </p>
+        </div>
+        <div
+          class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-zinc-800 pl-4 pr-4"
+        >
+          <p
+            class="text-sm font-medium leading-normal text-zinc-700 dark:text-zinc-300"
+          >
+            Lịch trình
+          </p>
+        </div>
+        <div
+          class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-zinc-800 pl-4 pr-4"
+        >
+          <p
+            class="text-sm font-medium leading-normal text-zinc-700 dark:text-zinc-300"
+          >
+            Đặt vé
+          </p>
+        </div>
+        <div
+          class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-zinc-800 pl-4 pr-4"
+        >
+          <p
+            class="text-sm font-medium leading-normal text-zinc-700 dark:text-zinc-300"
+          >
+            Tài khoản
+          </p>
+        </div>
+      </div>
+      <!-- Accordions / FAQ List -->
+      <div class="flex flex-col px-4 pt-2">
+        <details
+          class="group flex flex-col border-t border-t-zinc-200 dark:border-t-zinc-800 py-2"
+          open=""
+        >
+          <summary
+            class="flex cursor-pointer list-none items-center justify-between gap-6 py-2"
+          >
+            <p
+              class="text-sm font-medium leading-normal text-zinc-900 dark:text-white"
+            >
+              Làm cách nào để tạo một chuyến đi mới?
+            </p>
+            <div
+              class="text-zinc-500 dark:text-zinc-400 transition-transform duration-300 group-open:rotate-180"
+            >
+              <span class="material-symbols-outlined text-xl">expand_more</span>
+            </div>
+          </summary>
+          <p
+            class="text-sm font-normal leading-normal pb-2 text-zinc-600 dark:text-zinc-400"
+          >
+            Để tạo một chuyến đi mới, hãy nhấn vào biểu tượng '+' trên màn hình
+            chính. Trợ lý AI của chúng tôi sẽ hướng dẫn bạn qua quy trình lập kế
+            hoạch, hỏi về điểm đến, ngày tháng và sở thích du lịch để xây dựng
+            một lịch trình cá nhân hóa cho bạn.
+          </p>
+        </details>
+        <details
+          class="group flex flex-col border-t border-t-zinc-200 dark:border-t-zinc-800 py-2"
+        >
+          <summary
+            class="flex cursor-pointer list-none items-center justify-between gap-6 py-2"
+          >
+            <p
+              class="text-sm font-medium leading-normal text-zinc-900 dark:text-white"
+            >
+              Trợ lý AI có thể giúp tôi những gì?
+            </p>
+            <div
+              class="text-zinc-500 dark:text-zinc-400 transition-transform duration-300 group-open:rotate-180"
+            >
+              <span class="material-symbols-outlined text-xl">expand_more</span>
+            </div>
+          </summary>
+          <p
+            class="text-sm font-normal leading-normal pb-2 text-zinc-600 dark:text-zinc-400"
+          >
+            Trợ lý AI có thể giúp bạn từ việc lên ý tưởng, gợi ý điểm đến, xây
+            dựng lịch trình chi tiết, đặt vé máy bay, khách sạn, cho đến việc
+            cung cấp thông tin thời gian thực về chuyến đi của bạn.
+          </p>
+        </details>
+        <details
+          class="group flex flex-col border-t border-t-zinc-200 dark:border-t-zinc-800 py-2"
+        >
+          <summary
+            class="flex cursor-pointer list-none items-center justify-between gap-6 py-2"
+          >
+            <p
+              class="text-sm font-medium leading-normal text-zinc-900 dark:text-white"
+            >
+              Làm thế nào để chia sẻ lịch trình với bạn bè?
+            </p>
+            <div
+              class="text-zinc-500 dark:text-zinc-400 transition-transform duration-300 group-open:rotate-180"
+            >
+              <span class="material-symbols-outlined text-xl">expand_more</span>
+            </div>
+          </summary>
+          <p
+            class="text-sm font-normal leading-normal pb-2 text-zinc-600 dark:text-zinc-400"
+          >
+            Trong chi tiết chuyến đi, tìm biểu tượng 'Chia sẻ'. Bạn có thể gửi
+            một liên kết đến lịch trình của mình qua email, tin nhắn hoặc các
+            ứng dụng mạng xã hội khác.
+          </p>
+        </details>
+        <details
+          class="group flex flex-col border-t border-t-zinc-200 dark:border-t-zinc-800 py-2"
+        >
+          <summary
+            class="flex cursor-pointer list-none items-center justify-between gap-6 py-2"
+          >
+            <p
+              class="text-sm font-medium leading-normal text-zinc-900 dark:text-white"
+            >
+              Thông tin thanh toán của tôi có an toàn không?
+            </p>
+            <div
+              class="text-zinc-500 dark:text-zinc-400 transition-transform duration-300 group-open:rotate-180"
+            >
+              <span class="material-symbols-outlined text-xl">expand_more</span>
+            </div>
+          </summary>
+          <p
+            class="text-sm font-normal leading-normal pb-2 text-zinc-600 dark:text-zinc-400"
+          >
+            Tuyệt đối. Chúng tôi sử dụng các tiêu chuẩn mã hóa và bảo mật hàng
+            đầu trong ngành để đảm bảo mọi thông tin thanh toán của bạn luôn
+            được bảo vệ an toàn.
+          </p>
+        </details>
+      </div>
+      <!-- Support Card -->
+      <div class="p-4 mt-6">
+        <div
+          class="flex flex-col items-stretch justify-start rounded-lg bg-zinc-200 dark:bg-zinc-900/70 p-6 text-center"
+        >
+          <p
+            class="text-lg font-bold leading-tight tracking-[-0.015em] text-zinc-900 dark:text-white"
+          >
+            Không tìm thấy câu trả lời?
+          </p>
+          <p
+            class="mt-1 text-base font-normal leading-normal text-zinc-600 dark:text-zinc-400"
+          >
+            Liên hệ với chúng tôi để được hỗ trợ nhanh nhất.
+          </p>
+          <div class="mt-4 flex flex-col gap-3 sm:flex-row sm:justify-center">
+            <button
+              class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-full h-10 px-5 bg-primary text-white text-sm font-medium leading-normal"
+            >
+              <span class="material-symbols-outlined text-lg">chat</span>
+              <span class="truncate">Chat với hỗ trợ</span>
+            </button>
+            <button
+              class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-full h-10 px-5 bg-zinc-300 dark:bg-zinc-800 text-zinc-900 dark:text-white text-sm font-medium leading-normal"
+            >
+              <span class="material-symbols-outlined text-lg">mail</span>
+              <span class="truncate">Gửi yêu cầu</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

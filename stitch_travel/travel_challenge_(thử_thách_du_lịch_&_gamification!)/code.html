@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Travel Challenges</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#136dec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101822",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "Noto Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden"
+    >
+      <!-- Top App Bar -->
+      <div
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10"
+      >
+        <div class="flex size-12 shrink-0 items-center justify-start">
+          <span
+            class="material-symbols-outlined text-zinc-900 dark:text-white"
+            style="font-size: 24px"
+            >arrow_back</span
+          >
+        </div>
+        <h1
+          class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+        >
+          Thử thách Du lịch
+        </h1>
+        <div class="flex w-12 items-center justify-end">
+          <button
+            class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-zinc-900 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+          >
+            <span class="material-symbols-outlined" style="font-size: 24px"
+              >more_vert</span
+            >
+          </button>
+        </div>
+      </div>
+      <!-- Progress Bar -->
+      <div class="flex flex-col gap-3 p-4">
+        <div class="flex gap-6 justify-between items-center">
+          <p
+            class="text-zinc-900 dark:text-white text-base font-bold leading-normal"
+          >
+            Tiến độ của bạn
+          </p>
+          <p
+            class="text-zinc-900 dark:text-white text-sm font-bold leading-normal"
+          >
+            Cấp 12
+          </p>
+        </div>
+        <div class="rounded-full bg-zinc-200 dark:bg-zinc-700 h-2">
+          <div class="h-2 rounded-full bg-primary" style="width: 75%"></div>
+        </div>
+        <p
+          class="text-zinc-500 dark:text-[#92a9c9] text-sm font-normal leading-normal text-right"
+        >
+          1500/2000 XP
+        </p>
+      </div>
+      <!-- Tabs -->
+      <div
+        class="sticky top-[72px] bg-background-light dark:bg-background-dark z-10"
+      >
+        <div
+          class="flex border-b border-zinc-200 dark:border-[#324867] px-4 justify-between"
+        >
+          <a
+            class="flex flex-col items-center justify-center border-b-[3px] border-b-primary pb-[13px] pt-4 flex-1"
+            href="#"
+          >
+            <p
+              class="text-primary text-sm font-bold leading-normal tracking-[0.015em]"
+            >
+              Thử thách
+            </p>
+          </a>
+          <a
+            class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-zinc-500 dark:text-[#92a9c9] pb-[13px] pt-4 flex-1"
+            href="#"
+          >
+            <p class="text-sm font-bold leading-normal tracking-[0.015em]">
+              Huy hiệu
+            </p>
+          </a>
+          <a
+            class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-zinc-500 dark:text-[#92a9c9] pb-[13px] pt-4 flex-1"
+            href="#"
+          >
+            <p class="text-sm font-bold leading-normal tracking-[0.015em]">
+              Bảng xếp hạng
+            </p>
+          </a>
+        </div>
+      </div>
+      <!-- Featured Badges Section -->
+      <div class="px-4 pt-6 pb-2">
+        <h3
+          class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-3"
+        >
+          Huy hiệu gần đây
+        </h3>
+        <div class="grid grid-cols-[repeat(auto-fit,minmax(100px,1fr))] gap-4">
+          <div
+            class="bg-cover bg-center flex flex-col gap-2 items-center justify-center aspect-square rounded-full"
+            data-alt="Foodie badge with a fork and knife icon on a gradient background"
+            style="
+              background-image: linear-gradient(
+                  0deg,
+                  rgba(20, 20, 20, 0.4) 0%,
+                  rgba(20, 20, 20, 0.4) 100%
+                ),
+                url('https://lh3.googleusercontent.com/aida-public/AB6AXuCZ3hTwVBSoA8aMQIYQ0I1gxrMGAZiSeduG_oMgwI8adcGCchoHPcgiXhQnqv2Q4a-w4vTFb2U0edJiDsJHJ8-FPChjxh_6m7AgJFSssIsr6ShkYklufB1OHYCVnaK5AIS8FR3q1x0r27y-tceNBzg5sT3unZ9fMTMfLIuqWqhzAl9FqohjV1bpodsrY4BplTuZdMbymTKW5CzNhKtkAY6kKeItc9iyBsaGDnSqEYMPIB_f0nhXeLqKoeiB43Rkmx_vNj6MLgIlTT_l');
+            "
+          >
+            <p
+              class="text-white text-base font-bold leading-tight w-[80%] text-center line-clamp-2"
+            >
+              Foodie Badge
+            </p>
+          </div>
+          <div
+            class="bg-cover bg-center flex flex-col gap-2 items-center justify-center aspect-square rounded-full"
+            data-alt="Explorer badge with a mountain icon on a scenic background"
+            style="
+              background-image: linear-gradient(
+                  0deg,
+                  rgba(20, 20, 20, 0.4) 0%,
+                  rgba(20, 20, 20, 0.4) 100%
+                ),
+                url('https://lh3.googleusercontent.com/aida-public/AB6AXuD_q4KJdykzvnolBLoFXbpvNewz7RtdwhsVZ2gUdscaNbKBE1wEpzlGuK6OSAM9g1h7V7bunzV2ay5ld8HGZ6lud67ztxzoZKVToisbAZcO6NyBD_5ec7ZPp4WkTWmDVTiayyWDNJUVFaLiceIwVcZIKZ7seJGIRrlea5VujWvcFLTQb1CyrI_kIxHIO-payFL_ilVEa5_ulJAFhYK199n5e4GElMCfoE4JfdzCFXl9Uatvbs4F-IeDsErruvoThlP0yJMBQLr50EhW');
+            "
+          >
+            <p
+              class="text-white text-base font-bold leading-tight w-[80%] text-center line-clamp-2"
+            >
+              Explorer Badge
+            </p>
+          </div>
+          <div
+            class="bg-cover bg-center flex flex-col gap-2 items-center justify-center aspect-square rounded-full"
+            data-alt="Culture Vulture badge with an ancient temple icon on a historic background"
+            style="
+              background-image: linear-gradient(
+                  0deg,
+                  rgba(20, 20, 20, 0.4) 0%,
+                  rgba(20, 20, 20, 0.4) 100%
+                ),
+                url('https://lh3.googleusercontent.com/aida-public/AB6AXuDRw-_eJDeut5JyUIl2sa9MsaiGibW4DW59TZGP-5zU2ehRN7ncoNWh0iuxREZQtFUFcFStbGYIpBOych-fz86jDb6D3uqorlsHXI50Iq5jSioCGBgWaHED68xab1txetl1Wu5BSJN53uUlchPk4Co--N5AER6G_IrJK-EEk4KBs3o21L9Z_akvVtvfcJ65Q59S1Q2UoilS7cEmDjz8KnCAXZRoR-S9EqCXGMM8Ox3sLfOOT7hXaNFlcT34quDYrIpsr76AsJIpEv83');
+            "
+          >
+            <p
+              class="text-white text-base font-bold leading-tight w-[80%] text-center line-clamp-2"
+            >
+              Culture Vulture
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- Ongoing Challenges Section -->
+      <div class="flex flex-col gap-4 p-4">
+        <h3
+          class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pt-2"
+        >
+          Đang diễn ra
+        </h3>
+        <!-- Challenge Card 1 -->
+        <div
+          class="flex flex-col gap-4 rounded-xl p-4 bg-white dark:bg-[#1C2532]"
+        >
+          <div class="flex items-center gap-4">
+            <div
+              class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/20"
+            >
+              <span
+                class="material-symbols-outlined text-primary"
+                style="font-size: 28px"
+                >restaurant</span
+              >
+            </div>
+            <div class="flex-1">
+              <p class="font-bold text-zinc-900 dark:text-white">
+                Nhà thám hiểm ẩm thực
+              </p>
+              <p class="text-sm text-zinc-500 dark:text-gray-400">
+                Thử 5 món ăn địa phương nổi tiếng.
+              </p>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between items-center mb-1">
+              <p class="text-sm font-medium text-zinc-500 dark:text-gray-400">
+                Tiến độ
+              </p>
+              <p class="text-sm font-bold text-zinc-900 dark:text-white">3/5</p>
+            </div>
+            <div class="h-2 w-full rounded-full bg-zinc-200 dark:bg-zinc-700">
+              <div class="h-2 rounded-full bg-primary" style="width: 60%"></div>
+            </div>
+          </div>
+          <div class="flex items-center justify-between">
+            <p class="text-sm text-zinc-500 dark:text-gray-400">
+              Phần thưởng: <span class="font-bold text-primary">+100 XP</span>
+            </p>
+            <button
+              class="flex items-center justify-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-bold text-white"
+            >
+              <span>Gửi bằng chứng</span>
+              <span class="material-symbols-outlined" style="font-size: 16px"
+                >upload</span
+              >
+            </button>
+          </div>
+        </div>
+        <!-- Challenge Card 2 -->
+        <div
+          class="flex flex-col gap-4 rounded-xl p-4 bg-white dark:bg-[#1C2532]"
+        >
+          <div class="flex items-center gap-4">
+            <div
+              class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/20"
+            >
+              <span
+                class="material-symbols-outlined text-primary"
+                style="font-size: 28px"
+                >photo_camera</span
+              >
+            </div>
+            <div class="flex-1">
+              <p class="font-bold text-zinc-900 dark:text-white">
+                Check-in 5 địa điểm
+              </p>
+              <p class="text-sm text-zinc-500 dark:text-gray-400">
+                Chụp ảnh tại 5 địa điểm nổi tiếng.
+              </p>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between items-center mb-1">
+              <p class="text-sm font-medium text-zinc-500 dark:text-gray-400">
+                Tiến độ
+              </p>
+              <p class="text-sm font-bold text-zinc-900 dark:text-white">4/5</p>
+            </div>
+            <div class="h-2 w-full rounded-full bg-zinc-200 dark:bg-zinc-700">
+              <div class="h-2 rounded-full bg-primary" style="width: 80%"></div>
+            </div>
+          </div>
+          <div class="flex items-center justify-between">
+            <p class="text-sm text-zinc-500 dark:text-gray-400">
+              Phần thưởng: <span class="font-bold text-primary">+150 XP</span>
+            </p>
+            <button
+              class="flex items-center justify-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-bold text-white"
+            >
+              <span>Gửi bằng chứng</span>
+              <span class="material-symbols-outlined" style="font-size: 16px"
+                >upload</span
+              >
+            </button>
+          </div>
+        </div>
+        <!-- Challenge Card 3 -->
+        <div
+          class="flex flex-col gap-4 rounded-xl p-4 bg-white dark:bg-[#1C2532]"
+        >
+          <div class="flex items-center gap-4">
+            <div
+              class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/20"
+            >
+              <span
+                class="material-symbols-outlined text-primary"
+                style="font-size: 28px"
+                >directions_walk</span
+              >
+            </div>
+            <div class="flex-1">
+              <p class="font-bold text-zinc-900 dark:text-white">
+                Marathon Đi bộ
+              </p>
+              <p class="text-sm text-zinc-500 dark:text-gray-400">
+                Đi bộ khám phá 10km quanh thành phố.
+              </p>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between items-center mb-1">
+              <p class="text-sm font-medium text-zinc-500 dark:text-gray-400">
+                Tiến độ
+              </p>
+              <p class="text-sm font-bold text-zinc-900 dark:text-white">
+                2/10 km
+              </p>
+            </div>
+            <div class="h-2 w-full rounded-full bg-zinc-200 dark:bg-zinc-700">
+              <div class="h-2 rounded-full bg-primary" style="width: 20%"></div>
+            </div>
+          </div>
+          <div class="flex items-center justify-between">
+            <p class="text-sm text-zinc-500 dark:text-gray-400">
+              Phần thưởng: <span class="font-bold text-primary">+200 XP</span>
+            </p>
+            <button
+              class="flex items-center justify-center gap-2 rounded-full bg-zinc-300 dark:bg-zinc-600 px-4 py-2 text-sm font-bold text-zinc-800 dark:text-white cursor-not-allowed"
+              disabled=""
+            >
+              <span>Đang theo dõi</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

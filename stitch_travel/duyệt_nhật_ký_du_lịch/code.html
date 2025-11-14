@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Travel Journal Management</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex h-auto min-h-screen w-full flex-col">
+      <!-- Top App Bar -->
+      <div
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-white/10"
+      >
+        <div
+          class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center"
+        >
+          <span class="material-symbols-outlined text-2xl">menu</span>
+        </div>
+        <h2
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1"
+        >
+          Quản lý Nhật ký
+        </h2>
+        <div class="flex w-12 items-center justify-end">
+          <button
+            class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-slate-800 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+          >
+            <span class="material-symbols-outlined text-2xl"
+              >notifications</span
+            >
+          </button>
+        </div>
+      </div>
+      <!-- Search Bar -->
+      <div
+        class="px-4 py-3 bg-background-light dark:bg-background-dark sticky top-[72px] z-10"
+      >
+        <label class="flex flex-col min-w-40 h-12 w-full">
+          <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+            <div
+              class="text-slate-500 dark:text-slate-400 flex border-none bg-slate-200 dark:bg-[#192d33] items-center justify-center pl-4 rounded-l-lg border-r-0"
+            >
+              <span class="material-symbols-outlined text-2xl">search</span>
+            </div>
+            <input
+              class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-0 border-none bg-slate-200 dark:bg-[#192d33] focus:border-none h-full placeholder:text-slate-500 dark:placeholder:text-slate-400 px-4 pl-2 text-base font-normal leading-normal"
+              placeholder="Tìm theo tiêu đề, ID người dùng..."
+              value=""
+            />
+          </div>
+        </label>
+      </div>
+      <!-- Chips / Filters -->
+      <div class="flex gap-3 p-3 px-4 overflow-x-auto">
+        <div
+          class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-4 pr-4 cursor-pointer"
+        >
+          <p class="text-white text-sm font-medium leading-normal">Tất cả</p>
+        </div>
+        <div
+          class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-200 dark:bg-[#192d33] pl-4 pr-4 cursor-pointer"
+        >
+          <p
+            class="text-slate-800 dark:text-slate-300 text-sm font-medium leading-normal"
+          >
+            Chờ duyệt
+          </p>
+        </div>
+        <div
+          class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-200 dark:bg-[#192d33] pl-4 pr-4 cursor-pointer"
+        >
+          <p
+            class="text-slate-800 dark:text-slate-300 text-sm font-medium leading-normal"
+          >
+            Đã duyệt
+          </p>
+        </div>
+        <div
+          class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-200 dark:bg-[#192d33] pl-4 pr-4 cursor-pointer"
+        >
+          <p
+            class="text-slate-800 dark:text-slate-300 text-sm font-medium leading-normal"
+          >
+            Bị từ chối
+          </p>
+        </div>
+      </div>
+      <!-- Journal Cards List -->
+      <div class="flex flex-col gap-4 p-4">
+        <!-- Card 1: Pending -->
+        <div
+          class="flex flex-col gap-4 rounded-lg bg-white dark:bg-[#192d33] p-4 shadow-sm"
+        >
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex flex-[2_2_0px] flex-col gap-1">
+              <p
+                class="text-slate-900 dark:text-white text-base font-bold leading-tight"
+              >
+                Chuyến đi đáng nhớ đến vùng núi Alps
+              </p>
+              <p
+                class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+              >
+                Bởi User123 • 2 ngày trước
+              </p>
+            </div>
+            <div
+              class="flex-1 w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg"
+              data-alt="A snowy mountain peak in the Alps under a clear blue sky"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC126GTe1sfL_M_Df2DNna9jZb5sh90fzzUsBtDv4XM5n5uWZK_BseNkB_3wg7nKfccHSivJR_q_GGQZIdHkSi-b_7HIOUlO5ZqOifmaWXolVZrRpw3Xqf89MbrWPZKLHUpcNxrYOHw0PjBO915kPq-Fb9fbjgOeUIGgfLD6E_En_LByvVbvXE8uu8PF284j_nlrn4CUGz6heQxgrsWgBfFkCE-GEdBkU6A5oTFHa_RhBpjpuFGXAf9B70hTVypQeB-tXR1KAYapSXf');
+              "
+            ></div>
+          </div>
+          <div
+            class="flex items-center justify-between gap-2 border-t border-slate-200 dark:border-white/10 pt-3"
+          >
+            <div
+              class="flex h-6 shrink-0 items-center justify-center gap-x-1.5 rounded-full bg-amber-500/20 px-2.5"
+            >
+              <p class="text-amber-500 text-xs font-medium leading-normal">
+                Chờ duyệt
+              </p>
+            </div>
+            <div class="flex items-center gap-1">
+              <button
+                class="flex size-8 cursor-pointer items-center justify-center rounded-lg text-red-500 hover:bg-red-500/10"
+              >
+                <span class="material-symbols-outlined text-xl">delete</span>
+              </button>
+              <button
+                class="flex size-8 cursor-pointer items-center justify-center rounded-lg text-rose-500 hover:bg-rose-500/10"
+              >
+                <span class="material-symbols-outlined text-xl">close</span>
+              </button>
+              <button
+                class="flex size-8 cursor-pointer items-center justify-center rounded-lg text-emerald-500 hover:bg-emerald-500/10"
+              >
+                <span class="material-symbols-outlined text-xl">done</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2: Approved -->
+        <div
+          class="flex flex-col gap-4 rounded-lg bg-white dark:bg-[#192d33] p-4 shadow-sm"
+        >
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex flex-[2_2_0px] flex-col gap-1">
+              <p
+                class="text-slate-900 dark:text-white text-base font-bold leading-tight"
+              >
+                Khám phá bãi biển Phuket
+              </p>
+              <p
+                class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+              >
+                Bởi Wanderer_G • 5 ngày trước
+              </p>
+            </div>
+            <div
+              class="flex-1 w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg"
+              data-alt="Long-tail boats on a turquoise beach in Phuket, Thailand"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAFOH6GyTA2fzUzL9WzepiJMg6YHlCuDe6yNvU9pxitFBZgoysrIHdoUBs6out896oxtDpnZc0bvsWAnjUu8FuRa4sOPSjZL04MUwD1bApH2Rtdihis08MzmcVmBPEUuDo4ZFeKgZNXHYnCY7MEP6ZApEoqHlnK8kjxLldyS21VSxHBiTovt1gUtv_dC6h4szp0BwJp2t7zyzstgRy0OuB6J6JgfXfOms8UNoOSxHZk0hs3vG_d-dT6edU2HbhChTLQV6QVvccIx2Ec');
+              "
+            ></div>
+          </div>
+          <div
+            class="flex items-center justify-between gap-2 border-t border-slate-200 dark:border-white/10 pt-3"
+          >
+            <div
+              class="flex h-6 shrink-0 items-center justify-center gap-x-1.5 rounded-full bg-emerald-500/20 px-2.5"
+            >
+              <p class="text-emerald-500 text-xs font-medium leading-normal">
+                Đã duyệt
+              </p>
+            </div>
+            <div class="flex items-center gap-1">
+              <button
+                class="flex size-8 cursor-pointer items-center justify-center rounded-lg text-red-500 hover:bg-red-500/10"
+              >
+                <span class="material-symbols-outlined text-xl">delete</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3: Rejected -->
+        <div
+          class="flex flex-col gap-4 rounded-lg bg-white dark:bg-[#192d33] p-4 shadow-sm"
+        >
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex flex-[2_2_0px] flex-col gap-1">
+              <p
+                class="text-slate-900 dark:text-white text-base font-bold leading-tight"
+              >
+                Dạo quanh phố cổ Hội An
+              </p>
+              <p
+                class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+              >
+                Bởi TravelBug • 1 tuần trước
+              </p>
+            </div>
+            <div
+              class="flex-1 w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg"
+              data-alt="Yellow building with lanterns in Hoi An ancient town at night"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAUIZvmOr6VzO8m_84IzWNTMdC7Z4VKGQwjCjQvblAdyn_F8X4ZiuaF4pRF1d6Bf0xV_yII0WSbnSLAf5_D0Qa2Xzra5-we6sQXweQkeRnhcqlWNeFlWXYu0zjs5Tao0PQSuxl2GbYkvZrKdypUH0FZMog9q0WKh6rDaKgG3fkAExGwUMw5rrStmhSLbPPGNjZzw6b1A_DeG9C467iRNY_sy9ZVXSPpKDArB_gib7SHoRpmaN1TNJ5nYsUu8i5VdYQxj2ZFNU8Tw213');
+              "
+            ></div>
+          </div>
+          <div
+            class="flex items-center justify-between gap-2 border-t border-slate-200 dark:border-white/10 pt-3"
+          >
+            <div
+              class="flex h-6 shrink-0 items-center justify-center gap-x-1.5 rounded-full bg-rose-500/20 px-2.5"
+            >
+              <p class="text-rose-500 text-xs font-medium leading-normal">
+                Bị từ chối
+              </p>
+            </div>
+            <div class="flex items-center gap-1">
+              <button
+                class="flex size-8 cursor-pointer items-center justify-center rounded-lg text-red-500 hover:bg-red-500/10"
+              >
+                <span class="material-symbols-outlined text-xl">delete</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Card 4: Pending -->
+        <div
+          class="flex flex-col gap-4 rounded-lg bg-white dark:bg-[#192d33] p-4 shadow-sm"
+        >
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex flex-[2_2_0px] flex-col gap-1">
+              <p
+                class="text-slate-900 dark:text-white text-base font-bold leading-tight"
+              >
+                Cuộc phiêu lưu ở Kyoto
+              </p>
+              <p
+                class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+              >
+                Bởi Explorer • 10 ngày trước
+              </p>
+            </div>
+            <div
+              class="flex-1 w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg"
+              data-alt="Red torii gates at Fushimi Inari Shrine in Kyoto, Japan"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBh3cpQ7Kqdk2McE5gbI9TvXzwBsVp4sQ9I34wrpUEKONRE2SYdykLVsHfzG0ZksWsuaBCBdQ-xxl-u1oLYVm5OesQY2PapHcCIHmRibeA1z7uIftFEwgl-QSM2jJwDh_k9qRL8quuUweDkK7LqpAFPDoxJpJl7HZNqBtL4lKZZyGgOceK7wpm42xy-8UmciV-wyreTR8RoxU2lZ5qXBGeXhsC2FmDSbPErvbcMwXpLVRF8UrggrEtwDs8ZcQNm47w02vgI5mvhA-Eq');
+              "
+            ></div>
+          </div>
+          <div
+            class="flex items-center justify-between gap-2 border-t border-slate-200 dark:border-white/10 pt-3"
+          >
+            <div
+              class="flex h-6 shrink-0 items-center justify-center gap-x-1.5 rounded-full bg-amber-500/20 px-2.5"
+            >
+              <p class="text-amber-500 text-xs font-medium leading-normal">
+                Chờ duyệt
+              </p>
+            </div>
+            <div class="flex items-center gap-1">
+              <button
+                class="flex size-8 cursor-pointer items-center justify-center rounded-lg text-red-500 hover:bg-red-500/10"
+              >
+                <span class="material-symbols-outlined text-xl">delete</span>
+              </button>
+              <button
+                class="flex size-8 cursor-pointer items-center justify-center rounded-lg text-rose-500 hover:bg-rose-500/10"
+              >
+                <span class="material-symbols-outlined text-xl">close</span>
+              </button>
+              <button
+                class="flex size-8 cursor-pointer items-center justify-center rounded-lg text-emerald-500 hover:bg-emerald-500/10"
+              >
+                <span class="material-symbols-outlined text-xl">done</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

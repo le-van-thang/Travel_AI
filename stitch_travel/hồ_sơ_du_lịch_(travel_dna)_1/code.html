@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Chi tiết về Nghỉ dưỡng</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+      input[type="range"] {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 100%;
+        background: transparent;
+        cursor: pointer;
+      }
+      input[type="range"]::-webkit-slider-runnable-track {
+        height: 4px;
+        background: #e2e8f0;
+        border-radius: 9999px;
+      }
+      .dark input[type="range"]::-webkit-slider-runnable-track {
+        background: #334155;
+      }
+      input[type="range"]::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        appearance: none;
+        margin-top: -8px;
+        background-color: #ffffff;
+        border: 2px solid #13b6ec;
+        height: 20px;
+        width: 20px;
+        border-radius: 9999px;
+      }
+      .dark input[type="range"]::-webkit-slider-thumb {
+        background-color: #101d22;
+      }
+      input[type="range"]::-moz-range-track {
+        height: 4px;
+        background: #e2e8f0;
+        border-radius: 9999px;
+      }
+      .dark input[type="range"]::-moz-range-track {
+        background: #334155;
+      }
+      input[type="range"]::-moz-range-thumb {
+        background-color: #ffffff;
+        border: 2px solid #13b6ec;
+        height: 20px;
+        width: 20px;
+        border-radius: 9999px;
+        border: none;
+      }
+      .dark input[type="range"]::-moz-range-thumb {
+        background-color: #101d22;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden"
+    >
+      <div
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10"
+      >
+        <div
+          class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-center"
+        >
+          <span class="material-symbols-outlined text-2xl">arrow_back</span>
+        </div>
+        <h2
+          class="text-slate-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+        >
+          Sở thích nghỉ dưỡng
+        </h2>
+        <div class="flex size-12 shrink-0 items-center"></div>
+      </div>
+      <div class="flex w-full flex-row items-center justify-center gap-3 py-3">
+        <div class="h-2 w-2 rounded-full bg-primary/30"></div>
+        <div class="h-2 w-8 rounded-full bg-primary"></div>
+        <div class="h-2 w-2 rounded-full bg-primary/30"></div>
+      </div>
+      <div class="flex-grow px-4 pb-28">
+        <h1
+          class="text-slate-900 dark:text-white tracking-tight text-[32px] font-bold leading-tight text-left pb-3 pt-4"
+        >
+          Chuyến đi nghỉ dưỡng của bạn
+        </h1>
+        <p
+          class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal pb-3 pt-1"
+        >
+          Hãy cho chúng tôi biết thêm về kỳ nghỉ trong mơ của bạn nhé.
+        </p>
+        <div class="pt-6">
+          <h3
+            class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-4"
+          >
+            Bạn thích loại hình nghỉ dưỡng nào?
+          </h3>
+          <div class="grid grid-cols-2 gap-4">
+            <button
+              class="flex flex-col items-center justify-center gap-2 rounded-xl border border-primary bg-primary/20 p-4 text-center text-primary dark:border-primary dark:bg-primary/30 dark:text-primary"
+            >
+              <span class="material-symbols-outlined text-3xl">villa</span>
+              <span class="font-semibold text-sm">Resort</span>
+            </button>
+            <button
+              class="flex flex-col items-center justify-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-4 text-center text-slate-700 dark:text-slate-300"
+            >
+              <span class="material-symbols-outlined text-3xl">spa</span>
+              <span class="font-semibold text-sm">Spa &amp; Sức khỏe</span>
+            </button>
+            <button
+              class="flex flex-col items-center justify-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-4 text-center text-slate-700 dark:text-slate-300"
+            >
+              <span class="material-symbols-outlined text-3xl"
+                >beach_access</span
+              >
+              <span class="font-semibold text-sm">Bãi biển</span>
+            </button>
+            <button
+              class="flex flex-col items-center justify-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-4 text-center text-slate-700 dark:text-slate-300"
+            >
+              <span class="material-symbols-outlined text-3xl">landscape</span>
+              <span class="font-semibold text-sm">Vùng núi</span>
+            </button>
+          </div>
+        </div>
+        <div class="pt-8">
+          <h3
+            class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-4"
+          >
+            Mức độ yên tĩnh mong muốn?
+          </h3>
+          <div class="flex flex-col gap-3">
+            <input
+              class="w-full h-1 bg-slate-200 rounded-lg appearance-none cursor-pointer dark:bg-slate-700"
+              max="100"
+              min="0"
+              type="range"
+              value="50"
+            />
+            <div
+              class="flex justify-between text-sm text-slate-500 dark:text-slate-400"
+            >
+              <span>Hoàn toàn tĩnh lặng</span>
+              <span>Sôi động</span>
+            </div>
+          </div>
+        </div>
+        <div class="pt-8">
+          <h3
+            class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-4"
+          >
+            Hoạt động thư giãn yêu thích?
+          </h3>
+          <div class="flex flex-wrap gap-3">
+            <button
+              class="rounded-full border border-primary bg-primary/20 py-2 px-4 text-sm font-semibold text-primary"
+            >
+              Đọc sách
+            </button>
+            <button
+              class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 py-2 px-4 text-sm font-semibold text-slate-700 dark:text-slate-300"
+            >
+              Tắm nắng
+            </button>
+            <button
+              class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 py-2 px-4 text-sm font-semibold text-slate-700 dark:text-slate-300"
+            >
+              Yoga/Thiền
+            </button>
+            <button
+              class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 py-2 px-4 text-sm font-semibold text-slate-700 dark:text-slate-300"
+            >
+              Đi dạo
+            </button>
+            <button
+              class="rounded-full border border-primary bg-primary/20 py-2 px-4 text-sm font-semibold text-primary"
+            >
+              Massage
+            </button>
+            <button
+              class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 py-2 px-4 text-sm font-semibold text-slate-700 dark:text-slate-300"
+            >
+              Nghe nhạc
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="fixed bottom-0 left-0 right-0 bg-background-light/80 dark:bg-background-dark/80 p-4 backdrop-blur-sm"
+      >
+        <button
+          class="w-full rounded-xl bg-primary py-4 text-center text-base font-bold text-white"
+        >
+          Tiếp theo
+        </button>
+        <button
+          class="w-full pt-4 text-center text-sm font-semibold text-slate-500 dark:text-slate-400"
+        >
+          Bỏ qua
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

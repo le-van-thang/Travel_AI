@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Chỉnh sửa Hồ sơ - Trợ lý du lịch thông minh</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+        font-size: 24px;
+      }
+      input[type="date"]::-webkit-calendar-picker-indicator {
+        opacity: 0;
+      }
+      input::placeholder {
+        color: #94a3b8;
+      }
+      .dark input::placeholder {
+        color: #64748b;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200"
+  >
+    <div class="relative flex min-h-screen w-full flex-col">
+      <header
+        class="flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-4 pb-3 justify-between sticky top-0 z-10"
+      >
+        <button
+          class="text-slate-800 dark:text-white flex size-10 items-center justify-center -ml-2"
+        >
+          <span class="material-symbols-outlined">arrow_back</span>
+        </button>
+        <h1
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] absolute left-1/2 -translate-x-1/2"
+        >
+          Chỉnh sửa Hồ sơ
+        </h1>
+      </header>
+      <main class="flex-1 px-4 pt-6 pb-8">
+        <div class="flex flex-col items-center gap-4 mb-8">
+          <div class="relative">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-28 w-28"
+              data-alt="User avatar placeholder"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCOVYHdkR06LW5gX6CbjhPhSiKv9bDlRloBLWp0f1Xev-05XTe7e4E6L_QEhnzeZx8YxdhWYCLg-L7svOk6JnR5xGAqamV-JptbUJ_DUWMFQu4d_mhzpL-dySFoWlBzNSetCrVXs4r8_BYHjjmyQVvbO0ngmPiRqwsIkEC0n5KZ4xQH0etPfXMesSxMYNg5bQsiPtDSYFrptaCTHAhCZJvAVqS3JWHbRx-RUF4n3PHMThqKoAbQruZY6mUIP-Ic1JKBRntsBH8YvDjk');
+              "
+            ></div>
+            <button
+              class="absolute bottom-0 right-0 flex items-center justify-center w-9 h-9 bg-primary rounded-full border-2 border-background-light dark:border-background-dark"
+            >
+              <span
+                class="material-symbols-outlined text-white"
+                style="font-size: 20px"
+                >edit</span
+              >
+            </button>
+          </div>
+          <p class="text-primary font-medium text-base">
+            Thay đổi ảnh đại diện
+          </p>
+        </div>
+        <div class="space-y-5">
+          <div>
+            <label
+              class="block text-sm font-medium text-slate-600 dark:text-slate-400 mb-1.5"
+              for="full-name"
+              >Tên đầy đủ</label
+            >
+            <input
+              class="w-full bg-white dark:bg-[#1A2C34] border border-slate-300 dark:border-slate-700 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary placeholder:text-slate-400 dark:placeholder:text-slate-500"
+              id="full-name"
+              type="text"
+              value="Lê An"
+            />
+          </div>
+          <div>
+            <label
+              class="block text-sm font-medium text-slate-600 dark:text-slate-400 mb-1.5"
+              for="dob"
+              >Ngày sinh</label
+            >
+            <div class="relative">
+              <input
+                class="w-full bg-white dark:bg-[#1A2C34] border border-slate-300 dark:border-slate-700 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary"
+                id="dob"
+                type="date"
+                value="1995-08-15"
+              />
+              <span
+                class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 dark:text-slate-500 pointer-events-none"
+                >calendar_today</span
+              >
+            </div>
+          </div>
+          <div>
+            <label
+              class="block text-sm font-medium text-slate-600 dark:text-slate-400 mb-1.5"
+              for="gender"
+              >Giới tính</label
+            >
+            <div class="relative">
+              <select
+                class="w-full appearance-none bg-white dark:bg-[#1A2C34] border border-slate-300 dark:border-slate-700 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary"
+                id="gender"
+              >
+                <option>Nam</option>
+                <option selected="">Nữ</option>
+                <option>Khác</option>
+              </select>
+              <span
+                class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 dark:text-slate-500 pointer-events-none"
+                >expand_more</span
+              >
+            </div>
+          </div>
+          <div>
+            <label
+              class="block text-sm font-medium text-slate-600 dark:text-slate-400 mb-1.5"
+              for="phone"
+              >Số điện thoại</label
+            >
+            <input
+              class="w-full bg-white dark:bg-[#1A2C34] border border-slate-300 dark:border-slate-700 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary placeholder:text-slate-400 dark:placeholder:text-slate-500"
+              id="phone"
+              type="tel"
+              value="0905123456"
+            />
+          </div>
+        </div>
+      </main>
+      <footer
+        class="p-4 sticky bottom-0 bg-background-light dark:bg-background-dark"
+      >
+        <button
+          class="w-full bg-primary text-white font-bold py-4 px-5 rounded-xl active:bg-primary/90"
+        >
+          Lưu thay đổi
+        </button>
+      </footer>
+    </div>
+  </body>
+</html>

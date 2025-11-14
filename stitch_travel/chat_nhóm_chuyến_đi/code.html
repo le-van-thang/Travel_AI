@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Chat Chuyến Đi - Trợ lý du lịch thông minh</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "2rem",
+              xl: "3rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="font-display">
+    <div
+      class="relative flex h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-hidden"
+    >
+      <!-- Top App Bar -->
+      <header
+        class="flex items-center bg-background-light dark:bg-background-dark/80 backdrop-blur-sm p-4 pb-2 justify-between shrink-0 border-b border-white/10 z-10"
+      >
+        <div class="flex items-center gap-2">
+          <button
+            class="flex items-center justify-center size-10 text-black dark:text-white shrink-0"
+          >
+            <span class="material-symbols-outlined text-2xl">arrow_back</span>
+          </button>
+          <div class="flex flex-col">
+            <h1
+              class="text-black dark:text-white text-lg font-bold leading-tight tracking-tight"
+            >
+              Khám phá Đà Nẵng - Hội An
+            </h1>
+            <!-- Avatar Group -->
+            <div class="flex items-center justify-start mt-1">
+              <div class="overflow-visible w-6">
+                <div
+                  class="bg-center bg-no-repeat aspect-square bg-cover border-background-light dark:border-background-dark bg-gray-200 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-full flex items-center justify-center size-7 border-2"
+                  data-alt="User avatar 1"
+                  style="
+                    background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAEcqmeXifIkNQfst0RZV9mcZKc-x1foyzaPBN5aFlB98MdP6PlOBJfMSRx7QGRDc9WqW3J5etXzkeoclPKLVOaH4iqtECYDwVFbnB8y2XgDV8k6kMpKkSUkLyAtPe214jlkvqfOOrQLTWwj1J6a-9jcySowfD-4aPJBzcnKDvMrVMa4YdCJObgonzzniSlNyFqcnxOBP5gY7h7KAvFT2gYjnq8nlGIwNFsy1vDInU4l6Oi_DC2foEz3Bm0IyVRH2BMqt2ffD3jxrHS');
+                  "
+                ></div>
+              </div>
+              <div class="overflow-visible w-6 -ml-2">
+                <div
+                  class="bg-center bg-no-repeat aspect-square bg-cover border-background-light dark:border-background-dark bg-gray-200 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-full flex items-center justify-center size-7 border-2"
+                  data-alt="User avatar 2"
+                  style="
+                    background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAM4eyinWMN0fs46EPceq-NULiIC9siqHwDkRdY00VOCniUMcEUk8atUAbE3T_GMyys7R4DNo8HsdJq4hZM2EUAZMdnVuiVC5jqx7Z5JMcSUtTQHfmZ5vjAv8Wk4sRXJqru8Dbx5pC8EETX4yGaMkdaduVv9_huVdJ7ng7lemIDmx7Djkw12kw-IlURBZ3rp_C-t50Zwk-azXBIakvr_5Eqeuj8dZINthcFMPVPv3nbOs8vKkZW-R2NkBS2rWMgyFeHKfmApscqmUmm');
+                  "
+                ></div>
+              </div>
+              <div class="overflow-visible w-6 -ml-2">
+                <div
+                  class="bg-center bg-no-repeat aspect-square bg-cover border-background-light dark:border-background-dark bg-gray-200 dark:bg-gray-700 text-gray-500 dark:text-gray-400 rounded-full flex items-center justify-center size-7 border-2"
+                  data-alt="User avatar 3"
+                  style="
+                    background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDYohBVFEs51rzSqJdigQuZdjfcftHDeL-sdu4MaUHaJjhHQC28wAk4ZW6HTPAOu7xHgcVs7SOjND5c8p_Fp72KnSdSnP1mtwi_8YrvOLw3c-xxpp8Y4ZEIxMP3Ezh03T9VmgtOaq7CHuCvsxAfXgJRWZGcI8knA32u3njyKrBHJkBGrs9rRGTkOkhponvLG3Q7T1CIXz3o16jT2XMIsbj5rMlAYHZifDocCL7Bu-yYtvxB0AogT7kt7WUA3uJbOkZu4rpX6qSNeGsF');
+                  "
+                ></div>
+              </div>
+              <div class="overflow-visible w-6 -ml-2">
+                <div
+                  class="bg-center bg-no-repeat aspect-square bg-cover border-background-light dark:border-background-dark bg-gray-300 dark:bg-slate-700 text-gray-600 dark:text-gray-300 rounded-full flex items-center justify-center size-7 border-2 text-xs font-bold"
+                  data-alt="More users avatar"
+                >
+                  +2
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex w-12 items-center justify-end">
+          <button
+            class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-black dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+          >
+            <span class="material-symbols-outlined text-2xl">more_vert</span>
+          </button>
+        </div>
+      </header>
+      <!-- Message Area -->
+      <main class="flex-1 overflow-y-auto px-4 pt-4">
+        <div class="flex flex-col gap-4">
+          <!-- Meta Text -->
+          <p
+            class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal py-2 text-center"
+          >
+            Hôm nay
+          </p>
+          <!-- Other User's Message -->
+          <div class="flex items-end gap-3 self-start max-w-[85%]">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0"
+              data-alt="User avatar, Minh Anh"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDwBIbZJTSd1YVFwp8aQnl9Pbdsjon48hwkWXNLaeHVvAZB1bALeY1OHdOYfWZyMZjOmgn10famFprqPzR5OuGGePI-ZiXUhUwZpihqbZalfFsgcQm6ZmPGylk8ba_cODBdVC_KCPabmiMLV58GeSHfuTSpkhOhnhkV-C-k9OyfV6S2xn1z73wW4_RXhxGtIDBZ3FMgTgsCDyQxCOp6BpF9PDeIm8DsBEdEq2rkZ91hrY_wZsvfWdpLWMxKzkEUcd9lSh45I3mh9bAw');
+              "
+            ></div>
+            <div class="flex flex-1 flex-col gap-1 items-start">
+              <p
+                class="text-gray-500 dark:text-gray-400 text-xs font-normal leading-normal"
+              >
+                Minh Anh
+              </p>
+              <div class="flex flex-col gap-2">
+                <p
+                  class="text-base font-normal leading-normal flex rounded-lg rounded-bl-none px-4 py-2.5 bg-gray-200 dark:bg-slate-800 text-black dark:text-white"
+                >
+                  Em vừa xem lịch trình, tối mai mình ăn gì thế mọi người?
+                </p>
+                <p
+                  class="text-base font-normal leading-normal flex rounded-lg rounded-bl-none px-4 py-2.5 bg-gray-200 dark:bg-slate-800 text-black dark:text-white"
+                >
+                  Có ai có gợi ý quán nào ngon ở Hội An không ạ?
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Current User's Message -->
+          <div class="flex items-end gap-3 self-end max-w-[85%]">
+            <div class="flex flex-1 flex-col gap-1 items-end">
+              <p
+                class="text-base font-normal leading-normal flex max-w-full rounded-lg rounded-br-none px-4 py-2.5 bg-primary text-white"
+              >
+                Mình thấy trên mạng có quán Bếp Cơm 1968 được review khá cao đó!
+              </p>
+            </div>
+          </div>
+          <!-- Image Message -->
+          <div class="flex items-end gap-3 self-start max-w-[85%]">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0"
+              data-alt="User avatar, An"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB5TaMqNQg_uQy4-yhzVm-fBiaLBXLgXUD4UvCtDtXhsigkdrBi8bpg3lCZtVx-FNH12AUR_emNMlKWjD3kFYR_FqVcR7dr7TbcyIsUdlvYXMu1IfYMt_LsEDLtJJJSKGdj6a-VBUU2oR8iXDb-9hgZMoPV7Hi6MSmNx1yJeb-J1mMwsAbqaf2yQE5-vrBHpKFCuSEKRrod3q8SbvQ3qBuzsQamVTQVJMsDGU2uvAqH7tEp8OZDFMpZK3PvT4ks3cVQFvRKBiz5iHx7');
+              "
+            ></div>
+            <div class="flex flex-1 flex-col gap-1 items-start">
+              <p
+                class="text-gray-500 dark:text-gray-400 text-xs font-normal leading-normal"
+              >
+                An
+              </p>
+              <div class="w-64 cursor-pointer overflow-hidden rounded-lg">
+                <img
+                  alt="Photo of Hoi An ancient town at night with lanterns"
+                  class="w-full h-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCJsJId_oNiY7z7P6i4FSenegaydJ1KpGzQIw3dLq-bIMDJi76S2gft4J94St1DxAZClezNGoEHx4J-vkBhSipG8_1mwb8qXrI_qGzfkkU3OP5ns2fXbHJ2f9XpA-02EAROrXRdEVaZPxJHJLp0bPG3c3ERJ_MVxFOJNfMz6e9llU4bTsLWcd3qY6DxiRn5mwDkbHKjiaRDTntPwVyJdihxzxdDBPSczi1E1KT1QDiASi2JkiAgfCNmT4yiArywxlHbfIeZy4nemf1"
+                />
+              </div>
+            </div>
+          </div>
+          <!-- Meta Text System -->
+          <p
+            class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal py-2 text-center"
+          >
+            System message: An đã cập nhật lịch trình.
+          </p>
+          <!-- AI Assistant Message -->
+          <div class="flex items-end gap-3 self-start max-w-[85%]">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0 flex items-center justify-center bg-primary/20 text-primary"
+            >
+              <span class="material-symbols-outlined text-xl">smart_toy</span>
+            </div>
+            <div class="flex flex-1 flex-col gap-1 items-start">
+              <p
+                class="text-gray-500 dark:text-gray-400 text-xs font-normal leading-normal"
+              >
+                AI Assistant
+              </p>
+              <p
+                class="text-base font-normal leading-normal flex rounded-lg rounded-bl-none px-4 py-2.5 bg-gray-200 dark:bg-slate-800 text-black dark:text-white"
+              >
+                Chào cả nhóm, dự báo thời tiết ngày mai tại Đà Nẵng: Trời nắng
+                đẹp, nhiệt độ khoảng 28-32°C. Rất lý tưởng để đi biển!
+              </p>
+            </div>
+          </div>
+        </div>
+      </main>
+      <!-- Input Area -->
+      <footer class="p-4 bg-background-light dark:bg-background-dark shrink-0">
+        <div
+          class="flex items-center gap-2 rounded-full bg-gray-200 dark:bg-slate-800 p-2"
+        >
+          <button
+            class="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white transition-colors"
+          >
+            <span class="material-symbols-outlined text-2xl"
+              >add_photo_alternate</span
+            >
+          </button>
+          <input
+            class="flex-1 bg-transparent text-black dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-0 border-0 p-0 text-base"
+            placeholder="Nhập tin nhắn..."
+            type="text"
+          />
+          <button
+            class="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white transition-colors"
+          >
+            <span class="material-symbols-outlined text-2xl"
+              >alternate_email</span
+            >
+          </button>
+          <button
+            class="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full bg-primary text-white transition-transform duration-200 ease-in-out hover:scale-105"
+          >
+            <span class="material-symbols-outlined text-2xl">send</span>
+          </button>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

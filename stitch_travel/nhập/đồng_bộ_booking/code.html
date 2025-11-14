@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Thêm Đặt chỗ mới</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="font-display bg-background-light dark:bg-background-dark">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden"
+    >
+      <!-- Top App Bar -->
+      <div
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10"
+      >
+        <div
+          class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-center"
+        >
+          <span class="material-symbols-outlined text-2xl">arrow_back</span>
+        </div>
+        <h2
+          class="text-slate-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+        >
+          Thêm Đặt chỗ mới
+        </h2>
+        <div class="flex size-12 shrink-0 items-center"></div>
+      </div>
+      <!-- Segmented Buttons for Input Method -->
+      <div class="flex px-4 py-3">
+        <div
+          class="flex h-10 flex-1 items-center justify-center rounded-lg bg-slate-200 dark:bg-[#233f48] p-1"
+        >
+          <label
+            class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-slate-500 dark:text-[#92bbc9] text-sm font-medium leading-normal transition-colors"
+          >
+            <span class="truncate">Nhập thủ công</span>
+            <input
+              checked=""
+              class="invisible w-0"
+              name="input_method"
+              type="radio"
+              value="manual"
+            />
+          </label>
+          <label
+            class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-slate-500 dark:text-[#92bbc9] text-sm font-medium leading-normal transition-colors"
+          >
+            <span class="truncate">Tải lên tệp</span>
+            <input
+              class="invisible w-0"
+              name="input_method"
+              type="radio"
+              value="upload"
+            />
+          </label>
+          <label
+            class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-slate-500 dark:text-[#92bbc9] text-sm font-medium leading-normal transition-colors"
+          >
+            <span class="truncate">Quét mã</span>
+            <input
+              class="invisible w-0"
+              name="input_method"
+              type="radio"
+              value="scan"
+            />
+          </label>
+        </div>
+      </div>
+      <div class="flex flex-col gap-4 px-4 py-3">
+        <!-- Headline & Chips -->
+        <div>
+          <h3
+            class="text-slate-800 dark:text-white tracking-light text-xl font-bold leading-tight px-0 text-left pb-3 pt-3"
+          >
+            Chọn loại hình đặt chỗ
+          </h3>
+          <div class="flex gap-3 flex-wrap">
+            <label class="cursor-pointer">
+              <input
+                checked=""
+                class="peer hidden"
+                name="booking_type"
+                type="radio"
+                value="flight"
+              />
+              <div
+                class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-200 dark:bg-[#233f48] pl-2 pr-4 peer-checked:bg-primary peer-checked:text-white text-slate-800 dark:text-white transition-colors"
+              >
+                <span class="material-symbols-outlined text-lg">flight</span>
+                <p class="text-sm font-medium leading-normal">Vé máy bay</p>
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input
+                class="peer hidden"
+                name="booking_type"
+                type="radio"
+                value="hotel"
+              />
+              <div
+                class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-200 dark:bg-[#233f48] pl-2 pr-4 peer-checked:bg-primary peer-checked:text-white text-slate-800 dark:text-white transition-colors"
+              >
+                <span class="material-symbols-outlined text-lg">hotel</span>
+                <p class="text-sm font-medium leading-normal">Khách sạn</p>
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input
+                class="peer hidden"
+                name="booking_type"
+                type="radio"
+                value="tour"
+              />
+              <div
+                class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-200 dark:bg-[#233f48] pl-2 pr-4 peer-checked:bg-primary peer-checked:text-white text-slate-800 dark:text-white transition-colors"
+              >
+                <span class="material-symbols-outlined text-lg">map</span>
+                <p class="text-sm font-medium leading-normal">Tour</p>
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input
+                class="peer hidden"
+                name="booking_type"
+                type="radio"
+                value="other"
+              />
+              <div
+                class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-200 dark:bg-[#233f48] pl-2 pr-4 peer-checked:bg-primary peer-checked:text-white text-slate-800 dark:text-white transition-colors"
+              >
+                <span class="material-symbols-outlined text-lg"
+                  >more_horiz</span
+                >
+                <p class="text-sm font-medium leading-normal">Khác</p>
+              </div>
+            </label>
+          </div>
+        </div>
+        <!-- Text Fields -->
+        <div class="flex flex-col gap-4">
+          <label class="flex flex-col w-full">
+            <p
+              class="text-slate-800 dark:text-white text-sm font-medium leading-normal pb-2"
+            >
+              Mã đặt chỗ
+            </p>
+            <input
+              class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-slate-300 dark:border-[#325a67] bg-white dark:bg-[#192d33] focus:border-primary dark:focus:border-primary h-14 placeholder:text-slate-400 dark:placeholder:text-[#92bbc9] p-[15px] text-base font-normal leading-normal"
+              placeholder="Ví dụ: K9XYZ1"
+              value=""
+            />
+          </label>
+          <label class="flex flex-col w-full">
+            <p
+              class="text-slate-800 dark:text-white text-sm font-medium leading-normal pb-2"
+            >
+              Tên hãng bay
+            </p>
+            <input
+              class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-slate-300 dark:border-[#325a67] bg-white dark:bg-[#192d33] focus:border-primary dark:focus:border-primary h-14 placeholder:text-slate-400 dark:placeholder:text-[#92bbc9] p-[15px] text-base font-normal leading-normal"
+              placeholder="Ví dụ: Vietnam Airlines"
+              value=""
+            />
+          </label>
+          <label class="flex flex-col w-full">
+            <p
+              class="text-slate-800 dark:text-white text-sm font-medium leading-normal pb-2"
+            >
+              Số hiệu chuyến bay
+            </p>
+            <input
+              class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-slate-300 dark:border-[#325a67] bg-white dark:bg-[#192d33] focus:border-primary dark:focus:border-primary h-14 placeholder:text-slate-400 dark:placeholder:text-[#92bbc9] p-[15px] text-base font-normal leading-normal"
+              placeholder="Ví dụ: VN255"
+              value=""
+            />
+          </label>
+        </div>
+        <!-- Date/Time Picker inputs -->
+        <div class="grid grid-cols-2 gap-4">
+          <label class="flex flex-col w-full">
+            <p
+              class="text-slate-800 dark:text-white text-sm font-medium leading-normal pb-2"
+            >
+              Ngày đi
+            </p>
+            <div class="relative">
+              <input
+                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-slate-300 dark:border-[#325a67] bg-white dark:bg-[#192d33] focus:border-primary dark:focus:border-primary h-14 placeholder:text-slate-400 dark:placeholder:text-[#92bbc9] p-[15px] pl-12 text-base font-normal leading-normal"
+                placeholder="Chọn ngày"
+                type="text"
+                value=""
+              />
+              <span
+                class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 dark:text-[#92bbc9]"
+                >calendar_month</span
+              >
+            </div>
+          </label>
+          <label class="flex flex-col w-full">
+            <p
+              class="text-slate-800 dark:text-white text-sm font-medium leading-normal pb-2"
+            >
+              Giờ cất cánh
+            </p>
+            <div class="relative">
+              <input
+                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-slate-300 dark:border-[#325a67] bg-white dark:bg-[#192d33] focus:border-primary dark:focus:border-primary h-14 placeholder:text-slate-400 dark:placeholder:text-[#92bbc9] p-[15px] pl-12 text-base font-normal leading-normal"
+                placeholder="Chọn giờ"
+                type="text"
+                value=""
+              />
+              <span
+                class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 dark:text-[#92bbc9]"
+                >schedule</span
+              >
+            </div>
+          </label>
+        </div>
+        <!-- Toggle Switch -->
+        <div class="flex items-center justify-between py-2">
+          <p
+            class="text-slate-800 dark:text-white text-base font-medium leading-normal"
+          >
+            Tạo thông báo nhắc nhở
+          </p>
+          <label class="relative inline-flex cursor-pointer items-center">
+            <input checked="" class="peer sr-only" type="checkbox" value="" />
+            <div
+              class="peer h-6 w-11 rounded-full bg-slate-300 dark:bg-gray-700 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none rtl:peer-checked:after:-translate-x-full"
+            ></div>
+          </label>
+        </div>
+      </div>
+      <!-- Spacer to push button to the bottom -->
+      <div class="flex-grow"></div>
+      <!-- CTA Button -->
+      <div
+        class="sticky bottom-0 bg-background-light dark:bg-background-dark p-4 pt-2"
+      >
+        <button
+          class="flex h-14 w-full items-center justify-center rounded-xl bg-primary px-6 text-base font-bold text-white shadow-lg transition-transform duration-200 ease-in-out hover:scale-[1.02] active:scale-[0.98]"
+        >
+          Thêm Booking
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

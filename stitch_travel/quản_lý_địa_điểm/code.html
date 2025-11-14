@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Quản lý Địa điểm Du lịch</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative min-h-screen w-full flex-col">
+      <!-- Top App Bar -->
+      <header
+        class="sticky top-0 z-10 flex h-16 items-center justify-between bg-background-light/80 dark:bg-background-dark/80 px-4 backdrop-blur-sm shadow-sm"
+      >
+        <div class="flex items-center gap-2">
+          <span
+            class="material-symbols-outlined text-gray-800 dark:text-white text-2xl"
+            >menu</span
+          >
+          <h1 class="text-xl font-bold text-gray-900 dark:text-white">
+            Quản lý Địa điểm
+          </h1>
+        </div>
+      </header>
+      <main class="p-4 flex flex-col gap-4 pb-24">
+        <!-- Search and Filter Section -->
+        <div class="flex flex-col sm:flex-row gap-3">
+          <div class="relative flex-grow">
+            <span
+              class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500"
+              >search</span
+            >
+            <input
+              class="w-full rounded-lg border-gray-300 bg-gray-100 dark:bg-gray-800/50 dark:border-gray-700 dark:text-white pl-10 h-12 focus:ring-primary focus:border-primary"
+              placeholder="Tìm kiếm theo tên địa điểm..."
+              type="text"
+            />
+          </div>
+          <button
+            class="flex h-12 items-center justify-center gap-2 rounded-lg bg-gray-200 dark:bg-gray-800 px-4 text-gray-800 dark:text-white hover:bg-gray-300 dark:hover:bg-gray-700 transition-colors"
+          >
+            <span class="material-symbols-outlined">filter_list</span>
+          </button>
+        </div>
+        <!-- Chips for quick filtering -->
+        <div class="flex gap-3 overflow-x-auto pb-2">
+          <button
+            class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 px-4 text-primary"
+          >
+            <p class="text-sm font-medium">Tất cả</p>
+          </button>
+          <button
+            class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-gray-800 px-4 text-gray-700 dark:text-gray-300"
+          >
+            <p class="text-sm font-medium">Biển</p>
+          </button>
+          <button
+            class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-gray-800 px-4 text-gray-700 dark:text-gray-300"
+          >
+            <p class="text-sm font-medium">Núi</p>
+          </button>
+          <button
+            class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-gray-800 px-4 text-gray-700 dark:text-gray-300"
+          >
+            <p class="text-sm font-medium">Di tích</p>
+          </button>
+          <button
+            class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-gray-800 px-4 text-gray-700 dark:text-gray-300"
+          >
+            <p class="text-sm font-medium">Thành phố</p>
+          </button>
+        </div>
+        <!-- Location List -->
+        <div class="flex flex-col gap-3">
+          <!-- List Item 1 -->
+          <div
+            class="flex items-center gap-4 rounded-xl bg-white dark:bg-gray-800/50 p-3 shadow-sm"
+          >
+            <img
+              class="h-20 w-20 shrink-0 rounded-lg object-cover"
+              data-alt="A scenic view of Ha Long Bay with limestone karsts and emerald water"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBchF3KpbR8yO2YmR0Y_TkZwBKvOgwarWUwZUi4xHPtDWbhUPUJMjG8Zy2Pb7AVAnqITdYfvVTD6UN_9bAbcx18xK_NSSFZTiewZ7GXD3JIJzlCNFzLCY0EfacsUelG7dzRuJECK2TWFK2NpU-mdQ60cuopu_ttEPPIKvEK_MMUzLZjZ1Eilt9ZxMJnhzaQUUp6tfD7WkplnBRzUaugSAVsuL1zB7GV76hX-lSdw_jqIYqw500_zPLo-puLK9l4CK63SBFZeEKGqsoa"
+            />
+            <div class="flex flex-1 flex-col justify-center gap-0.5">
+              <p
+                class="text-base font-bold text-gray-900 dark:text-white line-clamp-1"
+              >
+                Vịnh Hạ Long
+              </p>
+              <p class="text-sm text-gray-600 dark:text-gray-400 line-clamp-2">
+                Kỳ quan thiên nhiên thế giới tại Quảng Ninh.
+              </p>
+            </div>
+            <div class="flex shrink-0 items-center gap-1">
+              <button
+                class="flex h-10 w-10 items-center justify-center rounded-full text-gray-600 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700"
+              >
+                <span class="material-symbols-outlined text-xl">edit</span>
+              </button>
+              <button
+                class="flex h-10 w-10 items-center justify-center rounded-full text-red-500 hover:bg-red-500/10"
+              >
+                <span class="material-symbols-outlined text-xl">delete</span>
+              </button>
+            </div>
+          </div>
+          <!-- List Item 2 -->
+          <div
+            class="flex items-center gap-4 rounded-xl bg-white dark:bg-gray-800/50 p-3 shadow-sm"
+          >
+            <img
+              class="h-20 w-20 shrink-0 rounded-lg object-cover"
+              data-alt="Ancient town of Hoi An at night with lanterns illuminating the streets."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuA72KbmOPw4fcE_dpk1B94eAzdTzMAm4HH9SZE5CzNLAr1NOt8XcMXTu14NWNUoRokXiJbYP_C9h-gXJrw0smISeoAA9oIw261hdgAyldxRVe-mb0EyCPjcnI-x7l5yHoAPHsElQP7XXh6YF538zTPU9T12-DHtB9FzNR5GUhdcz4FpOfgnUIrs1ZfCNDpkZ2-pIZRhh6BX_clLmyLGUBXxORWLt_4nP0xAPcWET9XrP7ZHtoyiT2HcwRygdKuSsUB4TrHcDD9rL9DA"
+            />
+            <div class="flex flex-1 flex-col justify-center gap-0.5">
+              <p
+                class="text-base font-bold text-gray-900 dark:text-white line-clamp-1"
+              >
+                Phố cổ Hội An
+              </p>
+              <p class="text-sm text-gray-600 dark:text-gray-400 line-clamp-2">
+                Di sản văn hóa thế giới với kiến trúc cổ kính.
+              </p>
+            </div>
+            <div class="flex shrink-0 items-center gap-1">
+              <button
+                class="flex h-10 w-10 items-center justify-center rounded-full text-gray-600 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700"
+              >
+                <span class="material-symbols-outlined text-xl">edit</span>
+              </button>
+              <button
+                class="flex h-10 w-10 items-center justify-center rounded-full text-red-500 hover:bg-red-500/10"
+              >
+                <span class="material-symbols-outlined text-xl">delete</span>
+              </button>
+            </div>
+          </div>
+          <!-- List Item 3 -->
+          <div
+            class="flex items-center gap-4 rounded-xl bg-white dark:bg-gray-800/50 p-3 shadow-sm"
+          >
+            <img
+              class="h-20 w-20 shrink-0 rounded-lg object-cover"
+              data-alt="Terraced rice fields in Sapa during the harvest season."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNEJNEehbz5f7aC1YWK9gsc8UGw36LqfMJku_CqN9MLaNwDG154nDZZCxFyrbaCvnMBD35myyB3fOFZVIpn1fH1_0JoIpkzkxLZSJ96118xuwOQEg-60vqI4lKvGCPvBWRWFvvY-KAF_qMt0QodE9GkB7yaIHvQGg1EkyIyfnU9HxGb5qF0t9gRCw-qLEHu6Yz_1pbwkCzZXH5CtB-WnzIevgVPpTPxQTiv6iuaogOgPnAqNyNZqKTrdnG9n0lP_AlwVwvTTZMMxvp"
+            />
+            <div class="flex flex-1 flex-col justify-center gap-0.5">
+              <p
+                class="text-base font-bold text-gray-900 dark:text-white line-clamp-1"
+              >
+                Ruộng bậc thang Sapa
+              </p>
+              <p class="text-sm text-gray-600 dark:text-gray-400 line-clamp-2">
+                Cảnh quan hùng vĩ của vùng núi Tây Bắc.
+              </p>
+            </div>
+            <div class="flex shrink-0 items-center gap-1">
+              <button
+                class="flex h-10 w-10 items-center justify-center rounded-full text-gray-600 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700"
+              >
+                <span class="material-symbols-outlined text-xl">edit</span>
+              </button>
+              <button
+                class="flex h-10 w-10 items-center justify-center rounded-full text-red-500 hover:bg-red-500/10"
+              >
+                <span class="material-symbols-outlined text-xl">delete</span>
+              </button>
+            </div>
+          </div>
+          <!-- Empty State Example -->
+          <!-- 
+                <div class="flex flex-col items-center justify-center gap-4 rounded-xl bg-white dark:bg-gray-800/50 p-8 text-center mt-8">
+                    <span class="material-symbols-outlined text-6xl text-gray-400 dark:text-gray-500">location_off</span>
+                    <h3 class="text-lg font-semibold text-gray-800 dark:text-white">Chưa có địa điểm nào</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Nhấn nút + để thêm địa điểm đầu tiên.</p>
+                </div> 
+                -->
+        </div>
+      </main>
+      <!-- Floating Action Button (FAB) -->
+      <button
+        class="fixed bottom-6 right-6 flex h-14 w-14 items-center justify-center rounded-full bg-primary shadow-lg transition-transform hover:scale-105"
+      >
+        <span class="material-symbols-outlined text-3xl text-white">add</span>
+      </button>
+    </div>
+  </body>
+</html>

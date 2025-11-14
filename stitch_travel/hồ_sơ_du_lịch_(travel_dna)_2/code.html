@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Sở thích ẩm thực</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden"
+    >
+      <div
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10"
+      >
+        <div
+          class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-center"
+        >
+          <span class="material-symbols-outlined text-2xl">arrow_back</span>
+        </div>
+        <h2
+          class="text-slate-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+        >
+          Sở thích của bạn
+        </h2>
+        <div class="flex size-12 shrink-0 items-center"></div>
+      </div>
+      <div class="flex w-full flex-row items-center justify-center gap-3 py-3">
+        <div class="h-2 w-2 rounded-full bg-primary/30"></div>
+        <div class="h-2 w-8 rounded-full bg-primary"></div>
+        <div class="h-2 w-2 rounded-full bg-primary/30"></div>
+      </div>
+      <div class="flex-grow px-4 pb-28">
+        <h1
+          class="text-slate-900 dark:text-white tracking-tight text-[32px] font-bold leading-tight text-left pb-3 pt-4"
+        >
+          Gu ẩm thực của bạn là gì?
+        </h1>
+        <p
+          class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal pb-3 pt-1"
+        >
+          Chọn những loại hình ẩm thực và món ăn bạn yêu thích.
+        </p>
+        <div class="pt-6">
+          <h3
+            class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-4"
+          >
+            Bạn thích loại ẩm thực nào?
+          </h3>
+          <div class="grid grid-cols-2 gap-4">
+            <button
+              class="relative flex h-28 flex-col items-start justify-end gap-2 overflow-hidden rounded-xl border border-primary bg-primary/20 p-3 text-left text-white dark:border-primary dark:bg-primary/30"
+            >
+              <img
+                alt="Street food"
+                class="absolute inset-0 h-full w-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPjLbgvWtGwBO341RTOoUWTXfKfCsW6RwdLo2_F0-zwmbH68tZesEHmtaZmJ_D2lwU8YK0kVf2vAtKhb_9UntkRkCioWwtg-ZoFxIPAKD93qvsTlWy_rSgYL122eYN1tsfeBzTs0FnD-Bwf1JXZ3h4usYnJlc-XbvIkJCVRnfX3aCzDxmJ7YcKQFkACGjnOqpi5Qe6srjZomCyl6EVlosy0ZBCLoLld5LxcYxpmijKpTtJgVvQ2ya0wHj47Y6vrCZk4kETknk3P0Uj"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"
+              ></div>
+              <span class="relative z-10 font-bold text-sm"
+                >Món ăn đường phố</span
+              >
+            </button>
+            <button
+              class="relative flex h-28 flex-col items-start justify-end gap-2 overflow-hidden rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-3 text-left text-white"
+            >
+              <img
+                alt="Fine dining"
+                class="absolute inset-0 h-full w-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlLX7u8-OTUsOCfiphu-aHGWgoM6zo7R4rv9oxlyHDqp_fktpFmRIgsbU8koCcqXSdtJBMbDio1y3ydriSp4ERYflC7OitLrKihYJf1HggLugiD3GvNIWbNx1smz2KKkuY0Oxd-0YgYGgPQA0ykSSLJLtWd72Iyx7EnoeCtXO2jBMzjvp2v6Oz55ZcZ1ncOGjzCR2zdvuCDLpD-XUAcy2QKn91F-IwSAPt3KGnIbL8iCQy2NTSKaa3h7WIx_ybNxRC4pTKh9eXMURN"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"
+              ></div>
+              <span class="relative z-10 font-bold text-sm"
+                >Nhà hàng sang trọng</span
+              >
+            </button>
+            <button
+              class="relative flex h-28 flex-col items-start justify-end gap-2 overflow-hidden rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-3 text-left text-white"
+            >
+              <img
+                alt="Local specialties"
+                class="absolute inset-0 h-full w-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv-cQtz5AgcNxITwh11_-D138jlT0t51N5odRjSZJTno3-bHH-mpUTGZcIu5pWc9ddIdD6OareC1-O_8aRq3_lXEK7H3ApMNafTFeJYRaWMRsbkn-MlA8kS_5DRYuilmDtZGOToitkrgWZ_a6SlHiIIHLpHgWAHJpmfP6C_gq2coS32f9VIIKAWzEb_1bb9w1R3FFCPSXChWsfSy3Mw5IvBGeEXX6l0x5AqZFea05TEeKfz0lHuTYLb9VXvox4Q9IedGbMqM14H3jD"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"
+              ></div>
+              <span class="relative z-10 font-bold text-sm"
+                >Đặc sản địa phương</span
+              >
+            </button>
+            <button
+              class="relative flex h-28 flex-col items-start justify-end gap-2 overflow-hidden rounded-xl border border-primary bg-primary/20 p-3 text-left text-white dark:border-primary dark:bg-primary/30"
+            >
+              <img
+                alt="Vegetarian food"
+                class="absolute inset-0 h-full w-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHBXnoM6Viw79vOb_yknbINDLXtCMVojL73ONFZSAMQtigqYjsu2FMy5xNz2zGD-EzJqoGZEEj_2r4RQUrey6CEs77gjXvhf6u9oNb2dIE8unXiFYLDTdbzBXMIkiLxtvrZhFfYbjO-4JM-zifhkKmLDa8C5SzqtN6CCK7Hvafrz9zeAwOhzy1EygENe3ipTNnPiN4bufIVsKfxcvv-UBFZIHcrhbP-azPQWBUCdg_jfLTh8RKIog5P5mdDaC041D7PwNsCzH8E0Ce"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"
+              ></div>
+              <span class="relative z-10 font-bold text-sm">Ẩm thực chay</span>
+            </button>
+          </div>
+        </div>
+        <div class="pt-8">
+          <h3
+            class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-4"
+          >
+            Bạn có muốn thử món ăn cụ thể nào không?
+          </h3>
+          <div class="relative">
+            <span
+              class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
+              >search</span
+            >
+            <input
+              class="w-full rounded-xl border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 py-3 pl-10 pr-4 text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500 focus:border-primary focus:ring-primary"
+              placeholder="Ví dụ: Phở, Bún chả..."
+              type="text"
+            />
+          </div>
+          <div class="flex flex-wrap gap-2 pt-4">
+            <button
+              class="flex items-center gap-1 rounded-full bg-primary/20 px-3 py-1.5 text-sm font-semibold text-primary dark:bg-primary/30"
+            >
+              <span>Phở</span>
+              <span class="material-symbols-outlined !text-base">close</span>
+            </button>
+            <button
+              class="flex items-center gap-1 rounded-full bg-primary/20 px-3 py-1.5 text-sm font-semibold text-primary dark:bg-primary/30"
+            >
+              <span>Bánh mì</span>
+              <span class="material-symbols-outlined !text-base">close</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="fixed bottom-0 left-0 right-0 bg-background-light/80 dark:bg-background-dark/80 p-4 backdrop-blur-sm"
+      >
+        <button
+          class="w-full rounded-xl bg-primary py-4 text-center text-base font-bold text-white"
+        >
+          Tiếp theo
+        </button>
+        <button
+          class="w-full pt-4 text-center text-sm font-semibold text-slate-500 dark:text-slate-400"
+        >
+          Bỏ qua
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

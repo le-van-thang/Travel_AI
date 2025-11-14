@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Tìm kiếm nâng cao</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "1.5rem",
+              xl: "2rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex h-auto min-h-screen w-full flex-col">
+      <!-- Top App Bar -->
+      <div
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10"
+      >
+        <div
+          class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-start"
+        >
+          <span class="material-symbols-outlined text-2xl">arrow_back</span>
+        </div>
+        <h1
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+        >
+          Tìm kiếm
+        </h1>
+        <div class="flex w-12 items-center justify-end">
+          <!-- Placeholder for potential action -->
+        </div>
+      </div>
+      <!-- Search Bar -->
+      <div class="px-4 py-3">
+        <label class="flex flex-col min-w-40 h-14 w-full">
+          <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+            <div
+              class="text-slate-500 dark:text-primary/70 flex border-none bg-slate-200 dark:bg-slate-800 items-center justify-center pl-4 rounded-l-lg border-r-0"
+            >
+              <span class="material-symbols-outlined text-2xl">search</span>
+            </div>
+            <input
+              class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-0 border-none bg-slate-200 dark:bg-slate-800 focus:border-none h-full placeholder:text-slate-500 dark:placeholder:text-slate-400 px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal"
+              placeholder="Bạn muốn đi đâu?"
+              value=""
+            />
+            <div
+              class="text-slate-500 dark:text-primary/70 flex border-none bg-slate-200 dark:bg-slate-800 items-center justify-center pr-4 rounded-r-lg border-l-0"
+            >
+              <span class="material-symbols-outlined text-2xl">mic</span>
+            </div>
+          </div>
+        </label>
+      </div>
+      <!-- Filter Chips -->
+      <div
+        class="flex gap-3 px-4 py-3 overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden"
+      >
+        <div
+          class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-primary/20 dark:bg-primary/30 pl-3 pr-4"
+        >
+          <div class="text-primary">
+            <span class="material-symbols-outlined text-xl">check</span>
+          </div>
+          <p class="text-primary text-sm font-medium leading-normal">
+            Khám phá
+          </p>
+        </div>
+        <div
+          class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-slate-200 dark:bg-slate-800 pl-3 pr-4"
+        >
+          <div class="text-slate-600 dark:text-slate-300">
+            <span class="material-symbols-outlined text-xl">beach_access</span>
+          </div>
+          <p
+            class="text-slate-800 dark:text-white text-sm font-medium leading-normal"
+          >
+            Nghỉ dưỡng
+          </p>
+        </div>
+        <div
+          class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-slate-200 dark:bg-slate-800 pl-3 pr-4"
+        >
+          <div class="text-slate-600 dark:text-slate-300">
+            <span class="material-symbols-outlined text-xl">hiking</span>
+          </div>
+          <p
+            class="text-slate-800 dark:text-white text-sm font-medium leading-normal"
+          >
+            Phiêu lưu
+          </p>
+        </div>
+        <div
+          class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-slate-200 dark:bg-slate-800 pl-3 pr-4"
+        >
+          <div class="text-slate-600 dark:text-slate-300">
+            <span class="material-symbols-outlined text-xl">pool</span>
+          </div>
+          <p
+            class="text-slate-800 dark:text-white text-sm font-medium leading-normal"
+          >
+            Có hồ bơi
+          </p>
+        </div>
+        <div
+          class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-slate-200 dark:bg-slate-800 pl-3 pr-4"
+        >
+          <div class="text-slate-600 dark:text-slate-300">
+            <span class="material-symbols-outlined text-xl"
+              >family_restroom</span
+            >
+          </div>
+          <p
+            class="text-slate-800 dark:text-white text-sm font-medium leading-normal"
+          >
+            Gia đình
+          </p>
+        </div>
+        <div
+          class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-slate-200 dark:bg-slate-800 px-4"
+        >
+          <p
+            class="text-slate-800 dark:text-white text-sm font-medium leading-normal"
+          >
+            $$
+          </p>
+        </div>
+      </div>
+      <!-- Section Header -->
+      <div class="flex items-center justify-between px-4 pb-2 pt-6">
+        <h2
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]"
+        >
+          Đang xu hướng
+        </h2>
+        <a class="text-primary text-sm font-bold" href="#">Xem tất cả</a>
+      </div>
+      <!-- Carousel -->
+      <div
+        class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden pb-4"
+      >
+        <div class="flex w-full items-stretch pl-4 pr-1 gap-4">
+          <div
+            class="flex h-full flex-1 flex-col gap-3 rounded-lg min-w-[200px] max-w-[200px]"
+          >
+            <div
+              class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+              data-alt="A cozy, modern homestay nestled in the hills of Da Lat, with large windows overlooking a pine forest."
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCC7c4gAVTqbMtXFtsMz8o0KI_EwwQrM_-HOWPo3PsWRJh8tzTzjvVptBzeYynAXCRU1W4mqTSkOf5k8bgtHz0Cua4VvfOuO1ZSrxMvQYPwgDbVrc6uku6PR8-G7v-B9riqc5uwkfXzDGunHxN8vPwFJPDanNXyoD7iLdbq8D6BvpD36PYeoUcsgprglK3a3CAqHN0BdxbYcbkSf2qPCSzVx25nN6VGu3E8tMcsLb-zzCl-GERnAUi6s5hvJfQp8pTvfFqQAEU0KNUc');
+              "
+            ></div>
+            <div>
+              <p
+                class="text-slate-800 dark:text-white text-base font-medium leading-normal truncate"
+              >
+                Top 5 homestay tại Đà Lạt
+              </p>
+              <p
+                class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+              >
+                Gợi ý
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex h-full flex-1 flex-col gap-3 rounded-lg min-w-[200px] max-w-[200px]"
+          >
+            <div
+              class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+              data-alt="Colorful fireworks exploding over the Han River in Da Nang at night, with the Dragon Bridge in the background."
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDzWHtkv-O2XMGCM_vUAzSJ65jIU07stKpgv87zfVZ6Xf0WJ7aPqNB83IhfFojNQDcTJj5Hxprboby8pFTVhwlZgp4tiiJg3srR1WU6jmXD4dBQHEHx2zB0WxD31M6F2XGfyU5yBLeuYxQkQEzulLeJ8cn0O_SPx6ggO6CSdCDCUx91bzb4bpjuslQqXEhWoumBqlWu9gqc6Gik9e0glC--mCGbmZw1wVnpliMNxZd-GcbgRI2W8czvehg5a9NhsVeVegslssQWMlrG');
+              "
+            ></div>
+            <div>
+              <p
+                class="text-slate-800 dark:text-white text-base font-medium leading-normal truncate"
+              >
+                Lễ hội pháo hoa Đà Nẵng
+              </p>
+              <p
+                class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+              >
+                Sự kiện
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex h-full flex-1 flex-col gap-3 rounded-lg min-w-[200px] max-w-[200px] pr-3"
+          >
+            <div
+              class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+              data-alt="A vast field of white plum blossoms in Moc Chau, with green hills in the distance under a clear blue sky."
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBqHwp7bctI2kM3NtgtDwQKE4_CkRvFrfdp2EP5WTz-3Jx1RwVjH8bl_zAgP_GKLh4IWDZAEr9O0aZdO6tDg83ZKvMR59s-tDKmq0Z-RyLuM7L8jDXsEcgcDP7qEmKugBKjXdRh5cawrtq9qnu9g-XPIJ2o9qwYuXsCxPobemUM-yEuiGBCD6f9heLlyThigAYbQ8LmflT1HJjiwNp1gMXaU8WakdkLBwE6ldbND_CCQB6zgTEDORVw3u13DLCYITEFL81wcvBghXaq');
+              "
+            ></div>
+            <div>
+              <p
+                class="text-slate-800 dark:text-white text-base font-medium leading-normal truncate"
+              >
+                Du lịch Mộc Châu mùa hoa mận
+              </p>
+              <p
+                class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal"
+              >
+                Gợi ý
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Popular Locations Section -->
+      <div class="flex items-center justify-between px-4 pb-3 pt-4">
+        <h2
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]"
+        >
+          Địa điểm phổ biến
+        </h2>
+      </div>
+      <div class="flex flex-col gap-3 px-4 pb-6">
+        <div
+          class="flex w-full items-center gap-4 rounded-lg bg-slate-200/50 dark:bg-slate-800/50 p-3"
+        >
+          <div
+            class="h-14 w-14 shrink-0 rounded-lg bg-cover bg-center"
+            data-alt="Aerial view of the stunning limestone karsts and emerald waters of Ha Long Bay."
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCJYPuD2RJ8TwCmS0m4SLKlQDVakR6Bjmt2kDlKFR9BGlGtp-wrZ-W_Wa1isyKrnoT4HB3aDJmYeGE0u4t4W2Acz-lwhy1Ylgjc4FnO_9ILeRNSKNTHIAd2fcOIuDL7oR6XE2mZ-RrZ41rlruApB07nwPNIeyb8NXBycQDsJLHZiQ3SwcMbJNt7PTScGsDKZLh3nXhVct_tL64BKYd0qTh1UckdjdzDtfNeQnJABtwmOowZmJOOYw-nuVej5Hvj4LvudKeCyBsydaLZ');
+            "
+          ></div>
+          <div class="flex-1">
+            <p class="text-slate-900 dark:text-white font-semibold">
+              Vịnh Hạ Long
+            </p>
+            <p class="text-slate-500 dark:text-slate-400 text-sm">
+              Quảng Ninh, Việt Nam
+            </p>
+          </div>
+          <span
+            class="material-symbols-outlined text-slate-500 dark:text-slate-400"
+            >chevron_right</span
+          >
+        </div>
+        <div
+          class="flex w-full items-center gap-4 rounded-lg bg-slate-200/50 dark:bg-slate-800/50 p-3"
+        >
+          <div
+            class="h-14 w-14 shrink-0 rounded-lg bg-cover bg-center"
+            data-alt="A serene view of Hoan Kiem Lake in Hanoi with the iconic red Huc Bridge leading to Ngoc Son Temple."
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDYoOh663hSYHoxfvaXpM9ny3PlDaBEJMq5DkreOTCFHL83S2b9QCES_jXWeq7amjwyGZwY4i60ry-u7esOk4qXrySebZJvis0MzC7ATjD47njM23B0AsKc7Xv-AU1XaaFINTbcEdmtwNfEEdd9v3PHyaEjHF8POB8XeCz0oRf1yvm9E6yg7xwzfxIvh70_XaNzzZVkcuHRigXpXz7TRuREf8KerINUkPYCApTfgsAl0uKvAnp2Y3XfRbwm5yUeg6TdV9VulXDEi_eI');
+            "
+          ></div>
+          <div class="flex-1">
+            <p class="text-slate-900 dark:text-white font-semibold">Hà Nội</p>
+            <p class="text-slate-500 dark:text-slate-400 text-sm">
+              Thủ đô Việt Nam
+            </p>
+          </div>
+          <span
+            class="material-symbols-outlined text-slate-500 dark:text-slate-400"
+            >chevron_right</span
+          >
+        </div>
+        <div
+          class="flex w-full items-center gap-4 rounded-lg bg-slate-200/50 dark:bg-slate-800/50 p-3"
+        >
+          <div
+            class="h-14 w-14 shrink-0 rounded-lg bg-cover bg-center"
+            data-alt="Ancient yellow-walled houses with lanterns lining a peaceful street in Hoi An's old town."
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDPRLMQjumdxmcqfd1wXt9Mty7RqgsdnDCEGPIXJynFLnsYzQQOitnB6m5w07n9omXHDPqUcDvQdhJZ0-m9OOZpEYCNShSipjpqYRvGtO7uWCsBr3o2mY8Ajd9ZnL-xxHLO3V14OVPwkj26XJSdvgbvCq96v4tRGE3MNkFTh1njgV8TaVCmOct5GGiLLvcFV4SYVQUnXaZsWsXknTefaNnYcj2y1AFxqenaDJQdN9ENcEJDx4Py9nCXSAhnvF56Z5fxuxQnIEz824A4');
+            "
+          ></div>
+          <div class="flex-1">
+            <p class="text-slate-900 dark:text-white font-semibold">Hội An</p>
+            <p class="text-slate-500 dark:text-slate-400 text-sm">
+              Quảng Nam, Việt Nam
+            </p>
+          </div>
+          <span
+            class="material-symbols-outlined text-slate-500 dark:text-slate-400"
+            >chevron_right</span
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

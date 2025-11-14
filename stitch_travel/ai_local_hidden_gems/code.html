@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Khám Phá Viên Ngọc Ẩn</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ee8c2b",
+              "background-light": "#f8f7f6",
+              "background-dark": "#221910",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "1rem",
+              xl: "1.5rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="font-display bg-background-light dark:bg-background-dark">
+    <div class="relative min-h-screen w-full flex-col">
+      <!-- Top App Bar -->
+      <div
+        class="sticky top-0 z-10 flex flex-col gap-2 bg-background-light dark:bg-background-dark p-4 pb-2"
+      >
+        <div class="flex h-12 items-center justify-between">
+          <div
+            class="flex size-12 shrink-0 items-center justify-start text-zinc-900 dark:text-white"
+          >
+            <span class="material-symbols-outlined text-3xl">arrow_back</span>
+          </div>
+          <div class="flex w-12 items-center justify-end">
+            <button
+              class="flex h-12 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-xl bg-transparent text-zinc-900 dark:text-white"
+            >
+              <span class="material-symbols-outlined text-3xl">search</span>
+            </button>
+          </div>
+        </div>
+        <p
+          class="font-display text-3xl font-bold leading-tight tracking-tight text-zinc-900 dark:text-white"
+        >
+          Khám Phá Viên Ngọc Ẩn
+        </p>
+      </div>
+      <!-- Chips for Filtering -->
+      <div
+        class="flex gap-3 overflow-x-auto p-4 pt-2 [-ms-overflow-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden"
+      >
+        <button
+          class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-4 pr-4"
+        >
+          <p class="text-sm font-medium leading-normal text-background-dark">
+            Tất cả
+          </p>
+        </button>
+        <button
+          class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-white/10 pl-4 pr-4"
+        >
+          <span
+            class="material-symbols-outlined text-zinc-700 dark:text-white/80"
+            >restaurant</span
+          >
+          <p
+            class="text-sm font-medium leading-normal text-zinc-700 dark:text-white/80"
+          >
+            Ẩm thực
+          </p>
+        </button>
+        <button
+          class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-white/10 pl-4 pr-4"
+        >
+          <span
+            class="material-symbols-outlined text-zinc-700 dark:text-white/80"
+            >museum</span
+          >
+          <p
+            class="text-sm font-medium leading-normal text-zinc-700 dark:text-white/80"
+          >
+            Văn hóa
+          </p>
+        </button>
+        <button
+          class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-white/10 pl-4 pr-4"
+        >
+          <span
+            class="material-symbols-outlined text-zinc-700 dark:text-white/80"
+            >celebration</span
+          >
+          <p
+            class="text-sm font-medium leading-normal text-zinc-700 dark:text-white/80"
+          >
+            Sự kiện
+          </p>
+        </button>
+        <button
+          class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-white/10 pl-4 pr-4"
+        >
+          <span
+            class="material-symbols-outlined text-zinc-700 dark:text-white/80"
+            >park</span
+          >
+          <p
+            class="text-sm font-medium leading-normal text-zinc-700 dark:text-white/80"
+          >
+            Thiên nhiên
+          </p>
+        </button>
+        <button
+          class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-white/10 pl-4 pr-4"
+        >
+          <span
+            class="material-symbols-outlined text-zinc-700 dark:text-white/80"
+            >shopping_bag</span
+          >
+          <p
+            class="text-sm font-medium leading-normal text-zinc-700 dark:text-white/80"
+          >
+            Mua sắm
+          </p>
+        </button>
+      </div>
+      <!-- AI Welcome Text -->
+      <p
+        class="px-4 pb-2 pt-2 text-base font-normal leading-normal text-zinc-600 dark:text-zinc-400"
+      >
+        Chào Alex, dựa trên sở thích của bạn, đây là những trải nghiệm độc đáo
+        gần đây!
+      </p>
+      <!-- Cards Section -->
+      <div class="flex flex-col gap-4 p-4 pt-2 pb-28">
+        <!-- Card 1 -->
+        <div
+          class="flex flex-col items-stretch justify-start overflow-hidden rounded-xl bg-white dark:bg-[#332619] shadow-sm"
+        >
+          <div class="relative w-full">
+            <div
+              class="aspect-video w-full bg-cover bg-center bg-no-repeat"
+              data-alt="A cozy, well-lit cafe with wooden furniture and people enjoying coffee."
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAXeFHtghdA5mhF18nHt4PpShTx8OpTEP2onK_CnPr9R_5qPl8Hpi0VPbXkBjcWIVtgU9KKWniZ8KMbyB4P_ky6qT3A17SJ_1SPVOgJaeFF6li8tkDt36S1JMn0Y1qb-KN9Z_3ErscE6J7p13WzT3xT5E-mRW0STbgUHt5AZ3Z4bLQXbU4_aZX1n5Y4HNjBRNpyZdtsMGAW2hdgdrd9cvj2mvj1H_mb1DUzmY7QTH4FCnTGwg0qw8PTNbzCR2pFgBXdFlRDtBLZdgL_');
+              "
+            ></div>
+            <div
+              class="absolute right-3 top-3 flex items-center justify-center rounded-full bg-black/40 p-2 backdrop-blur-sm"
+            >
+              <span class="material-symbols-outlined text-2xl text-white"
+                >bookmark_border</span
+              >
+            </div>
+          </div>
+          <div
+            class="flex w-full grow flex-col items-stretch justify-center gap-1 p-4"
+          >
+            <p class="text-sm font-normal leading-normal text-primary">
+              Được AI gợi ý
+            </p>
+            <p
+              class="text-lg font-bold leading-tight tracking-tight text-zinc-900 dark:text-white"
+            >
+              Phê La - Cơ sở Phan Chu Trinh
+            </p>
+            <p
+              class="text-base font-normal leading-normal text-zinc-600 dark:text-zinc-400"
+            >
+              Trải nghiệm trà Ô-long đặc sản trong không gian đậm chất Đà Lạt.
+            </p>
+            <div class="flex items-center justify-between pt-2">
+              <p
+                class="text-sm font-normal leading-normal text-zinc-500 dark:text-zinc-500"
+              >
+                Quận Hoàn Kiếm • Cách bạn 2km
+              </p>
+              <div class="flex items-center gap-2">
+                <span
+                  class="material-symbols-outlined text-xl text-zinc-500 dark:text-zinc-400"
+                  >share</span
+                >
+                <span
+                  class="material-symbols-outlined text-xl text-zinc-500 dark:text-zinc-400"
+                  >map</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div
+          class="flex flex-col items-stretch justify-start overflow-hidden rounded-xl bg-white dark:bg-[#332619] shadow-sm"
+        >
+          <div class="relative w-full">
+            <div
+              class="aspect-video w-full bg-cover bg-center bg-no-repeat"
+              data-alt="Interior of a museum with traditional Vietnamese dresses on display in glass cases."
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBzqb6e8h37HhoZjPWBkSY8Am5hdx4wRHqBxD-g07bCzwqZti-dxXJq0rshKVKAiGAHxH-ZWekN1Suy8HGQK0bQi8ejhBMzYF6LCy8xSwl12VGUC7BaAmBVYeP75vwYDHPoukSZSfEfI5jzZtACov7BMVcC7YBm4yGqdLafqbduNjGSvPDhHnTwpej_lUDQpYgKlkLHph0M3TNkgwk1eoNSnUJpSIZbzOqiomtDV5kRfCl2rO36Ma-cfQQ__HSBJG1R0RgxJ-rL5Tua');
+              "
+            ></div>
+            <div
+              class="absolute right-3 top-3 flex items-center justify-center rounded-full bg-black/40 p-2 backdrop-blur-sm"
+            >
+              <span
+                class="material-symbols-outlined text-2xl text-white"
+                style="font-variation-settings: 'FILL' 1"
+                >bookmark</span
+              >
+            </div>
+          </div>
+          <div
+            class="flex w-full grow flex-col items-stretch justify-center gap-1 p-4"
+          >
+            <p class="text-sm font-normal leading-normal text-primary">
+              Văn hóa địa phương
+            </p>
+            <p
+              class="text-lg font-bold leading-tight tracking-tight text-zinc-900 dark:text-white"
+            >
+              Bảo tàng Phụ nữ Việt Nam
+            </p>
+            <p
+              class="text-base font-normal leading-normal text-zinc-600 dark:text-zinc-400"
+            >
+              Khám phá di sản và câu chuyện của phụ nữ Việt Nam qua các thời kỳ.
+            </p>
+            <div class="flex items-center justify-between pt-2">
+              <p
+                class="text-sm font-normal leading-normal text-zinc-500 dark:text-zinc-500"
+              >
+                Quận Hoàn Kiếm • Cách bạn 3km
+              </p>
+              <div class="flex items-center gap-2">
+                <span
+                  class="material-symbols-outlined text-xl text-zinc-500 dark:text-zinc-400"
+                  >share</span
+                >
+                <span
+                  class="material-symbols-outlined text-xl text-zinc-500 dark:text-zinc-400"
+                  >map</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div
+          class="flex flex-col items-stretch justify-start overflow-hidden rounded-xl bg-white dark:bg-[#332619] shadow-sm"
+        >
+          <div class="relative w-full">
+            <div
+              class="aspect-video w-full bg-cover bg-center bg-no-repeat"
+              data-alt="A hidden garden restaurant with lush greenery and lanterns hanging overhead."
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuABnm136LacoKP85shsPYHE0lFGewXaFuueRymWtkNeXRhqWWSXp32YM8BWXJs_UwjkzPSA8pkHchBswaQQy6u2n2jyKG5a0RjrdBFAuENxg19NSAAexeuEc4THypUDxIoHLBUrLXUZT1L-w9boL1TpA98Yfy2kUKCqTOAe2BwyVNsB5Ro-lsn8OVImm5gqhm9P93hKXMnhLe-q8-y_EiEtXloquwF5wpRP6xs-Az6sztFjfT6zrToVp_P3crapOrfKt8SGTY-8oqfe');
+              "
+            ></div>
+            <div
+              class="absolute right-3 top-3 flex items-center justify-center rounded-full bg-black/40 p-2 backdrop-blur-sm"
+            >
+              <span class="material-symbols-outlined text-2xl text-white"
+                >bookmark_border</span
+              >
+            </div>
+          </div>
+          <div
+            class="flex w-full grow flex-col items-stretch justify-center gap-1 p-4"
+          >
+            <p class="text-sm font-normal leading-normal text-primary">
+              Ẩm thực địa phương
+            </p>
+            <p
+              class="text-lg font-bold leading-tight tracking-tight text-zinc-900 dark:text-white"
+            >
+              Nhà hàng Vườn Ẩm Thực
+            </p>
+            <p
+              class="text-base font-normal leading-normal text-zinc-600 dark:text-zinc-400"
+            >
+              Thưởng thức các món ăn truyền thống trong một khu vườn bí mật giữa
+              lòng thành phố.
+            </p>
+            <div class="flex items-center justify-between pt-2">
+              <p
+                class="text-sm font-normal leading-normal text-zinc-500 dark:text-zinc-500"
+              >
+                Quận Ba Đình • Cách bạn 4.5km
+              </p>
+              <div class="flex items-center gap-2">
+                <span
+                  class="material-symbols-outlined text-xl text-zinc-500 dark:text-zinc-400"
+                  >share</span
+                >
+                <span
+                  class="material-symbols-outlined text-xl text-zinc-500 dark:text-zinc-400"
+                  >map</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Floating Action Button for Map -->
+      <div class="fixed bottom-24 right-4 z-10">
+        <button
+          class="flex h-16 w-16 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-background-dark shadow-lg"
+        >
+          <span class="material-symbols-outlined text-3xl">map</span>
+        </button>
+      </div>
+      <!-- Main Navigation Bar -->
+      <div
+        class="fixed bottom-0 z-10 w-full border-t border-zinc-200/50 bg-background-light/80 backdrop-blur-lg dark:border-white/10 dark:bg-background-dark/80"
+      >
+        <div
+          class="mx-auto flex h-20 max-w-md items-center justify-around px-4"
+        >
+          <div class="flex flex-col items-center gap-1 text-primary">
+            <span
+              class="material-symbols-outlined text-3xl"
+              style="font-variation-settings: 'FILL' 1"
+              >explore</span
+            >
+            <p class="text-xs font-bold">Khám phá</p>
+          </div>
+          <div
+            class="flex flex-col items-center gap-1 text-zinc-500 dark:text-zinc-400"
+          >
+            <span class="material-symbols-outlined text-3xl"
+              >calendar_month</span
+            >
+            <p class="text-xs">Lịch trình</p>
+          </div>
+          <div
+            class="flex flex-col items-center gap-1 text-zinc-500 dark:text-zinc-400"
+          >
+            <span class="material-symbols-outlined text-3xl">person</span>
+            <p class="text-xs">Hồ sơ</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

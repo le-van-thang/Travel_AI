@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Thiết lập sở thích</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden"
+    >
+      <!-- Top App Bar -->
+      <div
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10"
+      >
+        <div
+          class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-center"
+        >
+          <span class="material-symbols-outlined text-2xl">arrow_back</span>
+        </div>
+        <h2
+          class="text-slate-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+        >
+          Sở thích của bạn
+        </h2>
+        <div class="flex size-12 shrink-0 items-center"></div>
+      </div>
+      <!-- Page Indicators -->
+      <div class="flex w-full flex-row items-center justify-center gap-3 py-3">
+        <div class="h-2 w-8 rounded-full bg-primary"></div>
+        <div class="h-2 w-2 rounded-full bg-primary/30"></div>
+        <div class="h-2 w-2 rounded-full bg-primary/30"></div>
+      </div>
+      <div class="flex-grow px-4 pb-28">
+        <!-- Headline and Body Text -->
+        <h1
+          class="text-slate-900 dark:text-white tracking-tight text-[32px] font-bold leading-tight text-left pb-3 pt-4"
+        >
+          Thiết lập sở thích của bạn
+        </h1>
+        <p
+          class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal pb-3 pt-1"
+        >
+          Giúp chúng tôi gợi ý những chuyến đi hoàn hảo dành riêng cho bạn.
+        </p>
+        <!-- Section 1: Travel Type -->
+        <div class="pt-6">
+          <h3
+            class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-4"
+          >
+            Loại hình du lịch ưa thích?
+          </h3>
+          <div class="grid grid-cols-2 gap-4">
+            <button
+              class="flex flex-col items-center justify-center gap-2 rounded-xl border border-primary bg-primary/20 p-4 text-center text-primary dark:border-primary dark:bg-primary/30 dark:text-primary"
+            >
+              <span class="material-symbols-outlined text-3xl"
+                >beach_access</span
+              >
+              <span class="font-semibold text-sm">Nghỉ dưỡng</span>
+            </button>
+            <button
+              class="flex flex-col items-center justify-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-4 text-center text-slate-700 dark:text-slate-300"
+            >
+              <span class="material-symbols-outlined text-3xl">explore</span>
+              <span class="font-semibold text-sm">Khám phá</span>
+            </button>
+            <button
+              class="flex flex-col items-center justify-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-4 text-center text-slate-700 dark:text-slate-300"
+            >
+              <span class="material-symbols-outlined text-3xl">hiking</span>
+              <span class="font-semibold text-sm">Phiêu lưu</span>
+            </button>
+            <button
+              class="flex flex-col items-center justify-center gap-2 rounded-xl border border-primary bg-primary/20 p-4 text-center text-primary dark:border-primary dark:bg-primary/30 dark:text-primary"
+            >
+              <span class="material-symbols-outlined text-3xl">museum</span>
+              <span class="font-semibold text-sm">Văn hóa</span>
+            </button>
+            <button
+              class="flex flex-col items-center justify-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-4 text-center text-slate-700 dark:text-slate-300"
+            >
+              <span class="material-symbols-outlined text-3xl">restaurant</span>
+              <span class="font-semibold text-sm">Ẩm thực</span>
+            </button>
+          </div>
+        </div>
+        <!-- Section 2: Budget -->
+        <div class="pt-8">
+          <h3
+            class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-4"
+          >
+            Ngân sách của bạn?
+          </h3>
+          <div
+            class="grid grid-cols-3 gap-3 rounded-xl bg-slate-100 dark:bg-slate-800 p-1"
+          >
+            <button
+              class="rounded-lg py-2 px-4 text-center text-sm font-semibold text-slate-600 dark:text-slate-400"
+            >
+              Thấp
+            </button>
+            <button
+              class="rounded-lg bg-white dark:bg-slate-900 py-2 px-4 text-center text-sm font-semibold text-primary shadow-sm"
+            >
+              Trung bình
+            </button>
+            <button
+              class="rounded-lg py-2 px-4 text-center text-sm font-semibold text-slate-600 dark:text-slate-400"
+            >
+              Cao
+            </button>
+          </div>
+        </div>
+        <!-- Section 3: Travel Companions -->
+        <div class="pt-8">
+          <h3
+            class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-4"
+          >
+            Bạn thường đi du lịch cùng ai?
+          </h3>
+          <div class="grid grid-cols-2 gap-4">
+            <button
+              class="flex flex-col items-center justify-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-4 text-center text-slate-700 dark:text-slate-300"
+            >
+              <span class="material-symbols-outlined text-3xl">person</span>
+              <span class="font-semibold text-sm">Một mình</span>
+            </button>
+            <button
+              class="flex flex-col items-center justify-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-4 text-center text-slate-700 dark:text-slate-300"
+            >
+              <span class="material-symbols-outlined text-3xl">favorite</span>
+              <span class="font-semibold text-sm">Cặp đôi</span>
+            </button>
+            <button
+              class="flex flex-col items-center justify-center gap-2 rounded-xl border border-primary bg-primary/20 p-4 text-center text-primary dark:border-primary dark:bg-primary/30 dark:text-primary"
+            >
+              <span class="material-symbols-outlined text-3xl"
+                >family_restroom</span
+              >
+              <span class="font-semibold text-sm">Gia đình</span>
+            </button>
+            <button
+              class="flex flex-col items-center justify-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-4 text-center text-slate-700 dark:text-slate-300"
+            >
+              <span class="material-symbols-outlined text-3xl">group</span>
+              <span class="font-semibold text-sm">Bạn bè</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Floating Action Button -->
+      <div
+        class="fixed bottom-0 left-0 right-0 bg-background-light/80 dark:bg-background-dark/80 p-4 backdrop-blur-sm"
+      >
+        <button
+          class="w-full rounded-xl bg-primary py-4 text-center text-base font-bold text-white"
+        >
+          Hoàn tất
+        </button>
+        <button
+          class="w-full pt-4 text-center text-sm font-semibold text-slate-500 dark:text-slate-400"
+        >
+          Bỏ qua
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

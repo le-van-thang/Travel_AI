@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tìm kiếm nâng cao</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              "display": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<button class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Tìm kiếm nâng cao</h1>
+<div class="flex size-12 shrink-0 items-center"></div>
+</header>
+<!-- Search Bar -->
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-slate-500 dark:text-primary flex border-none bg-slate-200 dark:bg-[#233f48] items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-0 border-none bg-slate-200 dark:bg-[#233f48] focus:border-none h-full placeholder:text-slate-500 dark:placeholder:text-[#92bbc9] px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Bạn muốn đi đâu?" value=""/>
+</div>
+</label>
+</div>
+<!-- Filter Grid -->
+<div class="grid grid-cols-[repeat(auto-fit,minmax(150px,1fr))] gap-4 p-4">
+<div class="flex flex-1 gap-3 rounded-xl border border-transparent bg-slate-200 dark:bg-[#192d33] dark:border-primary/30 p-4 flex-col cursor-pointer ring-2 ring-primary">
+<div class="text-primary">
+<span class="material-symbols-outlined">wallet</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-slate-900 dark:text-white text-base font-bold leading-tight">Ngân sách</h2>
+<p class="text-primary text-sm font-medium leading-normal">Đã chọn</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-xl border border-slate-300 dark:border-[#325a67] bg-slate-200 dark:bg-[#192d33] p-4 flex-col cursor-pointer">
+<div class="text-slate-600 dark:text-white">
+<span class="material-symbols-outlined">thermostat</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-slate-900 dark:text-white text-base font-bold leading-tight">Thời tiết</h2>
+<p class="text-slate-500 dark:text-[#92bbc9] text-sm font-normal leading-normal">Bất kỳ</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-xl border border-slate-300 dark:border-[#325a67] bg-slate-200 dark:bg-[#192d33] p-4 flex-col cursor-pointer">
+<div class="text-slate-600 dark:text-white">
+<span class="material-symbols-outlined">category</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-slate-900 dark:text-white text-base font-bold leading-tight">Loại hình</h2>
+<p class="text-slate-500 dark:text-[#92bbc9] text-sm font-normal leading-normal">Bất kỳ</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-xl border border-transparent bg-slate-200 dark:bg-[#192d33] dark:border-primary/30 p-4 flex-col cursor-pointer ring-2 ring-primary">
+<div class="text-primary">
+<span class="material-symbols-outlined">calendar_month</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-slate-900 dark:text-white text-base font-bold leading-tight">Thời gian</h2>
+<p class="text-primary text-sm font-medium leading-normal">Đã chọn</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-xl border border-slate-300 dark:border-[#325a67] bg-slate-200 dark:bg-[#192d33] p-4 flex-col cursor-pointer">
+<div class="text-slate-600 dark:text-white">
+<span class="material-symbols-outlined">hiking</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-slate-900 dark:text-white text-base font-bold leading-tight">Hoạt động</h2>
+<p class="text-slate-500 dark:text-[#92bbc9] text-sm font-normal leading-normal">Bất kỳ</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-xl border border-slate-300 dark:border-[#325a67] bg-slate-200 dark:bg-[#192d33] p-4 flex-col cursor-pointer">
+<div class="text-slate-600 dark:text-white">
+<span class="material-symbols-outlined">group</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-slate-900 dark:text-white text-base font-bold leading-tight">Đi cùng ai</h2>
+<p class="text-slate-500 dark:text-[#92bbc9] text-sm font-normal leading-normal">Bất kỳ</p>
+</div>
+</div>
+</div>
+<!-- Sort Section Header -->
+<header class="flex items-center justify-between px-4 pb-2 pt-4">
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Sắp xếp theo</h2>
+<button class="text-primary text-sm font-medium">Đặt lại</button>
+</header>
+<!-- Sort Chips -->
+<div class="flex gap-3 px-4 py-3 flex-wrap">
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-4 pr-4 cursor-pointer">
+<p class="text-white text-sm font-medium leading-normal">Gợi ý AI</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-200 dark:bg-[#233f48] pl-4 pr-4 cursor-pointer">
+<p class="text-slate-800 dark:text-white text-sm font-medium leading-normal">Đánh giá</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-200 dark:bg-[#233f48] pl-4 pr-4 cursor-pointer">
+<p class="text-slate-800 dark:text-white text-sm font-medium leading-normal">Độ bản địa</p>
+</div>
+</div>
+<!-- Spacer to push CTA to bottom -->
+<div class="flex-grow"></div>
+<!-- Call-to-Action Button -->
+<div class="sticky bottom-0 bg-background-light dark:bg-background-dark p-4 pt-2 w-full">
+<button class="w-full h-14 bg-primary text-white font-bold rounded-xl text-base flex items-center justify-center">Xem 129+ kết quả</button>
+</div>
+</div>
+</body></html>

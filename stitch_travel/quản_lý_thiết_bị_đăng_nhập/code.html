@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Quản lý Thiết bị</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "Noto Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex min-h-screen w-full flex-col">
+      <!-- Top App Bar -->
+      <header
+        class="sticky top-0 z-10 flex items-center justify-between gap-4 bg-background-light/80 px-4 py-3 backdrop-blur-sm dark:bg-background-dark/80"
+      >
+        <button
+          class="flex size-10 shrink-0 items-center justify-center text-slate-700 dark:text-slate-300"
+        >
+          <span class="material-symbols-outlined text-2xl">arrow_back</span>
+        </button>
+        <h1
+          class="flex-1 text-center text-lg font-bold text-slate-900 dark:text-white"
+        >
+          Quản lý Thiết bị
+        </h1>
+        <div class="size-10 shrink-0"></div>
+      </header>
+      <main class="flex flex-1 flex-col gap-6 px-4 pb-8 pt-4">
+        <!-- Current Device Section -->
+        <section>
+          <h2
+            class="px-1 pb-2 text-base font-bold text-slate-800 dark:text-slate-200"
+          >
+            Thiết bị này
+          </h2>
+          <div
+            class="flex items-center gap-4 rounded-xl bg-white p-4 dark:bg-slate-800/50"
+          >
+            <div
+              class="flex size-12 shrink-0 items-center justify-center rounded-full bg-primary/20 text-primary"
+            >
+              <span class="material-symbols-outlined text-3xl"
+                >phone_iphone</span
+              >
+            </div>
+            <div class="flex flex-1 flex-col justify-center">
+              <p class="text-base font-medium text-slate-900 dark:text-white">
+                iPhone 15 Pro Max
+              </p>
+              <p class="text-sm font-normal text-slate-500 dark:text-slate-400">
+                TP. Hồ Chí Minh, Việt Nam
+              </p>
+            </div>
+            <div class="shrink-0">
+              <p
+                class="rounded-full bg-green-500/20 px-3 py-1 text-xs font-medium text-green-500 dark:text-green-400"
+              >
+                Đang hoạt động
+              </p>
+            </div>
+          </div>
+        </section>
+        <!-- Other Logged-in Devices Section -->
+        <section>
+          <h2
+            class="px-1 pb-2 text-base font-bold text-slate-800 dark:text-slate-200"
+          >
+            Các thiết bị đã đăng nhập khác
+          </h2>
+          <div class="flex flex-col gap-2">
+            <!-- Device Item 1 -->
+            <div
+              class="flex items-center gap-4 rounded-xl bg-white p-4 dark:bg-slate-800/50"
+            >
+              <div
+                class="flex size-12 shrink-0 items-center justify-center rounded-full bg-slate-200 text-slate-600 dark:bg-slate-700 dark:text-slate-300"
+              >
+                <span class="material-symbols-outlined text-3xl"
+                  >laptop_windows</span
+                >
+              </div>
+              <div class="flex flex-1 flex-col justify-center">
+                <p class="text-base font-medium text-slate-900 dark:text-white">
+                  Chrome trên Windows
+                </p>
+                <p
+                  class="text-sm font-normal text-slate-500 dark:text-slate-400"
+                >
+                  Hà Nội, Việt Nam
+                </p>
+                <p
+                  class="text-xs font-normal text-slate-400 dark:text-slate-500"
+                >
+                  Hoạt động 5 phút trước
+                </p>
+              </div>
+              <button
+                class="flex size-10 shrink-0 items-center justify-center rounded-full text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-700"
+              >
+                <span class="material-symbols-outlined text-2xl"
+                  >more_vert</span
+                >
+              </button>
+            </div>
+            <!-- Device Item 2 -->
+            <div
+              class="flex items-center gap-4 rounded-xl bg-white p-4 dark:bg-slate-800/50"
+            >
+              <div
+                class="flex size-12 shrink-0 items-center justify-center rounded-full bg-slate-200 text-slate-600 dark:bg-slate-700 dark:text-slate-300"
+              >
+                <span class="material-symbols-outlined text-3xl"
+                  >tablet_mac</span
+                >
+              </div>
+              <div class="flex flex-1 flex-col justify-center">
+                <p class="text-base font-medium text-slate-900 dark:text-white">
+                  iPad Pro
+                </p>
+                <p
+                  class="text-sm font-normal text-slate-500 dark:text-slate-400"
+                >
+                  Đà Nẵng, Việt Nam
+                </p>
+                <p
+                  class="text-xs font-normal text-slate-400 dark:text-slate-500"
+                >
+                  Hoạt động 2 giờ trước
+                </p>
+              </div>
+              <button
+                class="flex size-10 shrink-0 items-center justify-center rounded-full text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-700"
+              >
+                <span class="material-symbols-outlined text-2xl"
+                  >more_vert</span
+                >
+              </button>
+            </div>
+            <!-- Device Item 3 -->
+            <div
+              class="flex items-center gap-4 rounded-xl bg-white p-4 dark:bg-slate-800/50"
+            >
+              <div
+                class="flex size-12 shrink-0 items-center justify-center rounded-full bg-slate-200 text-slate-600 dark:bg-slate-700 dark:text-slate-300"
+              >
+                <span class="material-symbols-outlined text-3xl"
+                  >desktop_mac</span
+                >
+              </div>
+              <div class="flex flex-1 flex-col justify-center">
+                <p class="text-base font-medium text-slate-900 dark:text-white">
+                  Safari trên macOS
+                </p>
+                <p
+                  class="text-sm font-normal text-slate-500 dark:text-slate-400"
+                >
+                  San Francisco, Hoa Kỳ
+                </p>
+                <p
+                  class="text-xs font-normal text-slate-400 dark:text-slate-500"
+                >
+                  Hoạt động 1 ngày trước
+                </p>
+              </div>
+              <button
+                class="flex size-10 shrink-0 items-center justify-center rounded-full text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-700"
+              >
+                <span class="material-symbols-outlined text-2xl"
+                  >more_vert</span
+                >
+              </button>
+            </div>
+          </div>
+        </section>
+        <div class="flex-grow"></div>
+        <!-- Bulk Action Button -->
+        <div class="pt-4">
+          <button
+            class="w-full rounded-lg bg-red-500/10 px-4 py-3 text-center font-semibold text-red-600 dark:bg-red-500/20 dark:text-red-400"
+          >
+            Đăng xuất khỏi tất cả thiết bị khác
+          </button>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

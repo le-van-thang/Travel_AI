@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Cài đặt Thông báo</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden"
+    >
+      <!-- TopAppBar -->
+      <header
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10"
+      >
+        <div
+          class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-start"
+        >
+          <span class="material-symbols-outlined text-2xl">arrow_back</span>
+        </div>
+        <h1
+          class="text-slate-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+        >
+          Cài đặt Thông báo
+        </h1>
+        <div class="flex size-12 shrink-0 items-center"></div>
+        <!-- Spacer -->
+      </header>
+      <main class="flex-grow px-4">
+        <div class="h-5"></div>
+        <!-- List Items -->
+        <div class="flex flex-col gap-1">
+          <!-- ListItem: Cảnh báo an toàn -->
+          <div
+            class="flex items-center gap-4 bg-background-light dark:bg-background-dark min-h-[72px] py-2 justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-200 dark:bg-primary/20 shrink-0 size-12"
+              >
+                <span class="material-symbols-outlined text-2xl">security</span>
+              </div>
+              <div class="flex flex-col justify-center">
+                <p
+                  class="text-slate-800 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                >
+                  Cảnh báo an toàn
+                </p>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                >
+                  Thông báo về các vấn đề an ninh, thời tiết xấu tại điểm đến.
+                </p>
+              </div>
+            </div>
+            <div class="shrink-0">
+              <label
+                class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-300 dark:bg-slate-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary"
+              >
+                <input checked="" class="invisible absolute" type="checkbox" />
+                <div
+                  class="h-full w-[27px] rounded-full bg-white transition-transform"
+                  style="
+                    box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px,
+                      rgba(0, 0, 0, 0.06) 0px 3px 1px;
+                  "
+                ></div>
+              </label>
+            </div>
+          </div>
+          <!-- ListItem: Nhắc nhở lịch trình -->
+          <div
+            class="flex items-center gap-4 bg-background-light dark:bg-background-dark min-h-[72px] py-2 justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-200 dark:bg-primary/20 shrink-0 size-12"
+              >
+                <span class="material-symbols-outlined text-2xl"
+                  >calendar_month</span
+                >
+              </div>
+              <div class="flex flex-col justify-center">
+                <p
+                  class="text-slate-800 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                >
+                  Nhắc nhở lịch trình
+                </p>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                >
+                  Thông báo về các hoạt động sắp diễn ra trong chuyến đi.
+                </p>
+              </div>
+            </div>
+            <div class="shrink-0">
+              <label
+                class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-300 dark:bg-slate-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary"
+              >
+                <input checked="" class="invisible absolute" type="checkbox" />
+                <div
+                  class="h-full w-[27px] rounded-full bg-white transition-transform"
+                  style="
+                    box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px,
+                      rgba(0, 0, 0, 0.06) 0px 3px 1px;
+                  "
+                ></div>
+              </label>
+            </div>
+          </div>
+          <!-- ListItem: Gợi ý AI mới -->
+          <div
+            class="flex items-center gap-4 bg-background-light dark:bg-background-dark min-h-[72px] py-2 justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-200 dark:bg-primary/20 shrink-0 size-12"
+              >
+                <span class="material-symbols-outlined text-2xl"
+                  >lightbulb</span
+                >
+              </div>
+              <div class="flex flex-col justify-center">
+                <p
+                  class="text-slate-800 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                >
+                  Gợi ý AI mới
+                </p>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                >
+                  Thông báo khi có đề xuất mới về địa điểm, hoạt động.
+                </p>
+              </div>
+            </div>
+            <div class="shrink-0">
+              <label
+                class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-300 dark:bg-slate-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary"
+              >
+                <input checked="" class="invisible absolute" type="checkbox" />
+                <div
+                  class="h-full w-[27px] rounded-full bg-white transition-transform"
+                  style="
+                    box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px,
+                      rgba(0, 0, 0, 0.06) 0px 3px 1px;
+                  "
+                ></div>
+              </label>
+            </div>
+          </div>
+          <!-- ListItem: Cập nhật Booking -->
+          <div
+            class="flex items-center gap-4 bg-background-light dark:bg-background-dark min-h-[72px] py-2 justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-200 dark:bg-primary/20 shrink-0 size-12"
+              >
+                <span class="material-symbols-outlined text-2xl"
+                  >receipt_long</span
+                >
+              </div>
+              <div class="flex flex-col justify-center">
+                <p
+                  class="text-slate-800 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                >
+                  Cập nhật Booking
+                </p>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                >
+                  Thông báo về thay đổi trạng thái đặt vé, phòng khách sạn.
+                </p>
+              </div>
+            </div>
+            <div class="shrink-0">
+              <label
+                class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-300 dark:bg-slate-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary"
+              >
+                <input class="invisible absolute" type="checkbox" />
+                <div
+                  class="h-full w-[27px] rounded-full bg-white transition-transform"
+                  style="
+                    box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px,
+                      rgba(0, 0, 0, 0.06) 0px 3px 1px;
+                  "
+                ></div>
+              </label>
+            </div>
+          </div>
+          <!-- ListItem: Hoạt động xã hội -->
+          <div
+            class="flex items-center gap-4 bg-background-light dark:bg-background-dark min-h-[72px] py-2 justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-slate-800 dark:text-white flex items-center justify-center rounded-lg bg-slate-200 dark:bg-primary/20 shrink-0 size-12"
+              >
+                <span class="material-symbols-outlined text-2xl">groups</span>
+              </div>
+              <div class="flex flex-col justify-center">
+                <p
+                  class="text-slate-800 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                >
+                  Hoạt động xã hội
+                </p>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                >
+                  Bình luận mới, lượt thích hoặc người theo dõi mới.
+                </p>
+              </div>
+            </div>
+            <div class="shrink-0">
+              <label
+                class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-300 dark:bg-slate-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary"
+              >
+                <input class="invisible absolute" type="checkbox" />
+                <div
+                  class="h-full w-[27px] rounded-full bg-white transition-transform"
+                  style="
+                    box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px,
+                      rgba(0, 0, 0, 0.06) 0px 3px 1px;
+                  "
+                ></div>
+              </label>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

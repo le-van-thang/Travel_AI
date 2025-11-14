@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Personal Travel AI</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex min-h-screen w-full flex-col">
+      <!-- Top App Bar -->
+      <header
+        class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 pb-2 justify-between backdrop-blur-sm"
+      >
+        <div class="flex size-12 shrink-0 items-center">
+          <div
+            class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+            data-alt="User avatar of Alex"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBhXqTOTTGNKQSrJTeWLfLLmU2mQcdOIunOP82yGa-xtkbu2tnMwOWRYJvs0dV2FGLZja1rLkYbdCLmWJG6SBDYRjUE30_TUsYm2qO7GIsY_qh6DOAfeWCq0UB1U_KE6UlZlkrR4iN8CLwUcqf41kqiuyyddRXcw96cp0u9PJCyALEe6AdQ4jw2sW2jKMhV7N4kRtQHmFUCzS_J4kWwtc1BBVqyLGqwBMuvbEAtJvySXQ713dFQ-uEoI0u8oWaJmHfaLMnwG107MOn8');
+            "
+          ></div>
+        </div>
+        <h1
+          class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 ml-2"
+        >
+          Chào buổi sáng, Alex!
+        </h1>
+        <div class="flex w-12 items-center justify-end">
+          <button
+            class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 w-12 bg-transparent text-gray-600 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+          >
+            <span class="material-symbols-outlined">notifications</span>
+          </button>
+        </div>
+      </header>
+      <!-- Search Bar -->
+      <div class="px-4 py-3">
+        <label class="flex flex-col min-w-40 h-12 w-full">
+          <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+            <div
+              class="text-gray-400 dark:text-gray-400 flex border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 items-center justify-center pl-4 rounded-l-lg border border-r-0"
+            >
+              <span class="material-symbols-outlined">search</span>
+            </div>
+            <input
+              class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-gray-900 dark:text-white focus:outline-0 focus:ring-0 border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 focus:border-primary h-full placeholder:text-gray-400 dark:placeholder:text-gray-500 px-4 text-base font-normal leading-normal"
+              placeholder="Tìm kiếm địa điểm, trải nghiệm..."
+              value=""
+            />
+          </div>
+        </label>
+      </div>
+      <main class="flex-1 pb-24">
+        <!-- Section: For You -->
+        <section>
+          <h2
+            class="text-gray-900 dark:text-white text-2xl font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5"
+          >
+            Gợi ý dành riêng cho bạn
+          </h2>
+          <div
+            class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden pl-4 pr-1"
+          >
+            <div class="flex items-stretch py-2 gap-4">
+              <!-- Card 1 -->
+              <div
+                class="flex flex-col rounded-xl bg-white dark:bg-gray-800/50 shadow-sm w-72"
+              >
+                <div class="relative w-full">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl"
+                    data-alt="Luxury resort with infinity pool overlooking the ocean in Da Nang"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBGdTIYJnJ6VOWYi0czLA5S9N6fW2ynsdToTjwEVy03gn7DSgfn3EkSwyEm8kxlWb89eynQurVNGF2sPC2dwAC7hBjioCgj24Twq9pWQm_X48XA-koSDhQUUZhzCN-vgNuhaUnt5JOmXqYsJET-Lszf9groU2dTeXcMijQMRfL-iDCuTIUVxmOg-iuFN22MRRTMB-iz8Q_1Oiuqz6Z0oNifm5a3vLcjZ-ZUGp7mZwU-yIvfMaa_TW1HpCvhEIEmE2HTsWQQzASIHcGB');
+                    "
+                  ></div>
+                  <button
+                    class="absolute top-3 right-3 flex items-center justify-center h-8 w-8 rounded-full bg-black/40 text-white backdrop-blur-sm"
+                  >
+                    <span class="material-symbols-outlined text-base"
+                      >favorite_border</span
+                    >
+                  </button>
+                </div>
+                <div class="flex flex-col flex-1 p-4 gap-2">
+                  <h3
+                    class="text-gray-900 dark:text-white text-lg font-bold leading-tight"
+                  >
+                    InterContinental Đà Nẵng
+                  </h3>
+                  <p
+                    class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal"
+                  >
+                    Nghỉ dưỡng sang trọng bên bờ biển.
+                  </p>
+                  <div class="flex gap-2 pt-1">
+                    <span
+                      class="text-xs font-medium text-primary bg-primary/20 px-2 py-1 rounded-full"
+                      >#NghỉDưỡng</span
+                    >
+                    <span
+                      class="text-xs font-medium text-primary bg-primary/20 px-2 py-1 rounded-full"
+                      >#SangTrọng</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- Card 2 -->
+              <div
+                class="flex flex-col rounded-xl bg-white dark:bg-gray-800/50 shadow-sm w-72"
+              >
+                <div class="relative w-full">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl"
+                    data-alt="Street food stall in Hoi An ancient town at night"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAc6Gg2VgGZ3xat3FhGdHytzqavZRYpYMi0mvtUJ7wRF6PoruI7Smkym37iT6AL9EDqIOaQ4BFynXZOqN9yavJrFUnamAtPjq0mHyPwhIyANkvMpqoH-U7fuNRtDSGE6Yog3h4zPdy6nNu535HWdS0CKDOnbuJm-8TDs5aAVa14GyjU6PHBH3bfIRt3maJy34WbpMjq4Q935gHXTHtU6E0k_UiLaaUqv9rCPyzgSmhDuO7GuOSquCN2LXU2ydGRxzYSC1y3tat6mgG2');
+                    "
+                  ></div>
+                  <button
+                    class="absolute top-3 right-3 flex items-center justify-center h-8 w-8 rounded-full bg-black/40 text-white backdrop-blur-sm"
+                  >
+                    <span class="material-symbols-outlined text-base"
+                      >favorite_border</span
+                    >
+                  </button>
+                </div>
+                <div class="flex flex-col flex-1 p-4 gap-2">
+                  <h3
+                    class="text-gray-900 dark:text-white text-lg font-bold leading-tight"
+                  >
+                    Ẩm thực phố cổ Hội An
+                  </h3>
+                  <p
+                    class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal"
+                  >
+                    Khám phá hương vị địa phương độc đáo.
+                  </p>
+                  <div class="flex gap-2 pt-1">
+                    <span
+                      class="text-xs font-medium text-primary bg-primary/20 px-2 py-1 rounded-full"
+                      >#ẨmThực</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- Card 3 -->
+              <div
+                class="flex flex-col rounded-xl bg-white dark:bg-gray-800/50 shadow-sm w-72 mr-3"
+              >
+                <div class="relative w-full">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl"
+                    data-alt="Pristine white sand beach with turquoise water at Bai Sao, Phu Quoc"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCPXa4qDuCd8CpURcgBrF7Ckq01Z8gwY_iOVD1uyIcifGlE74JfoD0k3KnSO17Kd_PAx4J9G7eZF19lWqz7M556dhKCEGJ59WcZP6BM_djZ_Z12NMz3rPwY7YKq5YgbNxaKHJ_zCiN-DXvqAWKRL8lbxUhp6CqcDzIpGePjT8EjYjNcnwoZW2gIekTJMDmX294kPyFwQQz9g0EBfFa4v3CL0N0UmKRvyoAlBGWakvPtsOIcmA6c4k8ci212fDYcnqtfpYcFWSBpBAo4');
+                    "
+                  ></div>
+                  <button
+                    class="absolute top-3 right-3 flex items-center justify-center h-8 w-8 rounded-full bg-black/40 text-white backdrop-blur-sm"
+                  >
+                    <span class="material-symbols-outlined text-base"
+                      >favorite_border</span
+                    >
+                  </button>
+                </div>
+                <div class="flex flex-col flex-1 p-4 gap-2">
+                  <h3
+                    class="text-gray-900 dark:text-white text-lg font-bold leading-tight"
+                  >
+                    Bãi Sao, Phú Quốc
+                  </h3>
+                  <p
+                    class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal"
+                  >
+                    Thiên đường biển vắng cho tâm hồn.
+                  </p>
+                  <div class="flex gap-2 pt-1">
+                    <span
+                      class="text-xs font-medium text-primary bg-primary/20 px-2 py-1 rounded-full"
+                      >#NghỉDưỡng</span
+                    >
+                    <span
+                      class="text-xs font-medium text-primary bg-primary/20 px-2 py-1 rounded-full"
+                      >#Biển</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Section: Unmissable Experiences -->
+        <section>
+          <h2
+            class="text-gray-900 dark:text-white text-2xl font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5"
+          >
+            Trải nghiệm không thể bỏ lỡ
+          </h2>
+          <div class="px-4 flex flex-col gap-4">
+            <!-- List Item 1 -->
+            <div
+              class="flex items-center gap-4 rounded-xl bg-white dark:bg-gray-800/50 p-3 shadow-sm"
+            >
+              <div
+                class="w-24 h-24 shrink-0 bg-center bg-no-repeat bg-cover rounded-lg"
+                data-alt="Hanoi street food tour with various dishes on a table"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBYZFPwAGkk784u3iaQF3wOasG-17Nt4sVg2IyiJ7SHiMazpbhkXDif4j8LxACmfzp78AmVGv0HpM-zP1K_iIlJaDPmkIuqH44uzgR9DKoOV7zz-e6Luki4SkitFQEYBX7wSS_kDV2BxUELAH9uGV2X3Qen8kAcsjwuFoNb2pB3ILShbPRU4eVuhakU5LFHCbDnEqZF9kGvqoVTmaMvoLWGpNGYINcxFyIm2Qt378Yl5bwQT_rlt0sVTecOppSU4Bz8cmj7jRosuN-5');
+                "
+              ></div>
+              <div class="flex-1">
+                <h3 class="text-gray-900 dark:text-white font-bold">
+                  Tour ẩm thực đường phố Hà Nội
+                </h3>
+                <p class="text-gray-500 dark:text-gray-400 text-sm mt-1">
+                  Càn quét 36 phố phường
+                </p>
+                <div class="flex gap-2 pt-2">
+                  <span
+                    class="text-xs font-medium text-primary bg-primary/20 px-2 py-1 rounded-full"
+                    >#ẨmThực</span
+                  >
+                </div>
+              </div>
+              <button class="shrink-0 text-gray-400 dark:text-gray-500">
+                <span class="material-symbols-outlined">favorite_border</span>
+              </button>
+            </div>
+            <!-- List Item 2 -->
+            <div
+              class="flex items-center gap-4 rounded-xl bg-white dark:bg-gray-800/50 p-3 shadow-sm"
+            >
+              <div
+                class="w-24 h-24 shrink-0 bg-center bg-no-repeat bg-cover rounded-lg"
+                data-alt="Kayaking through limestone karsts in Ha Long Bay"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCdguRN1vGFmctWzB8As8B5BsDKcZakMnUJQgOpHcMIcT7NMT-8vdlzyLT0zHkIaEUvHI22EyGhaI4z6i4Qj2Y0XKO3xP6-rfnN4zhmGhP4jdlV5TAqK_rlgsBWjnhXAhqBqErDvfWFegr3sDh7-__lc34PYKmVRS_tT_PXLw3h1OhUDCTqkJiRbvP7ixcKJy3jD2EGe0Xpg1-wML7l9AEZIV5ILCCOUTYRnXwwTayMYjsuNuxc27QlUZ8_EsTDdlwpPHdCyrqLv7Hj');
+                "
+              ></div>
+              <div class="flex-1">
+                <h3 class="text-gray-900 dark:text-white font-bold">
+                  Chèo thuyền Kayak Vịnh Hạ Long
+                </h3>
+                <p class="text-gray-500 dark:text-gray-400 text-sm mt-1">
+                  Khám phá kỳ quan thiên nhiên
+                </p>
+                <div class="flex gap-2 pt-2">
+                  <span
+                    class="text-xs font-medium text-primary bg-primary/20 px-2 py-1 rounded-full"
+                    >#KhámPhá</span
+                  >
+                  <span
+                    class="text-xs font-medium text-primary bg-primary/20 px-2 py-1 rounded-full"
+                    >#ThiênNhiên</span
+                  >
+                </div>
+              </div>
+              <button class="shrink-0 text-gray-400 dark:text-gray-500">
+                <span class="material-symbols-outlined">favorite_border</span>
+              </button>
+            </div>
+            <!-- List Item 3 -->
+            <div
+              class="flex items-center gap-4 rounded-xl bg-white dark:bg-gray-800/50 p-3 shadow-sm"
+            >
+              <div
+                class="w-24 h-24 shrink-0 bg-center bg-no-repeat bg-cover rounded-lg"
+                data-alt="A person in a conical hat in a cooking class in Hoi An"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA-9H1jHAzNxZMLktgnVisFtCcqyKq9jdwk-r7WQyovq0t5fcQSiUZycgrj3L1Efnbjj2vnFXHaDX2BWBHgjQIGg8mly0WaCoLn7qWPnFY2tydsaERI3AiEez0AOMkhynjC3tX4H_jd7EQCwzcZZ7iXMQ220m16FwjSiUcOM6yjvkES7_9VFiSHA6BVkzt6RtlV0brV2n9dgYU3k6se-S3Cl9BJnweQns1cbxy1phuEw050-ptghIrJehY5pTdfwXvoFJLe_9mec0v_');
+                "
+              ></div>
+              <div class="flex-1">
+                <h3 class="text-gray-900 dark:text-white font-bold">
+                  Lớp học nấu ăn tại Hội An
+                </h3>
+                <p class="text-gray-500 dark:text-gray-400 text-sm mt-1">
+                  Trở thành đầu bếp thực thụ
+                </p>
+                <div class="flex gap-2 pt-2">
+                  <span
+                    class="text-xs font-medium text-primary bg-primary/20 px-2 py-1 rounded-full"
+                    >#ẨmThực</span
+                  >
+                  <span
+                    class="text-xs font-medium text-primary bg-primary/20 px-2 py-1 rounded-full"
+                    >#VănHoá</span
+                  >
+                </div>
+              </div>
+              <button class="shrink-0 text-gray-400 dark:text-gray-500">
+                <span class="material-symbols-outlined">favorite</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+      <!-- Floating Action Button -->
+      <div class="fixed bottom-24 right-4 z-10">
+        <button
+          class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 pl-5 pr-6 gap-3 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] shadow-lg shadow-primary/30"
+        >
+          <span class="material-symbols-outlined">auto_awesome</span>
+          <span class="truncate">AI Lên Lịch Trình</span>
+        </button>
+      </div>
+      <!-- Bottom Navigation Bar -->
+      <nav
+        class="fixed bottom-0 left-0 right-0 z-10 flex justify-around bg-white/80 dark:bg-gray-900/80 border-t border-gray-200 dark:border-gray-700 p-2 backdrop-blur-sm"
+      >
+        <a
+          class="flex flex-col items-center justify-center w-full gap-1 p-2 rounded-lg text-primary"
+          href="#"
+        >
+          <span class="material-symbols-outlined">explore</span>
+          <span class="text-xs font-bold">Khám phá</span>
+        </a>
+        <a
+          class="flex flex-col items-center justify-center w-full gap-1 p-2 rounded-lg text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors"
+          href="#"
+        >
+          <span class="material-symbols-outlined">map</span>
+          <span class="text-xs font-medium">Kế hoạch</span>
+        </a>
+        <a
+          class="flex flex-col items-center justify-center w-full gap-1 p-2 rounded-lg text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors"
+          href="#"
+        >
+          <span class="material-symbols-outlined">bookmark</span>
+          <span class="text-xs font-medium">Đã lưu</span>
+        </a>
+        <a
+          class="flex flex-col items-center justify-center w-full gap-1 p-2 rounded-lg text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors"
+          href="#"
+        >
+          <span class="material-symbols-outlined">person</span>
+          <span class="text-xs font-medium">Hồ sơ</span>
+        </a>
+      </nav>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Personal Travel AI - Chào mừng</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+      body {
+        min-height: 100dvh;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark">
+    <div
+      class="relative flex min-h-screen w-full flex-col font-display dark group/design-root overflow-x-hidden"
+      style="font-family: 'Space Grotesk', 'Noto Sans', sans-serif"
+    >
+      <div
+        class="absolute inset-0 h-full w-full bg-cover bg-center bg-no-repeat"
+        style="
+          background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBtF0mJ8407tJKTevwxrBP-F9Y0LZ2tPVqZpMhc4XhfugrUTOoK1MDzr0gtvJOqs3wvmWyj18cnl4106jnjhvAeuXyyE1FsUGfhEqilj4OLUDMRJCrYpYxcbDS3HsM8CwzwHCbUeizBfzsmpgVmmHtMAsxfo1ZjD6Cr2QZTmjbm2Krwz4lg7WkGf-fvWY3lq154YB3jdSf1IZ5kmcqEpkLl_t6zTLa7KAmxJf23gNmbVKUo94Sjw2Xhv54j6T_Bgfn84Gqq13Bpg3N1');
+        "
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/80 to-background-dark/30 md:bg-background-dark/80"
+      ></div>
+      <div
+        class="relative flex flex-grow flex-col items-center justify-between px-6 py-10 text-white sm:justify-center sm:gap-10"
+      >
+        <div class="flex flex-col items-center gap-2 text-center">
+          <span class="material-symbols-outlined text-5xl text-white"
+            >travel_explore</span
+          >
+          <h1
+            class="font-display text-3xl font-bold leading-tight tracking-light text-white"
+          >
+            Personal Travel AI
+          </h1>
+          <p
+            class="font-display text-base font-normal leading-normal text-white/80"
+          >
+            Chuyến đi hoàn hảo của bạn, bắt đầu từ đây.
+          </p>
+        </div>
+        <div
+          class="flex w-full max-w-sm flex-col items-center justify-center text-center"
+        >
+          <div class="flex w-full flex-col gap-4">
+            <button
+              class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 w-full bg-primary px-5 text-base font-bold leading-normal tracking-[0.015em] text-background-dark font-display"
+            >
+              <span class="whitespace-nowrap">Tạo tài khoản</span>
+            </button>
+            <p class="text-center text-base font-normal text-white">
+              Đã có tài khoản?
+              <a class="font-bold text-primary" href="#">Đăng nhập</a>
+            </p>
+          </div>
+          <div class="my-6 flex w-full items-center gap-4">
+            <hr class="w-full border-white/20" />
+            <p class="font-display shrink-0 text-sm font-normal text-white/60">
+              Hoặc tiếp tục với
+            </p>
+            <hr class="w-full border-white/20" />
+          </div>
+          <div class="flex items-center justify-center gap-6">
+            <button
+              class="flex h-14 w-14 items-center justify-center rounded-full bg-white/10 text-white transition-colors duration-200 hover:bg-white/20"
+            >
+              <svg
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M21.9999 12.2273C21.9999 11.3977 21.9205 10.5909 21.7818 9.81818H12.2045V14.3636H17.75C17.5227 15.8409 16.6636 17.1136 15.3523 17.9727V20.8068H19.2614C20.9886 19.2159 21.9999 16.9432 21.9999 14.1818V12.2273Z"
+                  fill="#4285F4"
+                ></path>
+                <path
+                  d="M12.2045 22C14.9659 22 17.2386 21.1023 18.9659 19.5114L15.3523 16.9727C14.4545 17.5795 13.3636 17.9318 12.2045 17.9318C9.90909 17.9318 7.95455 16.4205 7.20455 14.3636H3.14773V16.9909C4.85227 20.0455 8.25 22 12.2045 22Z"
+                  fill="#34A853"
+                ></path>
+                <path
+                  d="M7.20455 14.3636C6.94318 13.5682 6.94318 12.7091 7.20455 11.9136V9.28636H3.14773C2.02273 11.4545 2.02273 14.1136 3.14773 16.2818L7.20455 14.3636Z"
+                  fill="#FBBC04"
+                ></path>
+                <path
+                  d="M12.2045 6.06818C13.6364 6.04545 15.0114 6.55682 16.0568 7.55682L19.0341 4.57955C17.1477 2.89773 14.7386 1.97727 12.2045 2C8.25 2 4.85227 4.25455 3.14773 7.00909L7.20455 9.28636C7.95455 7.22955 9.90909 6.06818 12.2045 6.06818Z"
+                  fill="#EA4335"
+                ></path>
+              </svg>
+            </button>
+            <button
+              class="flex h-14 w-14 items-center justify-center rounded-full bg-white/10 text-white transition-colors duration-200 hover:bg-white/20"
+            >
+              <svg
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M22 12.062C22 6.504 17.523 2 12 2S2 6.504 2 12.062C2 17.062 5.66 21.213 10.438 21.94V14.89H7.898V12.063H10.438V9.927C10.438 7.424 11.933 6.03 14.223 6.03C15.308 6.03 16.245 6.11 16.51 6.147V8.625H15.197C13.953 8.625 13.563 9.39 13.563 10.233V12.063H16.334L15.891 14.89H13.563V21.94C18.34 21.213 22 17.062 22 12.062Z"
+                  fill="#1877F2"
+                ></path>
+              </svg>
+            </button>
+          </div>
+          <p
+            class="font-display pt-8 text-center text-xs font-normal leading-normal text-white/50"
+          >
+            Bằng việc tiếp tục, bạn đồng ý với
+            <a class="font-bold text-white/80 underline" href="#"
+              >Điều khoản Dịch vụ</a
+            >
+            và
+            <a class="font-bold text-white/80 underline" href="#"
+              >Chính sách Bảo mật</a
+            >
+            của chúng tôi.
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

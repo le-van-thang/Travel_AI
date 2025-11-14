@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Cài đặt - Trợ lý du lịch thông minh</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+        font-size: 24px;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex min-h-screen w-full flex-col">
+      <div
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10"
+      >
+        <div
+          class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-start"
+        >
+          <span class="material-symbols-outlined">arrow_back</span>
+        </div>
+        <h2
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center -ml-12"
+        >
+          Cài đặt
+        </h2>
+      </div>
+      <div class="flex p-4 @container">
+        <div
+          class="flex w-full flex-col gap-4 @[520px]:flex-row @[520px]:justify-between @[520px]:items-center"
+        >
+          <div class="flex items-center gap-4">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-20 w-20 min-h-20"
+              data-alt="User avatar placeholder"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCOVYHdkR06LW5gX6CbjhPhSiKv9bDlRloBLWp0f1Xev-05XTe7e4E6L_QEhnzeZx8YxdhWYCLg-L7svOk6JnR5xGAqamV-JptbUJ_DUWMFQu4d_mhzpL-dySFoWlBzNSetCrVXs4r8_BYHjjmyQVvbO0ngmPiRqwsIkEC0n5KZ4xQH0etPfXMesSxMYNg5bQsiPtDSYFrptaCTHAhCZJvAVqS3JWHbRx-RUF4n3PHMThqKoAbQruZY6mUIP-Ic1JKBRntsBH8YvDjk');
+              "
+            ></div>
+            <div class="flex flex-col justify-center">
+              <p
+                class="text-slate-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]"
+              >
+                Lê An
+              </p>
+              <p
+                class="text-slate-500 dark:text-slate-400 text-base font-normal leading-normal"
+              >
+                lean.travel@example.com
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="h-4"></div>
+      <div class="px-4">
+        <div class="bg-white dark:bg-[#1A2C34] rounded-xl overflow-hidden">
+          <h3
+            class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4"
+          >
+            Tài khoản &amp; Bảo mật
+          </h3>
+          <div
+            class="flex items-center gap-4 px-4 min-h-14 justify-between active:bg-slate-100 dark:active:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-white flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10"
+              >
+                <span class="material-symbols-outlined text-primary"
+                  >person</span
+                >
+              </div>
+              <p
+                class="text-slate-800 dark:text-slate-200 text-base font-normal leading-normal flex-1 truncate"
+              >
+                Quản lý Hồ sơ
+              </p>
+            </div>
+            <div class="shrink-0">
+              <div
+                class="text-slate-400 dark:text-slate-500 flex size-7 items-center justify-center"
+              >
+                <span class="material-symbols-outlined">chevron_right</span>
+              </div>
+            </div>
+          </div>
+          <div
+            class="flex items-center gap-4 px-4 min-h-14 justify-between active:bg-slate-100 dark:active:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-white flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10"
+              >
+                <span class="material-symbols-outlined text-primary">mail</span>
+              </div>
+              <p
+                class="text-slate-800 dark:text-slate-200 text-base font-normal leading-normal flex-1 truncate"
+              >
+                Đổi email
+              </p>
+            </div>
+            <div class="shrink-0">
+              <div
+                class="text-slate-400 dark:text-slate-500 flex size-7 items-center justify-center"
+              >
+                <span class="material-symbols-outlined">chevron_right</span>
+              </div>
+            </div>
+          </div>
+          <div
+            class="flex items-center gap-4 px-4 min-h-14 justify-between active:bg-slate-100 dark:active:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-white flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10"
+              >
+                <span class="material-symbols-outlined text-primary">lock</span>
+              </div>
+              <p
+                class="text-slate-800 dark:text-slate-200 text-base font-normal leading-normal flex-1 truncate"
+              >
+                Đổi mật khẩu
+              </p>
+            </div>
+            <div class="shrink-0">
+              <div
+                class="text-slate-400 dark:text-slate-500 flex size-7 items-center justify-center"
+              >
+                <span class="material-symbols-outlined">chevron_right</span>
+              </div>
+            </div>
+          </div>
+          <div
+            class="flex items-center gap-4 px-4 min-h-14 justify-between active:bg-slate-100 dark:active:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-white flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10"
+              >
+                <span class="material-symbols-outlined text-primary"
+                  >verified_user</span
+                >
+              </div>
+              <p
+                class="text-slate-800 dark:text-slate-200 text-base font-normal leading-normal flex-1 truncate"
+              >
+                Xác thực 2 yếu tố (2FA)
+              </p>
+            </div>
+            <div class="shrink-0 flex items-center gap-2">
+              <span class="text-slate-500 text-sm">Đã tắt</span>
+              <span
+                class="material-symbols-outlined text-slate-400 dark:text-slate-500"
+                >chevron_right</span
+              >
+            </div>
+          </div>
+          <div
+            class="flex items-center gap-4 px-4 min-h-14 justify-between active:bg-slate-100 dark:active:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-white flex items-center justify-center rounded-lg bg-red-500/20 shrink-0 size-10"
+              >
+                <span class="material-symbols-outlined text-red-500"
+                  >delete_forever</span
+                >
+              </div>
+              <p
+                class="text-red-500 dark:text-red-400 text-base font-normal leading-normal flex-1 truncate"
+              >
+                Xóa tài khoản
+              </p>
+            </div>
+            <div class="shrink-0">
+              <div
+                class="text-slate-400 dark:text-slate-500 flex size-7 items-center justify-center"
+              >
+                <span class="material-symbols-outlined">chevron_right</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="h-4"></div>
+      <div class="px-4">
+        <div class="bg-white dark:bg-[#1A2C34] rounded-xl overflow-hidden">
+          <h3
+            class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4"
+          >
+            Cài đặt ứng dụng
+          </h3>
+          <div
+            class="flex items-center gap-4 px-4 min-h-14 justify-between active:bg-slate-100 dark:active:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-white flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10"
+              >
+                <span class="material-symbols-outlined text-primary"
+                  >language</span
+                >
+              </div>
+              <p
+                class="text-slate-800 dark:text-slate-200 text-base font-normal leading-normal flex-1 truncate"
+              >
+                Ngôn ngữ &amp; Đơn vị
+              </p>
+            </div>
+            <div class="shrink-0">
+              <div
+                class="text-slate-400 dark:text-slate-500 flex size-7 items-center justify-center"
+              >
+                <span class="material-symbols-outlined">chevron_right</span>
+              </div>
+            </div>
+          </div>
+          <div
+            class="flex items-center gap-4 px-4 min-h-14 justify-between active:bg-slate-100 dark:active:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-white flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10"
+              >
+                <span class="material-symbols-outlined text-primary"
+                  >dark_mode</span
+                >
+              </div>
+              <p
+                class="text-slate-800 dark:text-slate-200 text-base font-normal leading-normal flex-1 truncate"
+              >
+                Giao diện
+              </p>
+            </div>
+            <div class="shrink-0 flex items-center gap-2">
+              <span class="text-slate-500 text-sm">Tối</span>
+              <span
+                class="material-symbols-outlined text-slate-400 dark:text-slate-500"
+                >chevron_right</span
+              >
+            </div>
+          </div>
+          <div
+            class="flex items-center gap-4 px-4 min-h-14 justify-between active:bg-slate-100 dark:active:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-white flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10"
+              >
+                <span class="material-symbols-outlined text-primary"
+                  >notifications</span
+                >
+              </div>
+              <p
+                class="text-slate-800 dark:text-slate-200 text-base font-normal leading-normal flex-1 truncate"
+              >
+                Cài đặt thông báo
+              </p>
+            </div>
+            <div class="shrink-0">
+              <div
+                class="text-slate-400 dark:text-slate-500 flex size-7 items-center justify-center"
+              >
+                <span class="material-symbols-outlined">chevron_right</span>
+              </div>
+            </div>
+          </div>
+          <div
+            class="flex items-center gap-4 px-4 min-h-14 justify-between active:bg-slate-100 dark:active:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-white flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10"
+              >
+                <span class="material-symbols-outlined text-primary"
+                  >database</span
+                >
+              </div>
+              <p
+                class="text-slate-800 dark:text-slate-200 text-base font-normal leading-normal flex-1 truncate"
+              >
+                Kiểm soát dữ liệu
+              </p>
+            </div>
+            <div class="shrink-0">
+              <div
+                class="text-slate-400 dark:text-slate-500 flex size-7 items-center justify-center"
+              >
+                <span class="material-symbols-outlined">chevron_right</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="h-4"></div>
+      <div class="px-4">
+        <div class="bg-white dark:bg-[#1A2C34] rounded-xl overflow-hidden">
+          <h3
+            class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4"
+          >
+            Quản trị
+          </h3>
+          <div
+            class="flex items-center gap-4 px-4 min-h-14 justify-between active:bg-slate-100 dark:active:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-white flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10"
+              >
+                <span class="material-symbols-outlined text-primary"
+                  >admin_panel_settings</span
+                >
+              </div>
+              <p
+                class="text-slate-800 dark:text-slate-200 text-base font-normal leading-normal flex-1 truncate"
+              >
+                Bảng điều khiển Admin
+              </p>
+            </div>
+            <div class="shrink-0">
+              <div
+                class="text-slate-400 dark:text-slate-500 flex size-7 items-center justify-center"
+              >
+                <span class="material-symbols-outlined">chevron_right</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="h-4"></div>
+      <div class="px-4">
+        <div class="bg-white dark:bg-[#1A2C34] rounded-xl overflow-hidden">
+          <h3
+            class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4"
+          >
+            Hỗ trợ
+          </h3>
+          <div
+            class="flex items-center gap-4 px-4 min-h-14 justify-between active:bg-slate-100 dark:active:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-white flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10"
+              >
+                <span class="material-symbols-outlined text-primary">help</span>
+              </div>
+              <p
+                class="text-slate-800 dark:text-slate-200 text-base font-normal leading-normal flex-1 truncate"
+              >
+                Trợ giúp &amp; Hỗ trợ
+              </p>
+            </div>
+            <div class="shrink-0">
+              <div
+                class="text-slate-400 dark:text-slate-500 flex size-7 items-center justify-center"
+              >
+                <span class="material-symbols-outlined">chevron_right</span>
+              </div>
+            </div>
+          </div>
+          <div
+            class="flex items-center gap-4 px-4 min-h-14 justify-between active:bg-slate-100 dark:active:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-white flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10"
+              >
+                <span class="material-symbols-outlined text-primary">info</span>
+              </div>
+              <p
+                class="text-slate-800 dark:text-slate-200 text-base font-normal leading-normal flex-1 truncate"
+              >
+                Về ứng dụng
+              </p>
+            </div>
+            <div class="shrink-0">
+              <div
+                class="text-slate-400 dark:text-slate-500 flex size-7 items-center justify-center"
+              >
+                <span class="material-symbols-outlined">chevron_right</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="h-8"></div>
+      <div class="px-4 pb-8">
+        <button
+          class="flex w-full items-center justify-center gap-2 rounded-xl bg-red-100 dark:bg-red-900/40 min-h-14 active:bg-red-200 dark:active:bg-red-900/60"
+        >
+          <span class="material-symbols-outlined text-red-500 dark:text-red-400"
+            >logout</span
+          >
+          <span class="text-red-500 dark:text-red-400 font-bold"
+            >Đăng xuất</span
+          >
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

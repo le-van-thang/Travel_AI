@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Xác thực 2 yếu tố (2FA) - Trợ lý du lịch thông minh</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+        font-size: 24px;
+      }
+      .toggle-checkbox:checked {
+        right: 2px;
+        border-color: #13b6ec;
+      }
+      .toggle-checkbox:checked + .toggle-label {
+        background-color: #13b6ec;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex min-h-screen w-full flex-col">
+      <div
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10"
+      >
+        <div
+          class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-start"
+        >
+          <span class="material-symbols-outlined">arrow_back</span>
+        </div>
+        <h2
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center -ml-12"
+        >
+          Xác thực 2 yếu tố
+        </h2>
+      </div>
+      <div class="flex flex-col p-4 gap-6">
+        <div class="bg-white dark:bg-[#1A2C34] rounded-xl p-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <h3
+                class="text-slate-900 dark:text-white text-base font-bold leading-tight tracking-[-0.015em]"
+              >
+                Xác thực 2 yếu tố (2FA)
+              </h3>
+              <p
+                class="text-green-600 dark:text-green-400 text-sm font-normal leading-normal mt-1"
+              >
+                Đã bật
+              </p>
+            </div>
+            <div class="relative inline-flex cursor-pointer items-center">
+              <input
+                checked=""
+                class="peer sr-only"
+                id="toggle-2fa"
+                type="checkbox"
+              />
+              <label
+                class="relative h-6 w-11 rounded-full bg-slate-200 dark:bg-slate-700 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-slate-300 dark:after:border-slate-600 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-focus:outline-none"
+                for="toggle-2fa"
+              ></label>
+            </div>
+          </div>
+          <p class="text-slate-500 dark:text-slate-400 text-sm mt-3">
+            Khi được bật, bạn sẽ được yêu cầu cung cấp mã xác thực khi đăng nhập
+            từ một thiết bị hoặc trình duyệt mới.
+          </p>
+        </div>
+        <div class="bg-white dark:bg-[#1A2C34] rounded-xl overflow-hidden">
+          <h3
+            class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4"
+          >
+            Phương thức xác thực
+          </h3>
+          <div
+            class="flex items-center gap-4 px-4 min-h-16 justify-between active:bg-slate-100 dark:active:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-white flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10"
+              >
+                <span class="material-symbols-outlined text-primary"
+                  >authenticator</span
+                >
+              </div>
+              <div class="flex-1">
+                <p
+                  class="text-slate-800 dark:text-slate-200 text-base font-normal leading-normal truncate"
+                >
+                  Ứng dụng xác thực
+                </p>
+                <p class="text-slate-500 dark:text-slate-400 text-sm">
+                  Đã thiết lập
+                </p>
+              </div>
+            </div>
+            <div class="shrink-0">
+              <div
+                class="text-slate-400 dark:text-slate-500 flex size-7 items-center justify-center"
+              >
+                <span class="material-symbols-outlined">chevron_right</span>
+              </div>
+            </div>
+          </div>
+          <div
+            class="flex items-center gap-4 px-4 min-h-16 justify-between active:bg-slate-100 dark:active:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="text-white flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10"
+              >
+                <span class="material-symbols-outlined text-primary">sms</span>
+              </div>
+              <div class="flex-1">
+                <p
+                  class="text-slate-800 dark:text-slate-200 text-base font-normal leading-normal truncate"
+                >
+                  Tin nhắn văn bản (SMS)
+                </p>
+                <p class="text-slate-500 dark:text-slate-400 text-sm">
+                  Chưa thiết lập
+                </p>
+              </div>
+            </div>
+            <div class="shrink-0">
+              <div
+                class="text-slate-400 dark:text-slate-500 flex size-7 items-center justify-center"
+              >
+                <span class="material-symbols-outlined">chevron_right</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white dark:bg-[#1A2C34] rounded-xl p-4">
+          <h3
+            class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] mb-3"
+          >
+            Mã khôi phục
+          </h3>
+          <p class="text-slate-500 dark:text-slate-400 text-sm mb-4">
+            Lưu trữ các mã này ở nơi an toàn. Chúng có thể được sử dụng để lấy
+            lại quyền truy cập vào tài khoản nếu bạn mất thiết bị xác thực.
+          </p>
+          <div class="grid grid-cols-2 gap-3 text-center mb-4">
+            <div
+              class="font-mono text-slate-800 dark:text-slate-200 bg-slate-100 dark:bg-slate-700/50 rounded-lg p-2"
+            >
+              R8H9-2J5K
+            </div>
+            <div
+              class="font-mono text-slate-800 dark:text-slate-200 bg-slate-100 dark:bg-slate-700/50 rounded-lg p-2"
+            >
+              L4P7-T1N6
+            </div>
+            <div
+              class="font-mono text-slate-800 dark:text-slate-200 bg-slate-100 dark:bg-slate-700/50 rounded-lg p-2"
+            >
+              E3B4-V9C2
+            </div>
+            <div
+              class="font-mono text-slate-800 dark:text-slate-200 bg-slate-100 dark:bg-slate-700/50 rounded-lg p-2"
+            >
+              X6D8-F5G3
+            </div>
+            <div
+              class="font-mono text-slate-800 dark:text-slate-200 bg-slate-100 dark:bg-slate-700/50 rounded-lg p-2"
+            >
+              Y2Z1-A9Q7
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <button
+              class="flex-1 flex items-center justify-center gap-2 rounded-xl bg-slate-100 dark:bg-slate-700/50 min-h-12 active:bg-slate-200 dark:active:bg-slate-700/80"
+            >
+              <span
+                class="material-symbols-outlined text-slate-700 dark:text-slate-300 text-xl"
+                >file_download</span
+              >
+              <span class="text-slate-700 dark:text-slate-300 font-bold text-sm"
+                >Tải xuống</span
+              >
+            </button>
+            <button
+              class="flex-1 flex items-center justify-center gap-2 rounded-xl bg-slate-100 dark:bg-slate-700/50 min-h-12 active:bg-slate-200 dark:active:bg-slate-700/80"
+            >
+              <span
+                class="material-symbols-outlined text-slate-700 dark:text-slate-300 text-xl"
+                >content_copy</span
+              >
+              <span class="text-slate-700 dark:text-slate-300 font-bold text-sm"
+                >Sao chép</span
+              >
+            </button>
+            <button
+              class="flex-1 flex items-center justify-center gap-2 rounded-xl bg-slate-100 dark:bg-slate-700/50 min-h-12 active:bg-slate-200 dark:active:bg-slate-700/80"
+            >
+              <span
+                class="material-symbols-outlined text-slate-700 dark:text-slate-300 text-xl"
+                >refresh</span
+              >
+              <span class="text-slate-700 dark:text-slate-300 font-bold text-sm"
+                >Tạo mã mới</span
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="flex-grow"></div>
+    </div>
+  </body>
+</html>

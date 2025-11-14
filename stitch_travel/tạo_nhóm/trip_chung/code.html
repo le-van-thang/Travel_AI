@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Tạo Chuyến Đi Mới</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "2rem",
+              xl: "3rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden"
+    >
+      <!-- Top App Bar -->
+      <header
+        class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 pb-2 justify-between backdrop-blur-sm"
+      >
+        <button
+          class="text-gray-600 dark:text-gray-300 flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-gray-200 dark:hover:bg-white/10 transition-colors"
+        >
+          <span class="material-symbols-outlined text-2xl">arrow_back</span>
+        </button>
+        <h1
+          class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+        >
+          Tạo Chuyến Đi Mới
+        </h1>
+        <div class="size-10 shrink-0"></div>
+        <!-- Spacer -->
+      </header>
+      <main class="flex flex-col flex-1 px-4 pb-28">
+        <!-- Headline Text -->
+        <h2
+          class="text-gray-900 dark:text-white tracking-tight text-[32px] font-bold leading-tight text-left pt-6 pb-4"
+        >
+          Lên kế hoạch cho hành trình của bạn
+        </h2>
+        <!-- Trip Details Form -->
+        <div class="flex flex-col gap-4">
+          <!-- Trip Name TextField -->
+          <label class="flex flex-col w-full">
+            <p
+              class="text-gray-800 dark:text-gray-200 text-base font-medium leading-normal pb-2"
+            >
+              Tên chuyến đi
+            </p>
+            <input
+              class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-gray-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-gray-800 focus:border-primary h-14 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-[15px] text-base font-normal leading-normal transition-all"
+              placeholder="Ví dụ: Khám phá Đà Lạt mùa hè"
+              value=""
+            />
+          </label>
+          <!-- Date Pickers -->
+          <div class="flex w-full flex-wrap items-end gap-4">
+            <label class="flex flex-col min-w-40 flex-1 relative">
+              <p
+                class="text-gray-800 dark:text-gray-200 text-base font-medium leading-normal pb-2"
+              >
+                Ngày bắt đầu
+              </p>
+              <input
+                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-gray-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-gray-800 focus:border-primary h-14 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-[15px] pr-12 text-base font-normal leading-normal transition-all"
+                placeholder="Chọn ngày"
+                value=""
+              />
+              <span
+                class="material-symbols-outlined absolute right-4 top-11 text-gray-400 dark:text-gray-500 pointer-events-none"
+                >calendar_month</span
+              >
+            </label>
+            <label class="flex flex-col min-w-40 flex-1 relative">
+              <p
+                class="text-gray-800 dark:text-gray-200 text-base font-medium leading-normal pb-2"
+              >
+                Ngày kết thúc
+              </p>
+              <input
+                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-gray-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-gray-800 focus:border-primary h-14 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-[15px] pr-12 text-base font-normal leading-normal transition-all"
+                placeholder="Chọn ngày"
+                value=""
+              />
+              <span
+                class="material-symbols-outlined absolute right-4 top-11 text-gray-400 dark:text-gray-500 pointer-events-none"
+                >calendar_month</span
+              >
+            </label>
+          </div>
+        </div>
+        <!-- Invite Friends Section -->
+        <div class="mt-8">
+          <!-- Section Header -->
+          <h3
+            class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-3 pt-4"
+          >
+            Mời bạn bè cùng lên kế hoạch
+          </h3>
+          <!-- Search & Add Friends Field -->
+          <div class="relative flex items-center w-full">
+            <span
+              class="material-symbols-outlined absolute left-4 text-gray-400 dark:text-gray-500 pointer-events-none"
+              >search</span
+            >
+            <input
+              class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-gray-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-gray-800 focus:border-primary h-14 placeholder:text-gray-400 dark:placeholder:text-gray-500 pl-12 pr-4 py-[15px] text-base font-normal leading-normal transition-all"
+              placeholder="Tìm bằng tên hoặc email..."
+              value=""
+            />
+          </div>
+          <!-- Invited Friends List -->
+          <div class="mt-4 flex flex-col gap-3">
+            <!-- Invited Friend Item -->
+            <div
+              class="flex items-center justify-between rounded-xl bg-gray-100 dark:bg-gray-800 p-3"
+            >
+              <div class="flex items-center gap-3">
+                <img
+                  class="h-10 w-10 rounded-full object-cover"
+                  data-alt="Avatar of Sarah Johnson"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjRgwPaoZHGWnFb8rSZcNLhoNUTEYg8p33lxBtjdgbOXY0hKkM54f1A3ex5UBovg8XCgWgNgxSd5RTIKgcg4Y1dmSFu1hTtexmq0SwdDrdRf4BtTKaq9hXE3_S-1iF5ToB0_E6X23adNdYGVH8RumVOoP-Pzrl9agaHeQqTkhunUxmPr6wwQKk1NK3s7DLwmDheWrFK7gNrVLiQDK9WFQ8Odn13tmG8stmCwnK6jtZrg6yQOm-3nlu5aOu0SWNBr1eMXn2GPe5uSmN"
+                />
+                <div>
+                  <p class="font-medium text-gray-900 dark:text-white">
+                    Sarah Johnson
+                  </p>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">
+                    sarah.j@example.com
+                  </p>
+                </div>
+              </div>
+              <button
+                class="flex h-8 w-8 items-center justify-center rounded-full text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors"
+              >
+                <span class="material-symbols-outlined text-xl">close</span>
+              </button>
+            </div>
+            <!-- Invited Friend Item -->
+            <div
+              class="flex items-center justify-between rounded-xl bg-gray-100 dark:bg-gray-800 p-3"
+            >
+              <div class="flex items-center gap-3">
+                <img
+                  class="h-10 w-10 rounded-full object-cover"
+                  data-alt="Avatar of Michael Chen"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdXg_tnND2Iq2CCiHZJCRMHKSemrYFwQUlQn2L8XcwtKL-uGkIjJx0Cgonu2maIABJCJJCeIlSI16C4zAlklnDnDtS0s0Y6UsGwxHWbe5ZxaYGC1_h1dQY_x7--I7SyT-algQiciphz0MMoXPjEp1v1yGv3ioJ2zPKC8TomTkvw5bZH2L_xrfWuen975fc3tMfaZfuzLslwMyKxzMEXEg3-gMsBGgzxBcOuPJjvBnQlwj4U2b-3dNFPQZSWvG8sLY4KsjbfJ3CQF83"
+                />
+                <div>
+                  <p class="font-medium text-gray-900 dark:text-white">
+                    Michael Chen
+                  </p>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">
+                    m.chen@example.com
+                  </p>
+                </div>
+              </div>
+              <button
+                class="flex h-8 w-8 items-center justify-center rounded-full text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors"
+              >
+                <span class="material-symbols-outlined text-xl">close</span>
+              </button>
+            </div>
+            <!-- Empty State (Hidden by default, shown when no friends are invited) -->
+            <!-- 
+                    <div class="flex flex-col items-center justify-center rounded-xl border-2 border-dashed border-gray-300 dark:border-gray-700 p-8 text-center mt-4">
+                        <span class="material-symbols-outlined text-5xl text-gray-400 dark:text-gray-600">group_add</span>
+                        <p class="mt-2 text-gray-500 dark:text-gray-400">Tìm kiếm và thêm bạn bè để cùng lên lịch trình nhé!</p>
+                    </div>
+                    -->
+          </div>
+        </div>
+      </main>
+      <!-- Bottom CTA Button -->
+      <footer
+        class="fixed bottom-0 left-0 right-0 z-10 p-4 bg-gradient-to-t from-background-light dark:from-background-dark to-transparent"
+      >
+        <button
+          class="flex w-full items-center justify-center gap-2 rounded-xl bg-primary h-14 text-white text-lg font-bold shadow-lg shadow-primary/30 hover:bg-primary/90 transition-all"
+        >
+          Tạo chuyến đi &amp; Gửi lời mời
+          <span class="material-symbols-outlined">arrow_forward</span>
+        </button>
+      </footer>
+    </div>
+  </body>
+</html>

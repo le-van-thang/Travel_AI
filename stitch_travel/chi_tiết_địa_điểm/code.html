@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Chi tiết địa điểm - Vịnh Hạ Long</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark">
+    <div
+      class="relative flex min-h-screen w-full flex-col font-display text-[#333333] dark:text-gray-200 group/design-root overflow-x-hidden"
+    >
+      <!-- Top App Bar -->
+      <div
+        class="fixed top-0 left-0 right-0 z-20 flex items-center justify-between p-4 bg-background-dark/30 backdrop-blur-sm"
+      >
+        <button
+          class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-black/40 text-white"
+        >
+          <span class="material-symbols-outlined text-white">arrow_back</span>
+        </button>
+        <button
+          class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-black/40 text-white"
+        >
+          <span class="material-symbols-outlined text-white"
+            >bookmark_border</span
+          >
+        </button>
+      </div>
+      <!-- Main Content -->
+      <main class="flex-grow pb-28">
+        <!-- Header Image -->
+        <div class="relative">
+          <div
+            class="bg-cover bg-center flex flex-col justify-end overflow-hidden min-h-[50vh]"
+            data-alt="A breathtaking aerial view of Ha Long Bay with its iconic limestone karsts and emerald green water."
+            style="
+              background-image: linear-gradient(
+                  0deg,
+                  rgba(16, 29, 34, 0.7) 0%,
+                  rgba(16, 29, 34, 0) 40%
+                ),
+                url('https://lh3.googleusercontent.com/aida-public/AB6AXuCi0kBsWctdLW3Np7i2ESf9c_x4OrfzIK9NnSpEbGDE6C1-mWFQjhBFg669am3s_oH04bJ9VYl_Js1qb0E-rStj5EA-Jg6DpXYVs7WPPzeaF87E06c44kPRn5w_DwSjcdRAsBSWZc4gnZ9IVMeJu28HdE2seyfC2rTvzW9r8vu6FiV20yEDtF1tSW49gEQtp-lKppoIDtkLIVHz1Qc2-jYKfeqCuvQUsOE5l4LTwn5Jk8pVFNdPD56QpVQ6p6I7cIwQzq3IeP4tg2PJ');
+            "
+          >
+            <div class="p-5 pt-12 text-white">
+              <h1
+                class="text-white tracking-light text-[32px] font-bold leading-tight"
+              >
+                Vịnh Hạ Long
+              </h1>
+              <div class="flex items-center justify-start gap-2 pt-2">
+                <span
+                  class="material-symbols-outlined text-primary text-lg"
+                  style="font-variation-settings: 'FILL' 1"
+                  >star</span
+                >
+                <p
+                  class="text-white/90 text-sm font-bold leading-normal tracking-[0.015em]"
+                >
+                  4.8 (1,288 reviews)
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Information Section -->
+        <div class="p-4">
+          <!-- Description Card -->
+          <div
+            class="bg-white/5 dark:bg-white/5 p-4 rounded-lg mb-6 ring-1 ring-white/10"
+          >
+            <h2 class="text-lg font-bold mb-2 text-primary">Mô tả</h2>
+            <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
+              Vịnh Hạ Long, một Di sản Thiên nhiên Thế giới được UNESCO công
+              nhận, là một điểm đến không thể bỏ lỡ ở Việt Nam. Nơi đây nổi
+              tiếng với hàng nghìn hòn đảo đá vôi và các đảo nhỏ với hình thù đa
+              dạng, nổi lên từ mặt nước biển xanh ngọc lục bảo.
+            </p>
+          </div>
+          <!-- Map View -->
+          <div
+            class="bg-white/5 dark:bg-white/5 p-4 rounded-lg mb-6 ring-1 ring-white/10"
+          >
+            <h2 class="text-lg font-bold mb-3 text-primary">
+              Vị trí trên bản đồ
+            </h2>
+            <div
+              class="aspect-video w-full rounded-md overflow-hidden bg-gray-700"
+            >
+              <img
+                alt="Map showing the location of Ha Long Bay in Vietnam."
+                class="w-full h-full object-cover"
+                data-location="Vịnh Hạ Long"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3kBNUEQKC_wfqePYCxqI7TKlR4gj_vjKV7pL3kP1VmuD0340RHySyB2RplQ7zDmNtMAqAXWeUqWB0f9LknW1hW8087hSuZydAF0wqFd28rSjz4K8IVfswMmo0uQ2Y6p1Pq0NHa7SpcWkMLN0tmRXdt06vSFFFmzsaGzCGINCqxuJknnrKanKYp0y45YMnQqXOpS5FcecJLV6mIYPbueKyGUCa3e4cQOnlJyv9ShX0bfBgT7A4qVWRhxrWeEJS-aRnfAjHvECUm8tY"
+              />
+            </div>
+            <p
+              class="text-gray-600 dark:text-gray-300 text-sm mt-3 flex items-center gap-2"
+            >
+              <span class="material-symbols-outlined text-base"
+                >location_on</span
+              >
+              <span>Thành phố Hạ Long, Tỉnh Quảng Ninh, Việt Nam</span>
+            </p>
+          </div>
+          <!-- Suggested Activities Card -->
+          <div class="mb-6">
+            <h2 class="text-lg font-bold mb-3 text-primary px-4">
+              Hoạt động gợi ý
+            </h2>
+            <div class="flex space-x-4 overflow-x-auto pb-4 px-4 -mx-4">
+              <!-- Activity 1 -->
+              <div class="flex-none w-40">
+                <div class="relative overflow-hidden rounded-lg aspect-[4/5]">
+                  <img
+                    class="absolute h-full w-full object-cover"
+                    data-alt="Tourists kayaking in a calm lagoon in Ha Long Bay."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkajOHLPjIxuZjj9HUqDs-wsX6lfxtPZCIdcfJlPfXp9g28VJzNRROpcPU9PmKhbeharcN8agPMA8iXKR5MbujxkH-xcYycq1Q7RcER09YkY4BGXYc_IGmYMiPiH5ZjMgffVr4-_woZ1evQ2kUk-1IAXoW9v0qlRCIAihfn2js5JJWt3-OQsyaPbaKT3n9baZ3_Zb949IsV1ymVfmDfpmvxmjvJOHh2kSu-lEyNKEkv4EdS8UMyooSO_z38nxsTUlE5EXWTlFxlczz"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+                  ></div>
+                  <p
+                    class="absolute bottom-2 left-2 text-white text-sm font-semibold"
+                  >
+                    Chèo thuyền Kayak
+                  </p>
+                </div>
+              </div>
+              <!-- Activity 2 -->
+              <div class="flex-none w-40">
+                <div class="relative overflow-hidden rounded-lg aspect-[4/5]">
+                  <img
+                    class="absolute h-full w-full object-cover"
+                    data-alt="Interior of a large, illuminated cave named Sung Sot Cave."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH_Noo0C-RVLwFBmm9QjvwWBYEbAvUUNkoUr6c5D8lfCLeL-F9n5VsiRx_XoZetIYm05WKOXECg3bmMTzk4GrVDsSbLNOUHsq8C8cIz8BjfDtGPEPkMIL-xNRwQIC2ZpcHMR27nN_KwET0H_nA071qbuApnWL3DFIKm_U8_sWJqtKjJIFVGp9eqxkzNuNGbaAVNn_v-fveYRzXG8jdVXpD9_BQFK7gN5vOX3YqpI0HbbyLz4I10Lir-ZvoE7P4qg7eypkPgLTwwQ-1"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+                  ></div>
+                  <p
+                    class="absolute bottom-2 left-2 text-white text-sm font-semibold"
+                  >
+                    Tham quan hang Sửng Sốt
+                  </p>
+                </div>
+              </div>
+              <!-- Activity 3 -->
+              <div class="flex-none w-40">
+                <div class="relative overflow-hidden rounded-lg aspect-[4/5]">
+                  <img
+                    class="absolute h-full w-full object-cover"
+                    data-alt="A sunny beach on Ti Top Island with people relaxing."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmmqVY3LQgMInLDntaIKjzKSBdplDLsZRNcNmE1GQGzRaIqMo3lbmEQgtMvAkxdlPr33taEHyjs3APdnM9BYX65g0e1rpG0wv9gY2DvY6U6jPCb0ce_GFY5Hu27e1waMmr8oSyxiNcgN16szedxKcq08ajD2w9dw31yHBlvEKBzZXTpQdv31zxy3XDh39nhTtZu8Yh79BjIPauY8CIbQIhfNt8kO56cQknfMX1mH54RWRctNCwLKokTkW8ZQcZJyECmr3GW_kSX0PG"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+                  ></div>
+                  <p
+                    class="absolute bottom-2 left-2 text-white text-sm font-semibold"
+                  >
+                    Tắm biển đảo Ti Tốp
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- User Reviews Section -->
+          <div>
+            <h2 class="text-lg font-bold mb-3 text-primary">
+              Đánh giá của người dùng
+            </h2>
+            <div class="space-y-4">
+              <!-- Review 1 -->
+              <div
+                class="bg-white/5 dark:bg-white/5 p-4 rounded-lg ring-1 ring-white/10"
+              >
+                <div class="flex items-center mb-2">
+                  <img
+                    class="h-10 w-10 rounded-full object-cover mr-3"
+                    data-alt="Profile picture of John Doe."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg1WJqP8Ter2xMjw9G0GaNTQsaVuOVtabeAlgHyDertk0dotg7cgZ6r5Q_Ex0hthGJOpx5J434MQLfcJbnbAgEguNRm_cMSHvTAtwSXLWJPMnFkgoaFeify9uEU0_8ae6Ime0A4usTntfXWft0vCA2rZ5wez-56MCxVeoTTzlcHV4iJy-d92P_mZRLLNWIGDKxblkrVOk5neZl7vE8BR9Pa4JDQ-deXkIiEtfma6vG3w5tw1ynTxadoBBuUxPkzuwJzsIO7Ic35f2E"
+                  />
+                  <div>
+                    <p class="font-semibold text-gray-800 dark:text-gray-100">
+                      John Doe
+                    </p>
+                    <div class="flex items-center text-primary">
+                      <span
+                        class="material-symbols-outlined text-sm"
+                        style="font-variation-settings: 'FILL' 1"
+                        >star</span
+                      >
+                      <span
+                        class="material-symbols-outlined text-sm"
+                        style="font-variation-settings: 'FILL' 1"
+                        >star</span
+                      >
+                      <span
+                        class="material-symbols-outlined text-sm"
+                        style="font-variation-settings: 'FILL' 1"
+                        >star</span
+                      >
+                      <span
+                        class="material-symbols-outlined text-sm"
+                        style="font-variation-settings: 'FILL' 1"
+                        >star</span
+                      >
+                      <span
+                        class="material-symbols-outlined text-sm"
+                        style="font-variation-settings: 'FILL' 1"
+                        >star</span
+                      >
+                    </div>
+                  </div>
+                </div>
+                <p class="text-gray-600 dark:text-gray-300 text-sm">
+                  Phong cảnh thật ngoạn mục! Chuyến đi thuyền rất tuyệt và các
+                  hang động thật đáng kinh ngạc. Chắc chắn sẽ quay trở lại.
+                </p>
+              </div>
+              <!-- Review 2 -->
+              <div
+                class="bg-white/5 dark:bg-white/5 p-4 rounded-lg ring-1 ring-white/10"
+              >
+                <div class="flex items-center mb-2">
+                  <img
+                    class="h-10 w-10 rounded-full object-cover mr-3"
+                    data-alt="Profile picture of Jane Smith."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHohfxs7SpkQeDEiA2VgGrUV9S4IuPWaGhMGsY20_4yl1nztobwBn7asibMw7Rg8-5p70GqHz7hJRgCrUnM1e9Fm7Wrm_MSM17OGPUmRv2QzoBmurzMEX1a1sh_2BzkFZhXHio0U9I7_fGn6qhngl-8Yf6Gq0kL8dwvwlPQWUgs4J_WUrPR-biC-S5brbkmgojqpGQtuhEFyXdbaUauJ36NuFfVyeOXW7s3zZP4VSdb9zBeP-UB6Fi3qlPduyrqos_-xorde4ETWiq"
+                  />
+                  <div>
+                    <p class="font-semibold text-gray-800 dark:text-gray-100">
+                      Jane Smith
+                    </p>
+                    <div class="flex items-center text-primary">
+                      <span
+                        class="material-symbols-outlined text-sm"
+                        style="font-variation-settings: 'FILL' 1"
+                        >star</span
+                      >
+                      <span
+                        class="material-symbols-outlined text-sm"
+                        style="font-variation-settings: 'FILL' 1"
+                        >star</span
+                      >
+                      <span
+                        class="material-symbols-outlined text-sm"
+                        style="font-variation-settings: 'FILL' 1"
+                        >star</span
+                      >
+                      <span
+                        class="material-symbols-outlined text-sm"
+                        style="font-variation-settings: 'FILL' 1"
+                        >star</span
+                      >
+                      <span class="material-symbols-outlined text-sm"
+                        >star_half</span
+                      >
+                    </div>
+                  </div>
+                </div>
+                <p class="text-gray-600 dark:text-gray-300 text-sm">
+                  Một trải nghiệm tuyệt vời. Nên đi vào ngày nắng để có được
+                  những bức ảnh đẹp nhất. Hơi đông khách du lịch một chút.
+                </p>
+              </div>
+              <button
+                class="w-full text-center py-2 text-sm font-bold text-primary hover:underline"
+              >
+                Xem tất cả đánh giá
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+      <!-- Sticky Footer CTA -->
+      <div
+        class="fixed bottom-0 left-0 right-0 z-10 p-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-white/10"
+      >
+        <button
+          class="w-full h-12 flex items-center justify-center gap-2 rounded-lg bg-primary text-white font-bold text-base leading-normal tracking-wide shadow-lg shadow-primary/20 hover:bg-primary/90 transition-colors"
+        >
+          <span class="material-symbols-outlined">add_circle</span>
+          Thêm vào lịch trình
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

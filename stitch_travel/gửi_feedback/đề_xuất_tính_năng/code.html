@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Gửi Feedback/Đề xuất tính năng</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "Noto Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+        font-size: 24px;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative mx-auto flex h-auto min-h-screen w-full max-w-md flex-col bg-background-light dark:bg-background-dark"
+    >
+      <!-- Top App Bar -->
+      <div class="flex items-center p-4 pb-2">
+        <button
+          class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-center"
+        >
+          <span class="material-symbols-outlined">arrow_back</span>
+        </button>
+        <h1
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12"
+        >
+          Góp ý &amp; Đề xuất
+        </h1>
+      </div>
+      <!-- Body Text -->
+      <p
+        class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal pb-3 pt-1 px-4"
+      >
+        Chúng tôi luôn lắng nghe. Hãy chia sẻ ý kiến của bạn để giúp ứng dụng
+        tốt hơn.
+      </p>
+      <!-- Title Text for Segmented Buttons -->
+      <h2
+        class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 text-left pb-2 pt-4"
+      >
+        Loại phản hồi
+      </h2>
+      <!-- Segmented Buttons -->
+      <div class="flex px-4 py-3">
+        <div
+          class="flex h-10 w-full flex-1 items-center justify-center rounded-xl bg-slate-200 dark:bg-slate-800 p-1"
+        >
+          <label
+            class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-background-dark has-[:checked]:shadow-sm has-[:checked]:text-primary text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal transition-colors duration-200"
+          >
+            <span class="truncate">Báo lỗi</span>
+            <input
+              checked=""
+              class="invisible w-0"
+              name="feedback-type"
+              type="radio"
+              value="Báo lỗi"
+            />
+          </label>
+          <label
+            class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-background-dark has-[:checked]:shadow-sm has-[:checked]:text-primary text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal transition-colors duration-200"
+          >
+            <span class="truncate">Đề xuất tính năng</span>
+            <input
+              class="invisible w-0"
+              name="feedback-type"
+              type="radio"
+              value="Đề xuất tính năng"
+            />
+          </label>
+          <label
+            class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-background-dark has-[:checked]:shadow-sm has-[:checked]:text-primary text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal transition-colors duration-200"
+          >
+            <span class="truncate">Góp ý chung</span>
+            <input
+              class="invisible w-0"
+              name="feedback-type"
+              type="radio"
+              value="Góp ý chung"
+            />
+          </label>
+        </div>
+      </div>
+      <!-- Text Field for Title -->
+      <div class="flex max-w-[480px] flex-wrap items-end gap-4 px-4 py-3">
+        <label class="flex flex-col min-w-40 flex-1">
+          <p
+            class="text-slate-900 dark:text-white text-base font-medium leading-normal pb-2"
+          >
+            Tiêu đề
+          </p>
+          <input
+            class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 focus:border-primary/80 h-14 placeholder:text-slate-400 dark:placeholder:text-slate-500 p-[15px] text-base font-normal leading-normal transition-colors"
+            placeholder="Tóm tắt ngắn gọn ý kiến của bạn"
+            value=""
+          />
+        </label>
+      </div>
+      <!-- Text Area -->
+      <div class="flex max-w-[480px] flex-wrap items-end gap-4 px-4 py-3">
+        <label class="flex flex-col min-w-40 flex-1">
+          <p
+            class="text-slate-900 dark:text-white text-base font-medium leading-normal pb-2"
+          >
+            Nội dung chi tiết
+          </p>
+          <textarea
+            class="form-textarea flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 focus:border-primary/80 h-36 placeholder:text-slate-400 dark:placeholder:text-slate-500 p-[15px] text-base font-normal leading-normal transition-colors"
+            placeholder="Mô tả chi tiết nhất có thể. Nếu là báo lỗi, vui lòng cho biết các bước để tái hiện..."
+          ></textarea>
+        </label>
+      </div>
+      <!-- File Upload Button -->
+      <div class="px-4 py-3">
+        <button
+          class="flex w-full items-center justify-center gap-3 rounded-lg border-2 border-dashed border-slate-300 dark:border-slate-700 p-4 hover:bg-slate-100 dark:hover:bg-slate-800/50 transition-colors"
+        >
+          <span
+            class="material-symbols-outlined text-slate-500 dark:text-slate-400"
+            >attach_file</span
+          >
+          <span class="text-base font-medium text-slate-600 dark:text-slate-300"
+            >Đính kèm ảnh hoặc video</span
+          >
+        </button>
+      </div>
+      <!-- Spacer -->
+      <div class="flex-grow"></div>
+      <!-- Primary CTA Button -->
+      <div
+        class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-4 pt-2"
+      >
+        <button
+          class="w-full rounded-xl bg-primary py-4 text-center text-base font-bold text-white shadow-lg shadow-primary/20 hover:bg-primary/90 transition-colors focus:outline-none focus:ring-2 focus:ring-primary/50 focus:ring-offset-2 dark:focus:ring-offset-background-dark"
+        >
+          Gửi Phản Hồi
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

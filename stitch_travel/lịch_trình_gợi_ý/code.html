@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Gợi ý Lịch trình</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+        font-size: 24px;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden"
+    >
+      <!-- TopAppBar -->
+      <div
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10"
+      >
+        <div class="flex size-12 shrink-0 items-center justify-start">
+          <span class="material-symbols-outlined text-zinc-900 dark:text-white"
+            >arrow_back</span
+          >
+        </div>
+        <h2
+          class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+        >
+          Lịch trình dành cho bạn
+        </h2>
+        <div class="flex w-12 items-center justify-end">
+          <button
+            class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-zinc-900 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+          >
+            <span class="material-symbols-outlined">notifications</span>
+          </button>
+        </div>
+      </div>
+      <!-- SearchBar -->
+      <div class="px-4 py-3">
+        <label class="flex flex-col min-w-40 h-12 w-full">
+          <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+            <div
+              class="text-zinc-400 dark:text-[#92bbc9] flex border-none bg-zinc-200 dark:bg-[#233f48] items-center justify-center pl-4 rounded-l-lg border-r-0"
+            >
+              <span class="material-symbols-outlined">search</span>
+            </div>
+            <input
+              class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-zinc-900 dark:text-white focus:outline-0 focus:ring-0 border-none bg-zinc-200 dark:bg-[#233f48] focus:border-none h-full placeholder:text-zinc-400 dark:placeholder:text-[#92bbc9] px-4 text-base font-normal leading-normal"
+              placeholder="Tìm kiếm điểm đến..."
+            />
+          </div>
+        </label>
+      </div>
+      <!-- Chips -->
+      <div class="flex gap-3 px-4 pt-1 pb-3 overflow-x-auto">
+        <button
+          class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-[#233f48] pl-3 pr-3"
+        >
+          <span
+            class="material-symbols-outlined text-zinc-900 dark:text-white"
+            style="font-size: 20px"
+            >payments</span
+          >
+          <p
+            class="text-zinc-900 dark:text-white text-sm font-medium leading-normal"
+          >
+            Ngân sách
+          </p>
+          <span
+            class="material-symbols-outlined text-zinc-900 dark:text-white"
+            style="font-size: 20px"
+            >arrow_drop_down</span
+          >
+        </button>
+        <button
+          class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-[#233f48] pl-3 pr-3"
+        >
+          <span
+            class="material-symbols-outlined text-zinc-900 dark:text-white"
+            style="font-size: 20px"
+            >calendar_month</span
+          >
+          <p
+            class="text-zinc-900 dark:text-white text-sm font-medium leading-normal"
+          >
+            Số ngày
+          </p>
+          <span
+            class="material-symbols-outlined text-zinc-900 dark:text-white"
+            style="font-size: 20px"
+            >arrow_drop_down</span
+          >
+        </button>
+        <button
+          class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-[#233f48] pl-3 pr-3"
+        >
+          <span
+            class="material-symbols-outlined text-zinc-900 dark:text-white"
+            style="font-size: 20px"
+            >luggage</span
+          >
+          <p
+            class="text-zinc-900 dark:text-white text-sm font-medium leading-normal"
+          >
+            Loại hình
+          </p>
+          <span
+            class="material-symbols-outlined text-zinc-900 dark:text-white"
+            style="font-size: 20px"
+            >arrow_drop_down</span
+          >
+        </button>
+      </div>
+      <!-- HeadlineText & BodyText -->
+      <div class="px-4 pt-5 pb-4">
+        <h2
+          class="text-zinc-900 dark:text-white tracking-light text-[28px] font-bold leading-tight"
+        >
+          Gợi ý từ AI
+        </h2>
+        <p
+          class="text-zinc-600 dark:text-white text-base font-normal leading-normal pt-1"
+        >
+          Chào bạn, đây là những gợi ý AI đã chọn riêng cho bạn!
+        </p>
+      </div>
+      <!-- Itinerary Cards Section -->
+      <div class="flex flex-col gap-6 px-4 pb-8">
+        <!-- Itinerary Card 1 -->
+        <div
+          class="flex flex-col bg-white dark:bg-[#1a2c33] rounded-xl overflow-hidden shadow-md"
+        >
+          <div class="relative">
+            <img
+              class="w-full h-48 object-cover"
+              data-alt="Golden Bridge in Da Nang with clouds"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVwb6jzXhS2ZI9bW9JdYVN8urUgX1SADnFMYdE0fwna-jnzXqWwgpQn1LFhCs2-vmKJT-uzdS51lIBHHlwqTDRJAyfqCD-a-IH1-vT644vubsaThon21CUIsyedmwqAHd2Q9tARh76iDzx2jmfK1YzrlT-kapzL0-fU0oZnxtWTcqSNrVlb-G5-eiKrda_I1WwnsTakfEvXKdKu4V4xgyys0rjMXJpnxLS62P_xymajtJ8HE1TlyaLv2LWhHFwgQFwsBAlqcVnUfG3"
+            />
+            <button
+              class="absolute top-3 right-3 bg-black/30 backdrop-blur-sm p-2 rounded-full text-white"
+            >
+              <span class="material-symbols-outlined" style="font-size: 20px"
+                >bookmark_border</span
+              >
+            </button>
+          </div>
+          <div class="p-4">
+            <h3 class="text-xl font-bold text-zinc-900 dark:text-white">
+              Khám phá Đà Nẵng - Hội An
+            </h3>
+            <div class="flex items-center gap-3 mt-2">
+              <span
+                class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-primary/20 text-primary"
+                >5 ngày</span
+              >
+              <span
+                class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-primary/20 text-primary"
+                >Khám phá</span
+              >
+              <span
+                class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-primary/20 text-primary"
+                >Tiết kiệm</span
+              >
+            </div>
+            <div
+              class="flex items-center gap-4 mt-3 text-zinc-600 dark:text-zinc-300"
+            >
+              <div class="flex items-center gap-1.5">
+                <span
+                  class="material-symbols-outlined text-primary"
+                  style="font-size: 18px"
+                  >beach_access</span
+                >
+                <span class="text-sm">Biển</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span
+                  class="material-symbols-outlined text-primary"
+                  style="font-size: 18px"
+                  >restaurant</span
+                >
+                <span class="text-sm">Ẩm thực</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span
+                  class="material-symbols-outlined text-primary"
+                  style="font-size: 18px"
+                  >history_edu</span
+                >
+                <span class="text-sm">Di tích</span>
+              </div>
+            </div>
+            <div
+              class="border-t border-zinc-200 dark:border-zinc-700 my-4"
+            ></div>
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="text-sm text-zinc-500 dark:text-zinc-400">
+                  Chi phí ước tính
+                </p>
+                <p class="text-lg font-bold text-zinc-900 dark:text-white">
+                  ~8.000.000 VNĐ
+                </p>
+              </div>
+              <button
+                class="bg-primary text-white font-bold py-2.5 px-5 rounded-lg text-sm"
+              >
+                Xem chi tiết
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Itinerary Card 2 -->
+        <div
+          class="flex flex-col bg-white dark:bg-[#1a2c33] rounded-xl overflow-hidden shadow-md"
+        >
+          <div class="relative">
+            <img
+              class="w-full h-48 object-cover"
+              data-alt="Terraced rice fields in Sapa, Vietnam"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJLrlLixi86PdK4HHbiYubw0R08JyawO5ICVRnTcRWeWYEE1-9mivGdiYWHE14AUdcCdJuiv59Jn6QQRM09PvI-8ryhYMXzG4sikBq_UVmMQ-TOloEOg4GA1A5UEJlurTH4QyXqrJ0kdpWKP57RZ5_jAgZKvnyDFLkmUL9Ipla4Fz5zAWjYrXci08ftynY_3LIHTeD0Tp0vLzBSxBkENedOwOzJ94NUCB4eMnTRJwLdfHiFhTRAXua75q9NRN0MS0zsko3RttfcDJp"
+            />
+            <button
+              class="absolute top-3 right-3 bg-black/30 backdrop-blur-sm p-2 rounded-full text-white"
+            >
+              <span class="material-symbols-outlined" style="font-size: 20px"
+                >bookmark_border</span
+              >
+            </button>
+          </div>
+          <div class="p-4">
+            <h3 class="text-xl font-bold text-zinc-900 dark:text-white">
+              Chinh phục nóc nhà Đông Dương
+            </h3>
+            <div class="flex items-center gap-3 mt-2">
+              <span
+                class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-primary/20 text-primary"
+                >3 ngày</span
+              >
+              <span
+                class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-primary/20 text-primary"
+                >Leo núi</span
+              >
+              <span
+                class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-primary/20 text-primary"
+                >Mạo hiểm</span
+              >
+            </div>
+            <div
+              class="flex items-center gap-4 mt-3 text-zinc-600 dark:text-zinc-300"
+            >
+              <div class="flex items-center gap-1.5">
+                <span
+                  class="material-symbols-outlined text-primary"
+                  style="font-size: 18px"
+                  >landscape</span
+                >
+                <span class="text-sm">Thiên nhiên</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span
+                  class="material-symbols-outlined text-primary"
+                  style="font-size: 18px"
+                  >hiking</span
+                >
+                <span class="text-sm">Đi bộ</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span
+                  class="material-symbols-outlined text-primary"
+                  style="font-size: 18px"
+                  >camera_alt</span
+                >
+                <span class="text-sm">Chụp ảnh</span>
+              </div>
+            </div>
+            <div
+              class="border-t border-zinc-200 dark:border-zinc-700 my-4"
+            ></div>
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="text-sm text-zinc-500 dark:text-zinc-400">
+                  Chi phí ước tính
+                </p>
+                <p class="text-lg font-bold text-zinc-900 dark:text-white">
+                  ~6.500.000 VNĐ
+                </p>
+              </div>
+              <button
+                class="bg-primary text-white font-bold py-2.5 px-5 rounded-lg text-sm"
+              >
+                Xem chi tiết
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Itinerary Card 3 -->
+        <div
+          class="flex flex-col bg-white dark:bg-[#1a2c33] rounded-xl overflow-hidden shadow-md"
+        >
+          <div class="relative">
+            <img
+              class="w-full h-48 object-cover"
+              data-alt="Boats in Ha Long Bay, Vietnam"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBqDdHh18V-UgamR8qesgdXxiE1q0Uh_OIHo5wDnm1hkxHbEHg4xo1hQzEsfxhFJ3CJ9pAiRbXfemtCAnw3iYEFW7TYvv9sXmuhrMz2Li19cyrHqaEHWi1eqKXpR67bpPgHFqYHV8ko3kIq8-6x-ckHqGJFu5PlNv1Qv6f3pQdoEkPwhz9785-RBHNKI9gCtyYfKI1KQ8hH7Zdn9MERCKmU8v9u4FDJESDMnZQNZojMinPVxWzVwJPoYM6bXsQA-U4_qd9lh0o6KPb"
+            />
+            <button
+              class="absolute top-3 right-3 bg-black/30 backdrop-blur-sm p-2 rounded-full text-white"
+            >
+              <span class="material-symbols-outlined" style="font-size: 20px"
+                >bookmark_border</span
+              >
+            </button>
+          </div>
+          <div class="p-4">
+            <h3 class="text-xl font-bold text-zinc-900 dark:text-white">
+              Hành trình di sản miền Bắc
+            </h3>
+            <div class="flex items-center gap-3 mt-2">
+              <span
+                class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-primary/20 text-primary"
+                >4 ngày</span
+              >
+              <span
+                class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-primary/20 text-primary"
+                >Nghỉ dưỡng</span
+              >
+              <span
+                class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-primary/20 text-primary"
+                >Gia đình</span
+              >
+            </div>
+            <div
+              class="flex items-center gap-4 mt-3 text-zinc-600 dark:text-zinc-300"
+            >
+              <div class="flex items-center gap-1.5">
+                <span
+                  class="material-symbols-outlined text-primary"
+                  style="font-size: 18px"
+                  >kayaking</span
+                >
+                <span class="text-sm">Chèo thuyền</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span
+                  class="material-symbols-outlined text-primary"
+                  style="font-size: 18px"
+                  >downhill_skiing</span
+                >
+                <span class="text-sm">Hang động</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span
+                  class="material-symbols-outlined text-primary"
+                  style="font-size: 18px"
+                  >directions_boat</span
+                >
+                <span class="text-sm">Du thuyền</span>
+              </div>
+            </div>
+            <div
+              class="border-t border-zinc-200 dark:border-zinc-700 my-4"
+            ></div>
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="text-sm text-zinc-500 dark:text-zinc-400">
+                  Chi phí ước tính
+                </p>
+                <p class="text-lg font-bold text-zinc-900 dark:text-white">
+                  ~12.000.000 VNĐ
+                </p>
+              </div>
+              <button
+                class="bg-primary text-white font-bold py-2.5 px-5 rounded-lg text-sm"
+              >
+                Xem chi tiết
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

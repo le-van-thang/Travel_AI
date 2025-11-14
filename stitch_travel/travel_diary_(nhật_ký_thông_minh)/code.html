@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Nhật ký chuyến đi</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ee8c2b",
+              "background-light": "#f8f7f6",
+              "background-dark": "#221910",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "1rem",
+              xl: "1.5rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200"
+  >
+    <div class="relative flex h-auto min-h-screen w-full flex-col">
+      <!-- Top App Bar -->
+      <div
+        class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 pb-2 backdrop-blur-sm"
+      >
+        <div class="flex size-12 shrink-0 items-center justify-start">
+          <span class="material-symbols-outlined text-gray-800 dark:text-white"
+            >arrow_back</span
+          >
+        </div>
+        <h2
+          class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white"
+        >
+          Nhật ký: Chuyến đi Paris
+        </h2>
+        <div class="flex w-12 items-center justify-end">
+          <button
+            class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-gray-800 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+          >
+            <span class="material-symbols-outlined">share</span>
+          </button>
+        </div>
+      </div>
+      <main class="flex-1 pb-24">
+        <!-- AI Suggestion Card -->
+        <div class="p-4">
+          <div
+            class="flex flex-col sm:flex-row items-stretch justify-between gap-4 rounded-xl border border-gray-200 dark:border-gray-700/50 bg-white/50 dark:bg-gray-800/20 p-4"
+          >
+            <div class="flex flex-1 flex-col gap-4">
+              <div class="flex flex-col gap-1">
+                <p
+                  class="text-gray-900 dark:text-white text-base font-bold leading-tight"
+                >
+                  Gợi ý từ AI: Bạn đã đến Bảo tàng Louvre?
+                </p>
+                <p
+                  class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal"
+                >
+                  Thêm địa điểm này vào nhật ký của bạn.
+                </p>
+              </div>
+              <button
+                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-8 px-4 bg-primary text-white text-sm font-medium leading-normal w-fit"
+              >
+                <span class="truncate">Thêm</span>
+              </button>
+            </div>
+            <div
+              class="w-full sm:w-32 bg-center bg-no-repeat aspect-square sm:aspect-square bg-cover rounded-lg flex-1"
+              data-alt="Photo of the Louvre Museum pyramid entrance"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDAAifFVTo6CjEJZ4g6ryXwcVNL_sR_nVdxaVoJ8i0EOwXw0qim0R5qFiXvjA2nb4PrbzMBEyvwlesQ7STwAKqtYWu2PXlIuew_z72dXP7IhqU4qGHflTBcsQiqMe2jenFqfZQr7lYs2I8cgjcNybYV1IuV8KQ4fyujEH5GjZB9U3BuQNPotwALK-Jz6n2AfjoyDZ1gUovLuV9R54Rsuy4N3DteRmr323tw6p1MXWbH5o4GIdGvy0qo0YwIQQTdvFRoGdxbLYQj0a7L');
+              "
+            ></div>
+          </div>
+        </div>
+        <!-- Section Header for Day 1 -->
+        <h2
+          class="text-gray-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5"
+        >
+          Ngày 1 - 15/07/2024
+        </h2>
+        <!-- Timeline Entry 1 -->
+        <div class="grid grid-cols-[56px_1fr] gap-x-0 px-4">
+          <!-- Timeline Marker -->
+          <div class="flex flex-col items-center gap-1 pt-3">
+            <div
+              class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/20 text-primary"
+            >
+              <span class="material-symbols-outlined">camera_alt</span>
+            </div>
+            <div class="w-[2px] grow bg-gray-300 dark:bg-gray-700"></div>
+          </div>
+          <!-- Timeline Content -->
+          <div class="flex flex-1 flex-col pb-8 pt-3">
+            <p
+              class="text-gray-900 dark:text-white text-base font-medium leading-normal"
+            >
+              Tham quan Tháp Eiffel
+            </p>
+            <p
+              class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal"
+            >
+              14:30
+            </p>
+            <p
+              class="text-gray-600 dark:text-gray-300 text-base font-normal leading-normal mt-2"
+            >
+              Buổi chiều tuyệt vời tại Paris, thời tiết đẹp và không quá đông
+              đúc...
+            </p>
+            <!-- Carousel -->
+            <div class="mt-4 -ml-4">
+              <div
+                class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden"
+              >
+                <div class="flex items-stretch p-4 pl-0 gap-3">
+                  <div
+                    class="flex h-full flex-1 flex-col gap-2 rounded-lg min-w-40"
+                  >
+                    <div
+                      class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                      data-alt="Selfie with Eiffel Tower in the background"
+                      style="
+                        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA572jKVyLmshoAgWaAXZ6LejMLwb49u7ds9XeBd3iPL7OODXRj_HjfsM-EkD0xHJJ8l-sRr__HKYsDDD0ue74uXbw-UcFwO1izLaGOLrwXLxGrQ3RGfkPBWlqhbh5IowtjudnU5eDhKtAYf9AXuZoSLwa2BQBmhKfd-Z9_tj7HPpOH6SVYbKgLJbRdlHXkM86hKqzYzeNuT9fi4wcvJWA64FxDCQIfVTLymGCwaXhWzrgqOwQnQY6wuQmO6u3DTxjQmtM-LV31ThOs');
+                      "
+                    ></div>
+                    <div>
+                      <p
+                        class="text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal"
+                      >
+                        Ảnh selfie
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="flex h-full flex-1 flex-col gap-2 rounded-lg min-w-40"
+                  >
+                    <div
+                      class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                      data-alt="Panoramic view of Paris from the Eiffel Tower"
+                      style="
+                        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBHsVl8dhK0vFAPc0bNGjvDa5F91EWVbWzaMnAWbSSJJWwrwZO8dZlN3freCgCh4Y9OPpFups8CRtQn-ibOrUPOe0MwqE7UAPqR3_egNmnFj46QncY_uu-jCu62vGpYjuQHclWRlvihj78xtxALw0IVUSKO_r0juy4CwuAVlVnotyeXMmZP8cBz6-pFpwWA0FRdXTlOwEWZeKeqrlAAWg6XnSZP-Q8d9bkvC8pQKTurGssRAcXPWAmNbxxqHRq20rvImym-LxSXztVN');
+                      "
+                    ></div>
+                    <div>
+                      <p
+                        class="text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal"
+                      >
+                        Toàn cảnh Paris
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="flex h-full flex-1 flex-col gap-2 rounded-lg min-w-40"
+                  >
+                    <div
+                      class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl"
+                      data-alt="Close-up of the iron architecture of the Eiffel Tower"
+                      style="
+                        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCm3W562CBYjOMdU2KnAg4fwCUlmbaXbmOqRw_ElCm6eYKAmKuASOgrWxCLkSnKcjgg4EImtunG04_GfUi29NTPXylvm7OBQGVE83Nw09ZjXDJQD5I3Q_SXv2mFBe7hUlBoiwPV5LFlsSL8lpc-tAjafnlQ9DmZ9vZQACNPWMGXJWKZeCtCLvh1d68PUs4TtDAyVjVJdndiWPt8hViS7Ol6DyyTqV6rjhg_fIUEmVqWgkto1Kpy6BkeUcR_YQqCw_tAPl6BEyfPeQIo');
+                      "
+                    ></div>
+                    <div>
+                      <p
+                        class="text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal"
+                      >
+                        Kiến trúc sắt
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Timeline Entry 2 -->
+        <div class="grid grid-cols-[56px_1fr] gap-x-0 px-4">
+          <!-- Timeline Marker -->
+          <div class="flex flex-col items-center gap-1">
+            <div class="w-[2px] grow bg-gray-300 dark:bg-gray-700"></div>
+            <div
+              class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/20 text-primary"
+            >
+              <span class="material-symbols-outlined">restaurant</span>
+            </div>
+            <div class="w-[2px] grow bg-gray-300 dark:bg-gray-700"></div>
+          </div>
+          <!-- Timeline Content -->
+          <div class="flex flex-1 flex-col py-8">
+            <p
+              class="text-gray-900 dark:text-white text-base font-medium leading-normal"
+            >
+              Ăn tối tại Le Jules Verne
+            </p>
+            <p
+              class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal"
+            >
+              19:00
+            </p>
+            <p
+              class="text-gray-600 dark:text-gray-300 text-base font-normal leading-normal mt-2"
+            >
+              Bữa tối lãng mạn với tầm nhìn tuyệt đẹp ra toàn thành phố. Một
+              trải nghiệm không thể quên.
+            </p>
+            <div class="mt-4">
+              <div
+                class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl"
+                data-alt="A fancy dish from Le Jules Verne restaurant"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBHk1LBz9V45j_un4Ruy7s19M2tGWsBJK_OaBg9G2doclhFS6D6Gg9RA8tAhVQfz9UJvWSXFo28M6o2eCxz3ww1HJ885EgfHd8IKkyh_MOVdTNDlex1A8eY0lkJMgIQATvii3tYyzb7UqfLbsuWBtK3EyICNqYZFyyyWaczANMUcbfpzDAl0aHXBOC9wxsx5owq9uOzJFIKJ_J_hCCRWztJesJVTspybuVGR5q3LarME8YKLDxI_OQW9x-iA2CC0jLUoCUokgCHB2ai');
+                "
+              ></div>
+            </div>
+          </div>
+        </div>
+        <!-- Empty State / Add More -->
+        <div class="grid grid-cols-[56px_1fr] gap-x-0 px-4">
+          <!-- Timeline Marker -->
+          <div class="flex flex-col items-center gap-1">
+            <div class="w-[2px] grow bg-gray-300 dark:bg-gray-700"></div>
+            <div
+              class="flex h-10 w-10 items-center justify-center rounded-full border-2 border-dashed border-gray-400 dark:border-gray-600 text-gray-400 dark:text-gray-600"
+            >
+              <span class="material-symbols-outlined">more_horiz</span>
+            </div>
+          </div>
+          <!-- Timeline Content -->
+          <div class="flex flex-1 flex-col items-start justify-center py-8">
+            <p
+              class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal"
+            >
+              Thêm kỷ niệm tiếp theo...
+            </p>
+          </div>
+        </div>
+      </main>
+      <!-- Floating Action Button -->
+      <button
+        class="fixed bottom-6 right-6 flex h-14 w-14 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-white shadow-lg"
+      >
+        <span class="material-symbols-outlined text-3xl">add</span>
+      </button>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Quản lý quyền riêng tư</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "Noto Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex h-auto min-h-screen w-full flex-col">
+      <!-- Top App Bar -->
+      <header
+        class="sticky top-0 z-10 flex items-center justify-between bg-background-light/80 p-4 pb-3 dark:bg-background-dark/80 backdrop-blur-sm"
+      >
+        <div
+          class="text-slate-900 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full"
+        >
+          <span class="material-symbols-outlined text-2xl">arrow_back</span>
+        </div>
+        <h1
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10"
+        >
+          Quản lý quyền riêng tư
+        </h1>
+      </header>
+      <main class="flex flex-col gap-1 px-4">
+        <!-- Body Text -->
+        <p
+          class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal pb-4 pt-1"
+        >
+          Kiểm soát cách dữ liệu của bạn được chia sẻ và quản lý trên ứng dụng.
+        </p>
+        <!-- Section 1: Quyền riêng tư hoạt động -->
+        <section class="flex flex-col gap-2">
+          <h2
+            class="text-slate-900 dark:text-white text-base font-bold leading-tight tracking-[-0.015em] pb-1 pt-3"
+          >
+            Quyền riêng tư hoạt động
+          </h2>
+          <div
+            class="rounded-xl overflow-hidden bg-white dark:bg-slate-900/50 flex flex-col divide-y divide-slate-200 dark:divide-slate-800"
+          >
+            <!-- List Item: Lịch trình chuyến đi -->
+            <div
+              class="flex items-center gap-4 p-4 min-h-[72px] justify-between"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-12"
+                >
+                  <span class="material-symbols-outlined">calendar_month</span>
+                </div>
+                <div class="flex flex-col justify-center">
+                  <p
+                    class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                  >
+                    Lịch trình chuyến đi
+                  </p>
+                  <p
+                    class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                  >
+                    Chỉ mình tôi
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0 text-slate-500 dark:text-slate-400">
+                <span class="material-symbols-outlined">arrow_forward_ios</span>
+              </div>
+            </div>
+            <!-- List Item: Nhật ký du lịch -->
+            <div
+              class="flex items-center gap-4 p-4 min-h-[72px] justify-between"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-12"
+                >
+                  <span class="material-symbols-outlined">book_2</span>
+                </div>
+                <div class="flex flex-col justify-center">
+                  <p
+                    class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                  >
+                    Nhật ký du lịch
+                  </p>
+                  <p
+                    class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                  >
+                    Bạn bè
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0 text-slate-500 dark:text-slate-400">
+                <span class="material-symbols-outlined">arrow_forward_ios</span>
+              </div>
+            </div>
+            <!-- List Item: Đánh giá & Bình luận -->
+            <div
+              class="flex items-center gap-4 p-4 min-h-[72px] justify-between"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-12"
+                >
+                  <span class="material-symbols-outlined">reviews</span>
+                </div>
+                <div class="flex flex-col justify-center">
+                  <p
+                    class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                  >
+                    Đánh giá &amp; Bình luận
+                  </p>
+                  <p
+                    class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                  >
+                    Công khai
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0 text-slate-500 dark:text-slate-400">
+                <span class="material-symbols-outlined">arrow_forward_ios</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Section 2: Quyền riêng tư hồ sơ -->
+        <section class="flex flex-col gap-2">
+          <h2
+            class="text-slate-900 dark:text-white text-base font-bold leading-tight tracking-[-0.015em] pb-1 pt-6"
+          >
+            Quyền riêng tư hồ sơ
+          </h2>
+          <div
+            class="rounded-xl overflow-hidden bg-white dark:bg-slate-900/50 flex flex-col divide-y divide-slate-200 dark:divide-slate-800"
+          >
+            <!-- List Item: Xem hồ sơ -->
+            <div
+              class="flex items-center gap-4 p-4 min-h-[72px] justify-between"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-12"
+                >
+                  <span class="material-symbols-outlined">person</span>
+                </div>
+                <div class="flex flex-col justify-center">
+                  <p
+                    class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                  >
+                    Ai có thể xem hồ sơ của bạn
+                  </p>
+                  <p
+                    class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                  >
+                    Mọi người
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0 text-slate-500 dark:text-slate-400">
+                <span class="material-symbols-outlined">arrow_forward_ios</span>
+              </div>
+            </div>
+            <!-- List Item: Hiển thị bạn bè -->
+            <div
+              class="flex items-center gap-4 p-4 min-h-[72px] justify-between"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-12"
+                >
+                  <span class="material-symbols-outlined">group</span>
+                </div>
+                <div class="flex flex-col justify-center flex-1">
+                  <p
+                    class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                  >
+                    Hiển thị danh sách bạn bè
+                  </p>
+                  <p
+                    class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                  >
+                    Cho phép người khác xem bạn bè của bạn
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <label
+                  class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-slate-800 p-0.5 has-[:checked]:bg-primary"
+                >
+                  <input
+                    checked=""
+                    class="invisible absolute"
+                    type="checkbox"
+                  />
+                  <div
+                    class="h-full w-[27px] rounded-full bg-white transition-transform duration-300 ease-in-out"
+                    style="
+                      box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px,
+                        rgba(0, 0, 0, 0.06) 0px 3px 1px;
+                    "
+                  ></div>
+                </label>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Section 3: Quản lý dữ liệu -->
+        <section class="flex flex-col gap-2">
+          <h2
+            class="text-slate-900 dark:text-white text-base font-bold leading-tight tracking-[-0.015em] pb-1 pt-6"
+          >
+            Quản lý dữ liệu
+          </h2>
+          <div
+            class="rounded-xl overflow-hidden bg-white dark:bg-slate-900/50 flex flex-col divide-y divide-slate-200 dark:divide-slate-800"
+          >
+            <!-- List Item: Xuất dữ liệu -->
+            <button
+              class="flex items-center gap-4 p-4 min-h-[72px] justify-between text-left w-full"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-12"
+                >
+                  <span class="material-symbols-outlined">download</span>
+                </div>
+                <div class="flex flex-col justify-center">
+                  <p
+                    class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                  >
+                    Xuất dữ liệu cá nhân
+                  </p>
+                  <p
+                    class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                  >
+                    Tải xuống lịch trình, nhật ký và thông tin hồ sơ của bạn.
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0 text-slate-500 dark:text-slate-400">
+                <span class="material-symbols-outlined">arrow_forward_ios</span>
+              </div>
+            </button>
+            <!-- List Item: Xóa tài khoản -->
+            <button
+              class="flex items-center gap-4 p-4 min-h-[72px] justify-between text-left w-full"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="flex items-center justify-center rounded-lg bg-red-500/20 text-red-500 shrink-0 size-12"
+                >
+                  <span class="material-symbols-outlined">delete_forever</span>
+                </div>
+                <div class="flex flex-col justify-center">
+                  <p
+                    class="text-red-500 text-base font-medium leading-normal line-clamp-1"
+                  >
+                    Xóa dữ liệu và tài khoản
+                  </p>
+                  <p
+                    class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                  >
+                    Hành động này không thể hoàn tác.
+                  </p>
+                </div>
+              </div>
+            </button>
+          </div>
+        </section>
+        <!-- Section 4: Liên kết hữu ích -->
+        <section class="flex flex-col gap-2 pb-8">
+          <div
+            class="rounded-xl overflow-hidden bg-white dark:bg-slate-900/50 flex flex-col mt-6"
+          >
+            <a
+              class="flex items-center gap-4 p-4 min-h-[72px] justify-between text-left w-full"
+              href="#"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="text-slate-900 dark:text-white flex items-center justify-center rounded-lg bg-slate-200 dark:bg-slate-800 shrink-0 size-12"
+                >
+                  <span class="material-symbols-outlined">policy</span>
+                </div>
+                <div class="flex flex-col justify-center">
+                  <p
+                    class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                  >
+                    Chính sách quyền riêng tư
+                  </p>
+                  <p
+                    class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                  >
+                    Đọc chi tiết về cách chúng tôi bảo vệ dữ liệu của bạn.
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0 text-slate-500 dark:text-slate-400">
+                <span class="material-symbols-outlined">open_in_new</span>
+              </div>
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

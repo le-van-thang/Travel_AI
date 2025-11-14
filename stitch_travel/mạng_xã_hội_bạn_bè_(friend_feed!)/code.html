@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>TravelAI Social Feed</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "Noto Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "2rem",
+              xl: "3rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden"
+    >
+      <!-- Top App Bar -->
+      <div
+        class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-4 justify-between border-b border-white/10"
+      >
+        <h2
+          class="text-gray-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] flex-1"
+        >
+          TravelAI
+        </h2>
+        <div class="flex items-center justify-end gap-2">
+          <button
+            class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-gray-800 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+          >
+            <span class="material-symbols-outlined text-2xl"
+              >notifications</span
+            >
+          </button>
+          <button
+            class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-gray-800 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+          >
+            <span class="material-symbols-outlined text-2xl">send</span>
+          </button>
+        </div>
+      </div>
+      <div class="flex flex-col pb-24">
+        <!-- Story Carousel -->
+        <div
+          class="w-full overflow-hidden px-4 pt-4 pb-2 border-b border-white/10"
+        >
+          <div class="flex min-h-min flex-row items-start justify-start gap-4">
+            <div class="flex flex-col justify-center gap-2 w-20 text-center">
+              <div class="relative">
+                <div
+                  class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full ring-2 ring-offset-2 ring-offset-background-dark dark:ring-offset-background-dark ring-gray-300 dark:ring-gray-600"
+                  data-alt="Your profile picture"
+                  style="
+                    background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD_jqh4evNuFosDhKn4sf_DJnBnxYADFOvlfFG1g9UGKsxtYMshcfD31oCSzJiBRDPWdr501P8ucplYNrmHJXtaIkEkS0vz5iDktp8pA-hiDo2kVJnROLM6EXP5xr8fcZp5TFdPzHtA3U6Y9UtwjYfaIeOYKXw3XIflvqWUeWRKdzQmBAUhe99LHlw2g97oKLfMtnh5083hWUoXXNOl08g8HWpxOe0JXBpF9GYqXsDMJGVAcH_WOw_P6HwblW2fDXtYpY9HiG0Hzprn');
+                  "
+                ></div>
+                <div
+                  class="absolute bottom-0 right-0 flex items-center justify-center size-6 bg-primary rounded-full border-2 border-background-dark text-background-dark"
+                >
+                  <span class="material-symbols-outlined text-base">add</span>
+                </div>
+              </div>
+              <p
+                class="text-gray-600 dark:text-gray-400 text-xs font-medium leading-normal truncate"
+              >
+                Your Story
+              </p>
+            </div>
+            <div class="flex flex-col justify-center gap-2 w-20 text-center">
+              <div
+                class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full ring-2 ring-offset-2 ring-offset-background-dark dark:ring-offset-background-dark ring-pink-500"
+                data-alt="Anna's story"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBl8nBtZmuJ2C19ZqKFKaHdrn8SfOct28p1BqzNRUF9GuP3uxFOx7WHFtkfExS7MLKD_OThuk6HgMjk-q9QlylPLmg25ENQh_wHv7FPiIFBV8D1e_B-7HGV4HPMnYUNOR2088ywEldtbfu-v5oitDzwM_6ORuPPhfg1J0iN6jZn3E1KvL7sNPtdSUaseOQPR_slwaRvFgPGazaL-iYb-KK8sF419oAwL3PJWTxhAp-rrzXByDpVu410HV9mok3-eyULadx5jIEKUrdj');
+                "
+              ></div>
+              <p
+                class="text-gray-800 dark:text-white text-xs font-medium leading-normal truncate"
+              >
+                Anna
+              </p>
+            </div>
+            <div class="flex flex-col justify-center gap-2 w-20 text-center">
+              <div
+                class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full ring-2 ring-offset-2 ring-offset-background-dark dark:ring-offset-background-dark ring-pink-500"
+                data-alt="David's story"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYiXK2FKMIznmRMgaYlNKNaeVgGmGLcNRe7PvhDJ5Zi4G3atDDUy20-dPnLGHL6uHxgc9jiMXEC2jAjtJDaAmLcquFn5oCikZzcMXobRg1Cr-qX6MexHIqkbZiJp0yT2F_579Rpr6thUaJwjlBEnoFFALkwx092FzX-W6xQtmUIUjHbhiYaZzIPwmhtipass2LcNvqLdlVCaluzttCl9Xl0QECCGxrXWLeEONNzG2QUimQ3Y9jLQMa8A2XJHiF08H9B6TIQY0gjKcl');
+                "
+              ></div>
+              <p
+                class="text-gray-800 dark:text-white text-xs font-medium leading-normal truncate"
+              >
+                David
+              </p>
+            </div>
+            <div class="flex flex-col justify-center gap-2 w-20 text-center">
+              <div
+                class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full ring-2 ring-offset-2 ring-offset-background-dark dark:ring-offset-background-dark ring-pink-500"
+                data-alt="Maria's story"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBkzBPE--vf4QCnowKgDwKEFwAAiJGkO6E0U46ONvevXhk9CmXfiKJG92lURueNeg6daohJJScGB5bBk8rFAHkbkHBJxbutRvreP_TJtz7X6d_urNjoPUi4n4Js_aatY9aoYKlcyo5kJF9eoZscIxLjishqhRG3PwlNAviLQnhxkinFwZm2ex2oppa15l4KJk7eEh-HDkVzn0tYBznyMO7fdisWTnfwaIf9jRNOW5QTyklfsbfTM9sXiYKGHEuL_u9Eexjdqtmvd_Cr');
+                "
+              ></div>
+              <p
+                class="text-gray-800 dark:text-white text-xs font-medium leading-normal truncate"
+              >
+                Maria
+              </p>
+            </div>
+            <div class="flex flex-col justify-center gap-2 w-20 text-center">
+              <div
+                class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full ring-2 ring-offset-2 ring-offset-background-dark dark:ring-offset-background-dark ring-pink-500"
+                data-alt="Chris's story"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDZFios2H4sv2FAg8E3MkJWjrTrstqQ8XezyoiBt0xLmHkPXZxQvsJC9qtusgOgThgadvFM5Cyn6Uv_FgMa5sv-W0JGP8yoGuZU6OiUlJ8R8C8slG-1WmJ2jxeXcOXfvoMzaRmYaBpl10JhDV3RIdh_myrwEAWdtUHAP0FUGliwWvVIPP0ulcatMNIgIXF7M4u02_-iHksqcCsazj_hEpFhr5w3td1RcsIVdFQwKRGaunn-fkdyHHzsjqI-SZkm3L6W4OMzh-R-fJhR');
+                "
+              ></div>
+              <p
+                class="text-gray-800 dark:text-white text-xs font-medium leading-normal truncate"
+              >
+                Chris
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- Composer -->
+        <div class="flex items-center px-4 py-3 gap-3 border-b border-white/10">
+          <div
+            class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 shrink-0"
+            data-alt="Your profile picture"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDIPy1dVU9mqbnmRpxsD77JoAG-m-KymPyGyHwVbKx2V8q_8ywvtbnFfeXMGVIC-g5MBmtWG2pLK_QUn-FOaHE-yoClcY19EqnKZlBpnK1mR5BVlDG3Z2Vx6q5zUtWzFpb6TZ3hWdUbNeMCzjs0y53Ymd6gN8wQ7bD1N8cYR4J6VVkBsICur1ngk3ljR-eiBHxsE51p3u1OxXOH6CfaVzE15sec2tuSoaN-PzpABLJWl-cbD9XnbSsW22ROheYs5xc-MDy8asea8QTD');
+            "
+          ></div>
+          <div class="flex-1 text-gray-500 dark:text-gray-400">
+            Where are you going?
+          </div>
+          <span
+            class="material-symbols-outlined text-2xl text-gray-500 dark:text-gray-400"
+            >image</span
+          >
+        </div>
+        <!-- Feed Card 1 -->
+        <div class="flex flex-col border-b border-white/10">
+          <div class="flex items-center gap-3 p-4">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 shrink-0"
+              data-alt="Anna's profile picture"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCPQr_TJAr3yFKt7qkWcLQ1fONjkcnFmH0L9X2jyWDM1oA6JHjdvdHew14zY8KuT7Zka8XAnJL_qlFRXOTPgtr718XR0smEpLje86J7xp4xSjlROIpyY5IPBxw4k3BegCiCplHf30j19YDQNdnG-8cgiANWeciKG3l6j0nDHcXOtuQ2mN4o6QD30TP8h6sI8vB1w_-N6cfdAWtB6w7baBbEBOJ2tiDjbM5LjsC9Fpo_czfvLfQnNvwEo8ogWvjog0wkAa75r1hHQop-');
+              "
+            ></div>
+            <div class="flex-1">
+              <p class="text-gray-900 dark:text-white font-semibold">Anna</p>
+              <p class="text-gray-500 dark:text-gray-400 text-sm">
+                2 hours ago
+              </p>
+            </div>
+            <button class="text-gray-500 dark:text-gray-400">
+              <span class="material-symbols-outlined">more_horiz</span>
+            </button>
+          </div>
+          <div class="px-4 pb-3">
+            <p class="text-gray-800 dark:text-gray-200">
+              Amazing view from Ha Long Bay! Just finished a wonderful cruise
+              through the limestone karsts. The water was so emerald and the
+              weather was perfect. Highly recommend taking the overnight option
+              to really soak it all in!
+            </p>
+          </div>
+          <div
+            class="w-full bg-center bg-no-repeat aspect-video bg-cover"
+            data-alt="Scenic view of Ha Long Bay with limestone karsts and emerald water"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBmWxjqCsg56X5VzIxyiNsZXPhZFm3d_a448zVbeQQrRLuWXnJHacT3rn0GnTmIH57dBXDbWn9AqRyJAtGSQQbCTeEw_DoNb2cPBY-0676DJOOb8O-_zDWZzsgM3KqOA8ZmPoM2X3HWl1jfQqYlMnsCopRrcxbC5dBkV4QxBl-uqyKsk3XkAaGPuOZulzw-NBPAWMAcnErsiBSIymMBPZowJg794oOX7e-KbXGiguQNWSNYOPm97_LScqrr55bvmQloR5rNGdT4xzt_');
+            "
+          ></div>
+          <div class="flex items-center justify-between px-4 pt-3">
+            <div class="flex items-center gap-4">
+              <button
+                class="flex items-center gap-1.5 text-gray-600 dark:text-gray-300 hover:text-red-500 dark:hover:text-red-500 transition-colors"
+              >
+                <span class="material-symbols-outlined">favorite</span>
+              </button>
+              <button
+                class="flex items-center gap-1.5 text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
+              >
+                <span class="material-symbols-outlined">chat_bubble</span>
+              </button>
+              <button
+                class="flex items-center gap-1.5 text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
+              >
+                <span class="material-symbols-outlined">send</span>
+              </button>
+            </div>
+            <button
+              class="flex items-center gap-1.5 text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
+            >
+              <span class="material-symbols-outlined">bookmark</span>
+            </button>
+          </div>
+          <div class="px-4 pt-2 pb-4">
+            <p class="text-gray-800 dark:text-white font-semibold text-sm">
+              2,345 likes
+            </p>
+            <p class="text-gray-500 dark:text-gray-400 text-sm mt-1">
+              View all 128 comments
+            </p>
+          </div>
+        </div>
+        <!-- Feed Card 2 -->
+        <div class="flex flex-col border-b border-white/10">
+          <div class="flex items-center gap-3 p-4">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 shrink-0"
+              data-alt="David's profile picture"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBhHwGOQY3csbSaaNUiAALcQtPLqCr9imLjGIDXtozT_A7Ote5Y2EThwlgVQZBoUC6VvJqdbDH4AyLvfAkL_z7dxOHgfu1lJpOUjgpDkncapRxtgi12KEnnMZ4xBkGOQ-1BrTMUwxVWm6REZi8-c22otE1IYnNXsmy00ZhN3ETfIdDiIZ5TmoDJUTor00yFkTd90pdXQkzIhPdaIAJbQmFGgef6479NwxNqnw36qCtbwTHgcwxS6PM_AjcEASFkEafYqNdUkNSVW22_');
+              "
+            ></div>
+            <div class="flex-1">
+              <p class="text-gray-900 dark:text-white font-semibold">David</p>
+              <p class="text-gray-500 dark:text-gray-400 text-sm">
+                Yesterday at 8:15 PM
+              </p>
+            </div>
+            <button class="text-gray-500 dark:text-gray-400">
+              <span class="material-symbols-outlined">more_horiz</span>
+            </button>
+          </div>
+          <div class="px-4 pb-3">
+            <p class="text-gray-800 dark:text-gray-200">
+              Exploring the vibrant streets of Kyoto. The food, the temples, the
+              people - everything is just magical. 🍂
+            </p>
+          </div>
+          <div
+            class="w-full bg-center bg-no-repeat aspect-square bg-cover"
+            data-alt="A person walking through the Fushimi Inari Shrine in Kyoto, Japan"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBU2BHxsH86a4yey8adX17fiD1avrqRxMZhapWOtf5wEcE5buZ5HT0oUvf8b-g7IDmyIXNkek-lqxFEebD0uvylOHukspLcy3bgn7-PFvR5yD2RPRWf-PZqhgqAIeFuZ3zG1Sjqa6ztslxOA-_cjdKuAld-D-gmAZ5-9VVfQsxuUoSknTg_urasIAsWOLaGxvjdZ7OQkx87NxeEjy64MBBSQSNgQHWZJmfh1ZWsyjsIQl5eg1riN5yjSziLdDhzY5bWr0AdkEKO2bMi');
+            "
+          ></div>
+          <div class="flex items-center justify-between px-4 pt-3">
+            <div class="flex items-center gap-4">
+              <button
+                class="flex items-center gap-1.5 text-gray-600 dark:text-gray-300 hover:text-red-500 dark:hover:text-red-500 transition-colors"
+              >
+                <span class="material-symbols-outlined">favorite</span>
+              </button>
+              <button
+                class="flex items-center gap-1.5 text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
+              >
+                <span class="material-symbols-outlined">chat_bubble</span>
+              </button>
+              <button
+                class="flex items-center gap-1.5 text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
+              >
+                <span class="material-symbols-outlined">send</span>
+              </button>
+            </div>
+            <button
+              class="flex items-center gap-1.5 text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors"
+            >
+              <span class="material-symbols-outlined">bookmark</span>
+            </button>
+          </div>
+          <div class="px-4 pt-2 pb-4">
+            <p class="text-gray-800 dark:text-white font-semibold text-sm">
+              5,102 likes
+            </p>
+            <p class="text-gray-500 dark:text-gray-400 text-sm mt-1">
+              View all 450 comments
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- Bottom Navigation Bar -->
+      <div
+        class="fixed bottom-0 left-0 right-0 h-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-white/10"
+      >
+        <div class="flex h-full items-center justify-around">
+          <div class="flex flex-col items-center gap-1 text-primary">
+            <span
+              class="material-symbols-outlined !font-bold text-3xl"
+              style="font-variation-settings: 'FILL' 1"
+              >home</span
+            >
+            <p class="text-xs font-bold">Home</p>
+          </div>
+          <div
+            class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400"
+          >
+            <span class="material-symbols-outlined text-3xl">explore</span>
+            <p class="text-xs">Discover</p>
+          </div>
+          <div
+            class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400"
+          >
+            <span class="material-symbols-outlined text-3xl">add_circle</span>
+            <p class="text-xs">Plan</p>
+          </div>
+          <div
+            class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400"
+          >
+            <span class="material-symbols-outlined text-3xl">person</span>
+            <p class="text-xs">Profile</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

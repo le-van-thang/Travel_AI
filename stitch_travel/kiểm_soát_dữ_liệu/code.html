@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Kiểm soát Dữ liệu</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13b6ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101d22",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex h-auto min-h-screen w-full flex-col">
+      <!-- TopAppBar -->
+      <div
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10"
+      >
+        <div
+          class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-center"
+        >
+          <span class="material-symbols-outlined">arrow_back</span>
+        </div>
+        <h1
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12"
+        >
+          Kiểm soát Dữ liệu
+        </h1>
+      </div>
+      <!-- Data Usage Section -->
+      <div class="p-4">
+        <h2
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-2 pt-4"
+        >
+          Dung lượng lưu trữ
+        </h2>
+        <div
+          class="flex flex-col items-center justify-center gap-4 rounded-xl bg-white dark:bg-[#1A2A30] p-6"
+        >
+          <div class="relative size-40">
+            <svg
+              class="size-full"
+              height="36"
+              viewbox="0 0 36 36"
+              width="36"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <circle
+                class="stroke-slate-200 dark:stroke-gray-700"
+                cx="18"
+                cy="18"
+                fill="none"
+                r="16"
+                stroke-width="3"
+              ></circle>
+              <circle
+                class="stroke-primary"
+                cx="18"
+                cy="18"
+                fill="none"
+                r="16"
+                stroke-dasharray="25 100"
+                stroke-dashoffset="25"
+                stroke-linecap="round"
+                stroke-width="3"
+                transform="rotate(-90 18 18)"
+              ></circle>
+            </svg>
+            <div
+              class="absolute inset-0 flex flex-col items-center justify-center"
+            >
+              <span class="text-2xl font-bold text-slate-900 dark:text-white"
+                >25%</span
+              >
+              <span class="text-sm text-slate-500 dark:text-slate-400"
+                >Đã dùng</span
+              >
+            </div>
+          </div>
+          <p
+            class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal"
+          >
+            Đang sử dụng: 250 MB / 1 GB
+          </p>
+        </div>
+      </div>
+      <!-- Actions Section -->
+      <div class="p-4">
+        <h2
+          class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-2 pt-4"
+        >
+          Hành động
+        </h2>
+        <div class="flex flex-col gap-2">
+          <!-- ListItem 1: Delete Cache -->
+          <div
+            class="flex items-center gap-4 bg-white dark:bg-[#1A2A30] px-4 min-h-[72px] py-3 rounded-lg"
+          >
+            <div class="flex items-center gap-4 flex-1">
+              <div
+                class="text-red-500 dark:text-red-400 flex items-center justify-center rounded-lg bg-red-500/10 shrink-0 size-12"
+              >
+                <span class="material-symbols-outlined">delete</span>
+              </div>
+              <div class="flex flex-col justify-center">
+                <p
+                  class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                >
+                  Xóa Cache Offline
+                </p>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                >
+                  Giải phóng bộ nhớ đệm của bản đồ, hình ảnh và dữ liệu tạm.
+                </p>
+              </div>
+            </div>
+            <button
+              class="shrink-0 text-red-500 dark:text-red-400 text-base font-medium leading-normal px-4 py-2 rounded-lg hover:bg-red-500/10 transition-colors"
+            >
+              Xóa
+            </button>
+          </div>
+          <!-- ListItem 2: Sync Data -->
+          <div
+            class="flex items-center gap-4 bg-white dark:bg-[#1A2A30] px-4 min-h-[72px] py-3 rounded-lg"
+          >
+            <div class="flex items-center gap-4 flex-1">
+              <div
+                class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-12"
+              >
+                <span class="material-symbols-outlined">sync</span>
+              </div>
+              <div class="flex flex-col justify-center">
+                <p
+                  class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1"
+                >
+                  Đồng bộ lại dữ liệu
+                </p>
+                <p
+                  class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2"
+                >
+                  Tải lại toàn bộ dữ liệu chuyến đi mới nhất từ máy chủ.
+                </p>
+              </div>
+            </div>
+            <button
+              class="shrink-0 text-primary text-base font-medium leading-normal px-4 py-2 rounded-lg hover:bg-primary/10 transition-colors"
+            >
+              Đồng bộ
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Confirmation Dialog (Overlay) -->
+      <div
+        class="absolute inset-0 bg-black/60 flex items-center justify-center p-4 z-20"
+      >
+        <div
+          class="bg-background-light dark:bg-[#1A2A30] rounded-xl p-6 w-full max-w-sm flex flex-col gap-4"
+        >
+          <div class="flex flex-col gap-2 text-center">
+            <h3 class="text-slate-900 dark:text-white text-lg font-bold">
+              Xác nhận Xóa?
+            </h3>
+            <p class="text-slate-500 dark:text-slate-400 text-sm">
+              Bạn có chắc chắn muốn xóa toàn bộ dữ liệu cache offline không?
+              Hành động này sẽ giải phóng dung lượng nhưng cần tải lại dữ liệu
+              khi bạn truy cập lại.
+            </p>
+          </div>
+          <div class="flex gap-3 w-full">
+            <button
+              class="flex-1 px-4 py-2.5 rounded-lg bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-white font-medium"
+            >
+              Hủy
+            </button>
+            <button
+              class="flex-1 px-4 py-2.5 rounded-lg bg-red-500 text-white font-medium"
+            >
+              Xóa
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
